@@ -1,7 +1,7 @@
 {
-  "generado": "2026.NOV.27 17:21",
+  "generado": "2026.NOV.28 16:04",
   "busquedas": 80,
-  "con_cero": 44,
+  "con_cero": 50,
   "por_tipo": {
     "oficina": {
       "n": 16,
@@ -9,7 +9,7 @@
     },
     "bodega": {
       "n": 16,
-      "cero": 5
+      "cero": 8
     },
     "edificio": {
       "n": 16,
@@ -21,8 +21,10 @@
     },
     "lote": {
       "n": 16,
-      "cero": 13
+      "cero": 16
     }
   },
-  "alertas": []
+  "alertas": [
+    "tipo 'lote' dio 0 en las 16 busquedas del bloque (revisar slug/tipo)"
+  ]
 }
