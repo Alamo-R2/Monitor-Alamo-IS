@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 21,
+  "total": 19,
   "zona": "INGEMAR ORIENTAL I",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.22 20:30",
+  "generado": "2026.NOV.28 17:51",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 10000000,
+      "area": 278.0,
+      "precioM2": 35971,
+      "administracion": 2700000.0,
+      "barrio": "LOS ROSALES",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 3.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194521280",
+      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
+      "id_domus": "194521280",
+      "fechaPublicacion": "2026-11-08",
+      "lat": 4.649977462669,
+      "lon": -74.050217975886,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR ORIENTAL I",
+      "zonaSlug": "ingemar-oriental-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,103 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 8000000,
-      "area": 148.0,
-      "precioM2": 54054,
-      "administracion": null,
-      "barrio": "LOS ROSALES",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194373771",
-      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
-      "id_domus": "194373771",
-      "fechaPublicacion": "2026-10-08",
-      "lat": 4.6503807,
-      "lon": -74.0493934,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR ORIENTAL I",
-      "zonaSlug": "ingemar-oriental-i",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 10800000,
-      "area": 278.0,
-      "precioM2": 38849,
-      "administracion": null,
-      "barrio": "LOS ROSALES",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 3.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194521280",
-      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
-      "id_domus": "194521280",
-      "fechaPublicacion": "2026-11-08",
-      "lat": 4.649977462669,
-      "lon": -74.050217975886,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR ORIENTAL I",
-      "zonaSlug": "ingemar-oriental-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 6000000,
-      "area": 90.0,
-      "precioM2": 66667,
-      "administracion": 1350000.0,
-      "barrio": "LOS ROSALES",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194528124",
-      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
-      "id_domus": "194528124",
-      "fechaPublicacion": "2026-11-09",
-      "lat": 4.6500327019949,
-      "lon": -74.048818824909,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR ORIENTAL I",
-      "zonaSlug": "ingemar-oriental-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +200,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 8000000,
+      "area": 148.0,
+      "precioM2": 54054,
+      "administracion": null,
+      "barrio": "LOS ROSALES",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194373771",
+      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
+      "id_domus": "194373771",
+      "fechaPublicacion": "2026-10-08",
+      "lat": 4.6503807,
+      "lon": -74.0493934,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR ORIENTAL I",
+      "zonaSlug": "ingemar-oriental-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -424,71 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 15900000,
-      "area": 260.0,
-      "precioM2": 61154,
-      "administracion": 3038000.0,
-      "barrio": "LOS ROSALES",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 3.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/193065795",
-      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
-      "id_domus": "193065795",
-      "fechaPublicacion": "2025-11-05",
-      "lat": 4.6502962,
-      "lon": -74.050668,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR ORIENTAL I",
-      "zonaSlug": "ingemar-oriental-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-15",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 10500000,
-      "area": 193.0,
-      "precioM2": 54404,
-      "administracion": null,
-      "barrio": "LOS ROSALES",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194460392",
-      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
-      "id_domus": "194460392",
-      "fechaPublicacion": "2026-10-26",
-      "lat": 4.649848926184,
-      "lon": -74.050412184582,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR ORIENTAL I",
-      "zonaSlug": "ingemar-oriental-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-16",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -616,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -648,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -674,6 +578,38 @@
       "fechaPublicacion": "2026-10-07",
       "lat": 4.649977462669,
       "lon": -74.050217975886,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR ORIENTAL I",
+      "zonaSlug": "ingemar-oriental-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 11430000,
+      "area": 185.0,
+      "precioM2": 61784,
+      "administracion": 1570000.0,
+      "barrio": "LOS ROSALES",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 5,
+      "parqueaderos": 3.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194284353",
+      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
+      "id_domus": "194284353",
+      "fechaPublicacion": "2026-09-20",
+      "lat": 4.6506418016487,
+      "lon": -74.049825668335,
       "location_type": "exacta",
       "zonaConsulta": "INGEMAR ORIENTAL I",
       "zonaSlug": "ingemar-oriental-i",

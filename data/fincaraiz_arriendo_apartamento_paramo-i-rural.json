@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "zona": "PARAMO I RURAL",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.22 20:30",
+  "generado": "2026.NOV.28 17:51",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 15500000,
+      "area": 445.0,
+      "precioM2": 34831,
+      "administracion": 6672000,
+      "barrio": "EL CHICO",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 4.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-chico-bogota/194668589",
+      "titulo": "Apartamento en Arriendo en El chico, Bogotá",
+      "id_domus": "194668589",
+      "fechaPublicacion": "2026-11-26",
+      "lat": 4.6704871,
+      "lon": -74.039804,
+      "location_type": "exacta",
+      "zonaConsulta": "PARAMO I RURAL",
+      "zonaSlug": "paramo-i-rural",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 33000000,
       "area": 335.0,
       "precioM2": 98507,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],

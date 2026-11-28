@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "zona": "SIBERIA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.22 20:30",
+  "generado": "2026.NOV.28 17:51",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,10 +46,10 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 3500000,
+      "precio": 4500000,
       "area": 50.0,
-      "precioM2": 70000,
-      "administracion": null,
+      "precioM2": 90000,
+      "administracion": 500000.0,
       "barrio": "SIBERIA",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
@@ -105,38 +105,6 @@
     },
     {
       "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 4400000,
-      "area": 104.0,
-      "precioM2": 42308,
-      "administracion": 1172000.0,
-      "barrio": "SIBERIA",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-alto-bogota/194630488",
-      "titulo": "Apartamento en Arriendo en Chapinero Alto, Bogotá",
-      "id_domus": "194630488",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6417875176943,
-      "lon": -74.057679176331,
-      "location_type": "exacta",
-      "zonaConsulta": "SIBERIA",
-      "zonaSlug": "siberia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
