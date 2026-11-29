@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.20 13:44",
+  "generado": "2026.NOV.29 08:02",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 220000000,
+      "area": 46.0,
+      "precioM2": 4782609,
+      "administracion": 120000.0,
+      "barrio": "QUIBA",
+      "upl": "Lucero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quiba-bogota/194543734",
+      "titulo": "Apartamento en Venta en Quiba, Bogotá",
+      "id_domus": "194543734",
+      "fechaPublicacion": "2026-11-11",
+      "lat": 4.5430294,
+      "lon": -74.1391889,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIBA I",
+      "zonaSlug": "quiba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -162,38 +194,6 @@
       "fechaPublicacion": "2024-09-02",
       "lat": 4.5403141,
       "lon": -74.1393955,
-      "location_type": "exacta",
-      "zonaConsulta": "QUIBA I",
-      "zonaSlug": "quiba-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 220000000,
-      "area": 46.0,
-      "precioM2": 4782609,
-      "administracion": 120000.0,
-      "barrio": "QUIBA",
-      "upl": "Lucero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quiba-bogota/194543734",
-      "titulo": "Apartamento en Venta en Quiba, Bogotá",
-      "id_domus": "194543734",
-      "fechaPublicacion": "2026-11-11",
-      "lat": 4.5430294,
-      "lon": -74.1391889,
       "location_type": "exacta",
       "zonaConsulta": "QUIBA I",
       "zonaSlug": "quiba-i",
