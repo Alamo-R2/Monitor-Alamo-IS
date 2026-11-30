@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "zona": "LOS ANGELES",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.26 14:33",
+  "generado": "2026.NOV.30 16:20",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -78,38 +78,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 314000000,
-      "area": 49.0,
-      "precioM2": 6408163,
-      "administracion": 220000.0,
-      "barrio": "ALAMOS",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-alamos-bogota/194459397",
-      "titulo": "Apartamento en Venta en Alamos, Bogotá",
-      "id_domus": "194459397",
-      "fechaPublicacion": "2026-10-26",
-      "lat": 4.7007792,
-      "lon": -74.1181886,
-      "location_type": "exacta",
-      "zonaConsulta": "LOS ANGELES",
-      "zonaSlug": "los-angeles",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 266000000,
       "area": 48.0,
       "precioM2": 5541667,
@@ -130,6 +98,38 @@
       "fechaPublicacion": "2026-09-26",
       "lat": 4.7019482,
       "lon": -74.1193235,
+      "location_type": "exacta",
+      "zonaConsulta": "LOS ANGELES",
+      "zonaSlug": "los-angeles",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1080000000,
+      "area": 210.0,
+      "precioM2": 5142857,
+      "administracion": 600000.0,
+      "barrio": "LOS ANGELES",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-floresta-bogota/194675765",
+      "titulo": "Apartamento en Venta en La Floresta, Bogotá",
+      "id_domus": "194675765",
+      "fechaPublicacion": "2026-11-27",
+      "lat": 4.7006548,
+      "lon": -74.1200773,
       "location_type": "exacta",
       "zonaConsulta": "LOS ANGELES",
       "zonaSlug": "los-angeles",
@@ -178,38 +178,6 @@
       "area": 48.0,
       "precioM2": 5541667,
       "administracion": null,
-      "barrio": "VILLA DEL MAR",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-villa-del-mar-bogota/194405352",
-      "titulo": "Apartamento en Venta en Villa del mar, Bogotá",
-      "id_domus": "194405352",
-      "fechaPublicacion": "2026-10-15",
-      "lat": 4.7019482,
-      "lon": -74.1193235,
-      "location_type": "exacta",
-      "zonaConsulta": "LOS ANGELES",
-      "zonaSlug": "los-angeles",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 266000000,
-      "area": 48.0,
-      "precioM2": 5541667,
-      "administracion": null,
       "barrio": "LOS ANGELES",
       "upl": "Tabora",
       "ciudad": "Bogotá",
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],

@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 13,
+  "total": 10,
   "zona": "VILLAS DE ALCALA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.21 13:07",
+  "generado": "2026.NOV.30 16:20",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1300000,
+      "area": 35.0,
+      "precioM2": 37143,
+      "administracion": 250000.0,
+      "barrio": "VILLAS DE ALCALA",
+      "upl": "Engativá",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194443467",
+      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
+      "id_domus": "194443467",
+      "fechaPublicacion": "2026-10-22",
+      "lat": 4.7163393947661,
+      "lon": -74.129397454255,
+      "location_type": "exacta",
+      "zonaConsulta": "VILLAS DE ALCALA",
+      "zonaSlug": "villas-de-alcala",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -34,38 +66,6 @@
       "fechaPublicacion": "2026-11-03",
       "lat": 4.7196447,
       "lon": -74.1285717,
-      "location_type": "exacta",
-      "zonaConsulta": "VILLAS DE ALCALA",
-      "zonaSlug": "villas-de-alcala",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1350000,
-      "area": 35.0,
-      "precioM2": 38571,
-      "administracion": 250000.0,
-      "barrio": "VILLAS DE ALCALA",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194443467",
-      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
-      "id_domus": "194443467",
-      "fechaPublicacion": "2026-10-22",
-      "lat": 4.7163393947661,
-      "lon": -74.129397454255,
       "location_type": "exacta",
       "zonaConsulta": "VILLAS DE ALCALA",
       "zonaSlug": "villas-de-alcala",
@@ -110,70 +110,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1600000,
-      "area": 42.0,
-      "precioM2": 38095,
-      "administracion": null,
-      "barrio": "VILLAS DE GRANADA",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villas-de-granada-bogota/194479804",
-      "titulo": "Apartamento en Arriendo en Villas de Granada, Bogotá",
-      "id_domus": "194479804",
-      "fechaPublicacion": "2026-10-29",
-      "lat": 4.7179971,
-      "lon": -74.1290493,
-      "location_type": "exacta",
-      "zonaConsulta": "VILLAS DE ALCALA",
-      "zonaSlug": "villas-de-alcala",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2000000,
-      "area": 52.0,
-      "precioM2": 38462,
-      "administracion": 400000.0,
-      "barrio": "VILLAS DE ALCALA",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194551023",
-      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
-      "id_domus": "194551023",
-      "fechaPublicacion": "2026-11-12",
-      "lat": 4.72088,
-      "lon": -74.131153,
-      "location_type": "exacta",
-      "zonaConsulta": "VILLAS DE ALCALA",
-      "zonaSlug": "villas-de-alcala",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 1100000,
       "area": 50.0,
       "precioM2": 22000,
@@ -200,39 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2000000,
-      "area": 70.0,
-      "precioM2": 28571,
-      "administracion": null,
-      "barrio": "GRAN GRANADA",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-gran-granada-bogota/194510291",
-      "titulo": "Apartamento en Arriendo en Gran granada, Bogotá",
-      "id_domus": "194510291",
-      "fechaPublicacion": "2026-11-05",
-      "lat": 4.7204719,
-      "lon": -74.12675,
-      "location_type": "exacta",
-      "zonaConsulta": "VILLAS DE ALCALA",
-      "zonaSlug": "villas-de-alcala",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -242,7 +146,7 @@
       "area": 56.0,
       "precioM2": 25264,
       "administracion": 185200.0,
-      "barrio": "SANTA CECILIA",
+      "barrio": "GRAN GRANADA",
       "upl": "Engativá",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -252,8 +156,8 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-cecilia-bogota/194516085",
-      "titulo": "Apartamento en Arriendo en Santa cecilia, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-gran-granada-bogota/194516085",
+      "titulo": "Apartamento en Arriendo en Gran granada, Bogotá",
       "id_domus": "194516085",
       "fechaPublicacion": "2026-11-06",
       "lat": 4.7169116,
@@ -264,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -392,32 +296,32 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1450000,
-      "area": 45.0,
-      "precioM2": 32222,
+      "precio": 8000000,
+      "area": 130.0,
+      "precioM2": 61538,
       "administracion": null,
-      "barrio": "VILLAS DE GRANADA",
+      "barrio": "SANTA BARBARA CENTRAL",
       "upl": "Engativá",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
+      "habitaciones": 2,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villas-de-granada-bogota/194631470",
-      "titulo": "Apartamento en Arriendo en Villas de Granada, Bogotá",
-      "id_domus": "194631470",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.7178753,
-      "lon": -74.1288492,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-barbara-central-bogota/194642643",
+      "titulo": "Apartamento en Arriendo en Santa barbara central, Bogotá",
+      "id_domus": "194642643",
+      "fechaPublicacion": "2026-11-21",
+      "lat": 4.718867,
+      "lon": -74.1329005,
       "location_type": "exacta",
       "zonaConsulta": "VILLAS DE ALCALA",
       "zonaSlug": "villas-de-alcala",
