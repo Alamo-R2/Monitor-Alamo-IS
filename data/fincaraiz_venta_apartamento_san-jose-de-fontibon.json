@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 19,
+  "total": 18,
   "zona": "SAN JOSE DE FONTIBON",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.21 20:17",
+  "generado": "2026.DIC.01 07:59",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 415000000,
+      "area": 58.0,
+      "precioM2": 7155172,
+      "administracion": 265000.0,
+      "barrio": "SAN JOSE DE FONTIBON",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194459044",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194459044",
+      "fechaPublicacion": "2026-10-26",
+      "lat": 4.6768442,
+      "lon": -74.136079,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE DE FONTIBON",
+      "zonaSlug": "san-jose-de-fontibon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-11-04",
       "lat": 4.6768442,
       "lon": -74.136079,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN JOSE DE FONTIBON",
-      "zonaSlug": "san-jose-de-fontibon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 330000000,
-      "area": 67.0,
-      "precioM2": 4925373,
-      "administracion": 377000.0,
-      "barrio": "EL TRIANGULO",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-triangulo-bogota/193571391",
-      "titulo": "Apartamento en Venta en El triangulo, Bogotá",
-      "id_domus": "193571391",
-      "fechaPublicacion": "2026-03-27",
-      "lat": 4.677762675415,
-      "lon": -74.136949551356,
       "location_type": "exacta",
       "zonaConsulta": "SAN JOSE DE FONTIBON",
       "zonaSlug": "san-jose-de-fontibon",
@@ -206,38 +206,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 265000000,
-      "area": 53.0,
-      "precioM2": 5000000,
-      "administracion": 190000.0,
-      "barrio": "SAN JOSE DE FONTIBON",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194636682",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194636682",
-      "fechaPublicacion": "2026-11-20",
-      "lat": 4.6802801,
-      "lon": -74.1349556,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN JOSE DE FONTIBON",
-      "zonaSlug": "san-jose-de-fontibon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 448000000,
       "area": 58.0,
       "precioM2": 7724138,
@@ -264,39 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 500000000,
-      "area": 102.0,
-      "precioM2": 4901961,
-      "administracion": 500000.0,
-      "barrio": "SAN JOSE DE FONTIBON",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/193446318",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "193446318",
-      "fechaPublicacion": "2026-02-27",
-      "lat": 4.6771027,
-      "lon": -74.1374827,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN JOSE DE FONTIBON",
-      "zonaSlug": "san-jose-de-fontibon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -424,39 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 310000000,
-      "area": 63.0,
-      "precioM2": 4920635,
-      "administracion": 358000.0,
-      "barrio": "SAN JOSE DE FONTIBON",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194227193",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194227193",
-      "fechaPublicacion": "2026-09-08",
-      "lat": 4.6769785,
-      "lon": -74.1358292,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN JOSE DE FONTIBON",
-      "zonaSlug": "san-jose-de-fontibon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-15",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -552,15 +456,47 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 432000000,
+      "precio": 330000000,
+      "area": 67.0,
+      "precioM2": 4925373,
+      "administracion": 377000.0,
+      "barrio": "EL TRIANGULO",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-triangulo-bogota/193571391",
+      "titulo": "Apartamento en Venta en El triangulo, Bogotá",
+      "id_domus": "193571391",
+      "fechaPublicacion": "2026-03-27",
+      "lat": 4.677762675415,
+      "lon": -74.136949551356,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE DE FONTIBON",
+      "zonaSlug": "san-jose-de-fontibon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 415000000,
       "area": 58.0,
-      "precioM2": 7448276,
+      "precioM2": 7155172,
       "administracion": 265000.0,
       "barrio": "SAN JOSE DE FONTIBON",
       "upl": "Fontibón",
@@ -584,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -610,6 +546,38 @@
       "fechaPublicacion": "2026-08-07",
       "lat": 4.6768442,
       "lon": -74.136079,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE DE FONTIBON",
+      "zonaSlug": "san-jose-de-fontibon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-18",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 250000000,
+      "area": 53.0,
+      "precioM2": 4716981,
+      "administracion": 190000.0,
+      "barrio": "SAN JOSE DE FONTIBON",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194636682",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194636682",
+      "fechaPublicacion": "2026-11-20",
+      "lat": 4.6802801,
+      "lon": -74.1349556,
       "location_type": "exacta",
       "zonaConsulta": "SAN JOSE DE FONTIBON",
       "zonaSlug": "san-jose-de-fontibon",

@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 13,
+  "total": 14,
   "zona": "BOSQUE DE MODELIA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.21 20:17",
+  "generado": "2026.DIC.01 07:59",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 570000000,
+      "area": 72.0,
+      "precioM2": 7916667,
+      "administracion": 500000.0,
+      "barrio": "MODELIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194645129",
+      "titulo": "Apartamento en Venta en Modelia, Bogotá",
+      "id_domus": "194645129",
+      "fechaPublicacion": "2026-11-23",
+      "lat": 4.6707471113077,
+      "lon": -74.124019945302,
+      "location_type": "exacta",
+      "zonaConsulta": "BOSQUE DE MODELIA",
+      "zonaSlug": "bosque-de-modelia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,15 +72,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
       "precio": 680000000,
-      "area": 120.0,
-      "precioM2": 5666667,
+      "area": 117.0,
+      "precioM2": 5811966,
       "administracion": 470000.0,
       "barrio": "MODELIA",
       "upl": "Salitre",
@@ -60,19 +92,51 @@
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/193809224",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194671995",
       "titulo": "Apartamento en Venta en Modelia, Bogotá",
-      "id_domus": "193809224",
-      "fechaPublicacion": "2026-05-27",
-      "lat": 4.6716207109411,
-      "lon": -74.123025516956,
+      "id_domus": "194671995",
+      "fechaPublicacion": "2026-11-27",
+      "lat": 4.6715616728747,
+      "lon": -74.123002706742,
       "location_type": "exacta",
       "zonaConsulta": "BOSQUE DE MODELIA",
       "zonaSlug": "bosque-de-modelia",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 570000000,
+      "area": 72.0,
+      "precioM2": 7916667,
+      "administracion": 500000.0,
+      "barrio": "MODELIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194651757",
+      "titulo": "Apartamento en Venta en Modelia, Bogotá",
+      "id_domus": "194651757",
+      "fechaPublicacion": "2026-11-24",
+      "lat": 4.6707471113077,
+      "lon": -74.124019945302,
+      "location_type": "exacta",
+      "zonaConsulta": "BOSQUE DE MODELIA",
+      "zonaSlug": "bosque-de-modelia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -136,39 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 380000000,
-      "area": 57.0,
-      "precioM2": 6666667,
-      "administracion": 515000.0,
-      "barrio": "BOSQUE DE MODELIA",
-      "upl": "Salitre",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-de-modelia-bogota/194530415",
-      "titulo": "Apartamento en Venta en Bosque de modelia, Bogotá",
-      "id_domus": "194530415",
-      "fechaPublicacion": "2026-11-10",
-      "lat": 4.6728058,
-      "lon": -74.1234084,
-      "location_type": "exacta",
-      "zonaConsulta": "BOSQUE DE MODELIA",
-      "zonaSlug": "bosque-de-modelia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +232,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 570000000,
+      "area": 72.0,
+      "precioM2": 7916667,
+      "administracion": 500000.0,
+      "barrio": "MODELIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194660140",
+      "titulo": "Apartamento en Venta en Modelia, Bogotá",
+      "id_domus": "194660140",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6707471113077,
+      "lon": -74.124019945302,
+      "location_type": "exacta",
+      "zonaConsulta": "BOSQUE DE MODELIA",
+      "zonaSlug": "bosque-de-modelia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -264,17 +328,17 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 480000000,
-      "area": 66.0,
-      "precioM2": 7272727,
-      "administracion": 448700.0,
-      "barrio": "MODELIA",
+      "precio": 650000000,
+      "area": 99.0,
+      "precioM2": 6565657,
+      "administracion": null,
+      "barrio": "BOSQUE DE MODELIA",
       "upl": "Salitre",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -284,19 +348,19 @@
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194336775",
-      "titulo": "Apartamento en Venta en Modelia, Bogotá",
-      "id_domus": "194336775",
-      "fechaPublicacion": "2026-09-30",
-      "lat": 4.672648,
-      "lon": -74.1218336,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-de-modelia-bogota/194661570",
+      "titulo": "Apartamento en Venta en Bosque de modelia, Bogotá",
+      "id_domus": "194661570",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6615875,
+      "lon": -74.1191009,
       "location_type": "exacta",
       "zonaConsulta": "BOSQUE DE MODELIA",
       "zonaSlug": "bosque-de-modelia",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -360,39 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 410000000,
-      "area": 67.0,
-      "precioM2": 6119403,
-      "administracion": 500000.0,
-      "barrio": "MODELIA",
-      "upl": "Salitre",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194365149",
-      "titulo": "Apartamento en Venta en Modelia, Bogotá",
-      "id_domus": "194365149",
-      "fechaPublicacion": "2026-10-06",
-      "lat": 4.6719991,
-      "lon": -74.1209722,
-      "location_type": "exacta",
-      "zonaConsulta": "BOSQUE DE MODELIA",
-      "zonaSlug": "bosque-de-modelia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-13",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],

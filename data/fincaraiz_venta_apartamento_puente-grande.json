@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.21 20:17",
+  "generado": "2026.DIC.01 07:59",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 240000000,
+      "area": 39.0,
+      "precioM2": 6153846,
+      "administracion": 140000.0,
+      "barrio": "LAS BRISAS",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-las-brisas-bogota/194205211",
+      "titulo": "Apartamento en Venta en Las brisas, Bogotá",
+      "id_domus": "194205211",
+      "fechaPublicacion": "2026-09-03",
+      "lat": 4.6969622,
+      "lon": -74.1637669,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE GRANDE",
+      "zonaSlug": "puente-grande",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 200000000,
+      "area": 42.0,
+      "precioM2": 4761905,
+      "administracion": 193600.0,
+      "barrio": "PUENTE GRANDE",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194573801",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194573801",
+      "fechaPublicacion": "2026-11-18",
+      "lat": 4.696022320934,
+      "lon": -74.167455207794,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE GRANDE",
+      "zonaSlug": "puente-grande",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -66,70 +130,6 @@
       "fechaPublicacion": "2026-04-01",
       "lat": 4.693653,
       "lon": -74.1628762,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE GRANDE",
-      "zonaSlug": "puente-grande",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 215000000,
-      "area": 43.0,
-      "precioM2": 5000000,
-      "administracion": 154000.0,
-      "barrio": "PUENTE GRANDE",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puente-grande-bogota/193726096",
-      "titulo": "Apartamento en Venta en Puente grande, Bogotá",
-      "id_domus": "193726096",
-      "fechaPublicacion": "2026-05-08",
-      "lat": 4.695135,
-      "lon": -74.1674006,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE GRANDE",
-      "zonaSlug": "puente-grande",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 240000000,
-      "area": 43.0,
-      "precioM2": 5581395,
-      "administracion": 190072.0,
-      "barrio": "PUENTE GRANDE",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194459741",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194459741",
-      "fechaPublicacion": "2026-10-26",
-      "lat": 4.695139957,
-      "lon": -74.167394643,
       "location_type": "exacta",
       "zonaConsulta": "PUENTE GRANDE",
       "zonaSlug": "puente-grande",
@@ -174,10 +174,10 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 220000000,
-      "area": 42.0,
-      "precioM2": 5238095,
-      "administracion": null,
+      "precio": 250000000,
+      "area": 51.0,
+      "precioM2": 4901961,
+      "administracion": 190000.0,
       "barrio": "PUENTE GRANDE",
       "upl": "Fontibón",
       "ciudad": "Bogotá",
@@ -188,12 +188,12 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194337658",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194246771",
       "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194337658",
-      "fechaPublicacion": "2026-09-30",
-      "lat": 4.6947877,
-      "lon": -74.1684935,
+      "id_domus": "194246771",
+      "fechaPublicacion": "2026-09-12",
+      "lat": 4.6960266,
+      "lon": -74.1674218,
       "location_type": "exacta",
       "zonaConsulta": "PUENTE GRANDE",
       "zonaSlug": "puente-grande",
@@ -206,74 +206,10 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 210000000,
-      "area": 42.0,
-      "precioM2": 5000000,
-      "administracion": null,
-      "barrio": "PUENTE GRANDE",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194339182",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194339182",
-      "fechaPublicacion": "2026-09-30",
-      "lat": 4.6944601092425,
-      "lon": -74.166941642761,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE GRANDE",
-      "zonaSlug": "puente-grande",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 225000000,
-      "area": 36.0,
-      "precioM2": 6250000,
-      "administracion": 130000.0,
-      "barrio": "PUENTE GRANDE",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/193455521",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "193455521",
-      "fechaPublicacion": "2026-03-03",
-      "lat": 4.6936868,
-      "lon": -74.1628635,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE GRANDE",
-      "zonaSlug": "puente-grande",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 225000000,
-      "area": 48.0,
-      "precioM2": 4687500,
-      "administracion": 122000.0,
+      "precio": 240000000,
+      "area": 49.0,
+      "precioM2": 4897959,
+      "administracion": 197000.0,
       "barrio": "PUENTE GRANDE",
       "upl": "Fontibón",
       "ciudad": "Bogotá",
@@ -284,19 +220,19 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/193622320",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194680139",
       "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "193622320",
-      "fechaPublicacion": "2026-04-13",
-      "lat": 4.6956741,
-      "lon": -74.1680668,
+      "id_domus": "194680139",
+      "fechaPublicacion": "2026-11-29",
+      "lat": 4.6960266,
+      "lon": -74.1674218,
       "location_type": "exacta",
       "zonaConsulta": "PUENTE GRANDE",
       "zonaSlug": "puente-grande",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +488,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-16",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 274700000,
+      "area": 36.0,
+      "precioM2": 7630556,
+      "administracion": null,
+      "barrio": "PUENTE GRANDE",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/proyectos-vivienda/senderos-de-fontibon-apartamentos-en-venta-en-fontibon-bogota/7012714",
+      "titulo": "SENDEROS DE FONTIBON, Apartamentos en Venta en Fontibon, Bogotá",
+      "id_domus": "7012714",
+      "fechaPublicacion": "2022-02-01",
+      "lat": "4.6928602",
+      "lon": "-74.1620748",
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE GRANDE",
+      "zonaSlug": "puente-grande",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +642,38 @@
       "fechaPublicacion": "2025-01-31",
       "lat": 4.6949413,
       "lon": -74.1673674,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE GRANDE",
+      "zonaSlug": "puente-grande",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 245000000,
+      "area": 50.0,
+      "precioM2": 4900000,
+      "administracion": 190000.0,
+      "barrio": "PUENTE GRANDE",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194529159",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194529159",
+      "fechaPublicacion": "2026-11-10",
+      "lat": 4.695455473774,
+      "lon": -74.167808305796,
       "location_type": "exacta",
       "zonaConsulta": "PUENTE GRANDE",
       "zonaSlug": "puente-grande",
