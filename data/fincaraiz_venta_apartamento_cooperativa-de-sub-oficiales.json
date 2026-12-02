@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 17,
+  "total": 21,
   "zona": "COOPERATIVA DE SUB-OFICIALES",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.22 01:43",
+  "generado": "2026.DIC.02 07:20",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,26 +14,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 613000000,
-      "area": 91.0,
-      "precioM2": 6736264,
-      "administracion": 443203.0,
+      "precio": 280000000,
+      "area": 40.0,
+      "precioM2": 7000000,
+      "administracion": null,
       "barrio": "COOPERATIVA DE SUB-OFICIALES",
       "upl": "Tintal",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 4,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-kennedy-bogota/194424794",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-kennedy-bogota/194668225",
       "titulo": "Apartamento en Venta en Kennedy, Bogotá",
-      "id_domus": "194424794",
-      "fechaPublicacion": "2026-10-19",
-      "lat": 4.6375552,
-      "lon": -74.1279816,
+      "id_domus": "194668225",
+      "fechaPublicacion": "2026-11-26",
+      "lat": 4.6393293,
+      "lon": -74.1277207,
       "location_type": "exacta",
       "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
       "zonaSlug": "cooperativa-de-sub-oficiales",
@@ -110,9 +110,9 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 273000000,
+      "precio": 280000000,
       "area": 41.0,
-      "precioM2": 6658537,
+      "precioM2": 6829268,
       "administracion": 180000.0,
       "barrio": "COOPERATIVA DE SUB-OFICIALES",
       "upl": "Tintal",
@@ -174,6 +174,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 245000000,
+      "area": 42.0,
+      "precioM2": 5833333,
+      "administracion": 160000.0,
+      "barrio": "COOPERATIVA DE SUB-OFICIALES",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-alsacia-bogota/194663187",
+      "titulo": "Apartamento en Venta en Ciudad alsacia, Bogotá",
+      "id_domus": "194663187",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.63853,
+      "lon": -74.12777,
+      "location_type": "exacta",
+      "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
+      "zonaSlug": "cooperativa-de-sub-oficiales",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 230000000,
       "area": 41.0,
       "precioM2": 5609756,
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +296,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 252200000,
+      "area": 41.0,
+      "precioM2": 6151220,
+      "administracion": 150000.0,
+      "barrio": "COOPERATIVA DE SUB-OFICIALES",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-alsacia-bogota/194682968",
+      "titulo": "Apartamento en Venta en Ciudad alsacia, Bogotá",
+      "id_domus": "194682968",
+      "fechaPublicacion": "2026-11-30",
+      "lat": 4.6420587,
+      "lon": -74.1290828,
+      "location_type": "exacta",
+      "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
+      "zonaSlug": "cooperativa-de-sub-oficiales",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -392,15 +456,47 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 260000000,
+      "precio": 269000000,
       "area": 41.0,
-      "precioM2": 6341463,
+      "precioM2": 6560976,
+      "administracion": null,
+      "barrio": "COOPERATIVA DE SUB-OFICIALES",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-alsacia-bogota/194676085",
+      "titulo": "Apartamento en Venta en Ciudad alsacia, Bogotá",
+      "id_domus": "194676085",
+      "fechaPublicacion": "2026-11-27",
+      "lat": 4.6393293,
+      "lon": -74.1277207,
+      "location_type": "exacta",
+      "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
+      "zonaSlug": "cooperativa-de-sub-oficiales",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 252000000,
+      "area": 41.0,
+      "precioM2": 6146341,
       "administracion": 134000.0,
       "barrio": "COOPERATIVA DE SUB-OFICIALES",
       "upl": "Tintal",
@@ -424,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +584,71 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 613000000,
+      "area": 91.0,
+      "precioM2": 6736264,
+      "administracion": 443203.0,
+      "barrio": "COOPERATIVA DE SUB-OFICIALES",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-kennedy-bogota/194424794",
+      "titulo": "Apartamento en Venta en Kennedy, Bogotá",
+      "id_domus": "194424794",
+      "fechaPublicacion": "2026-10-19",
+      "lat": 4.6375552,
+      "lon": -74.1279816,
+      "location_type": "exacta",
+      "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
+      "zonaSlug": "cooperativa-de-sub-oficiales",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 285000000,
+      "area": 40.0,
+      "precioM2": 7125000,
+      "administracion": null,
+      "barrio": "VILLA ALSACIA",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-villa-alsacia-bogota/194646762",
+      "titulo": "Apartamento en Venta en Villa alsacia, Bogotá",
+      "id_domus": "194646762",
+      "fechaPublicacion": "2026-11-23",
+      "lat": 4.640876217894,
+      "lon": -74.128468036652,
+      "location_type": "exacta",
+      "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
+      "zonaSlug": "cooperativa-de-sub-oficiales",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],
@@ -514,38 +674,6 @@
       "fechaPublicacion": "2026-11-09",
       "lat": 4.6393293,
       "lon": -74.1277207,
-      "location_type": "exacta",
-      "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
-      "zonaSlug": "cooperativa-de-sub-oficiales",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-17",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 300000000,
-      "area": 40.0,
-      "precioM2": 7500000,
-      "administracion": null,
-      "barrio": "COOPERATIVA DE SUB-OFICIALES",
-      "upl": "Tintal",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-alsacia-bogota/193595681",
-      "titulo": "Apartamento en Venta en Ciudad alsacia, Bogotá",
-      "id_domus": "193595681",
-      "fechaPublicacion": "2026-04-06",
-      "lat": 4.6420587,
-      "lon": -74.1290828,
       "location_type": "exacta",
       "zonaConsulta": "COOPERATIVA DE SUB-OFICIALES",
       "zonaSlug": "cooperativa-de-sub-oficiales",

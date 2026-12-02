@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 18,
+  "total": 16,
   "zona": "EL CEREZO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.24 03:31",
+  "generado": "2026.DIC.02 07:20",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 345000000,
+      "area": 62.0,
+      "precioM2": 5564516,
+      "administracion": 236974.0,
+      "barrio": "USAQUEN",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usaquen-bogota/194512054",
+      "titulo": "Apartamento en Venta en Usaquen, Bogotá",
+      "id_domus": "194512054",
+      "fechaPublicacion": "2026-11-05",
+      "lat": 4.763032542331,
+      "lon": -74.041361706672,
+      "location_type": "exacta",
+      "zonaConsulta": "EL CEREZO",
+      "zonaSlug": "el-cerezo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-03-02",
       "lat": 4.7636428,
       "lon": -74.0437035,
-      "location_type": "exacta",
-      "zonaConsulta": "EL CEREZO",
-      "zonaSlug": "el-cerezo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 320000000,
-      "area": 72.0,
-      "precioM2": 4444444,
-      "administracion": 410000.0,
-      "barrio": "VERBENAL SAN ANTONIO",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-verbenal-san-antonio-bogota/194536427",
-      "titulo": "Apartamento en Venta en Verbenal san antonio, Bogotá",
-      "id_domus": "194536427",
-      "fechaPublicacion": "2026-11-10",
-      "lat": 4.764114,
-      "lon": -74.040262,
       "location_type": "exacta",
       "zonaConsulta": "EL CEREZO",
       "zonaSlug": "el-cerezo",
@@ -270,38 +270,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 570000000,
-      "area": 102.0,
-      "precioM2": 5588235,
-      "administracion": 456902.0,
-      "barrio": "EL CEREZO",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-maranta-iii-sector-bogota/194088152",
-      "titulo": "Apartamento en Venta en Maranta iii sector, Bogotá",
-      "id_domus": "194088152",
-      "fechaPublicacion": "2026-08-07",
-      "lat": 4.7634855,
-      "lon": -74.0434691,
-      "location_type": "exacta",
-      "zonaConsulta": "EL CEREZO",
-      "zonaSlug": "el-cerezo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 345000000,
       "area": 62.0,
       "precioM2": 5564516,
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -456,39 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 345000000,
-      "area": 62.0,
-      "precioM2": 5564516,
-      "administracion": 236974.0,
-      "barrio": "USAQUEN",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usaquen-bogota/194512054",
-      "titulo": "Apartamento en Venta en Usaquen, Bogotá",
-      "id_domus": "194512054",
-      "fechaPublicacion": "2026-11-05",
-      "lat": 4.763032542331,
-      "lon": -74.041361706672,
-      "location_type": "exacta",
-      "zonaConsulta": "EL CEREZO",
-      "zonaSlug": "el-cerezo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-16",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],

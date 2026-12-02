@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 14,
+  "total": 16,
   "zona": "VERGEL OCCIDENTAL",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.22 01:43",
+  "generado": "2026.DIC.02 07:20",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 327000000,
+      "area": 69.0,
+      "precioM2": 4739130,
+      "administracion": null,
+      "barrio": "EL TINTAL",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-tintal-bogota/194645253",
+      "titulo": "Apartamento en Venta en El tintal, Bogotá",
+      "id_domus": "194645253",
+      "fechaPublicacion": "2026-11-23",
+      "lat": 4.653274,
+      "lon": -74.14057,
+      "location_type": "exacta",
+      "zonaConsulta": "VERGEL OCCIDENTAL",
+      "zonaSlug": "vergel-occidental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -34,38 +66,6 @@
       "fechaPublicacion": "2026-11-15",
       "lat": 4.6471537,
       "lon": -74.1398006,
-      "location_type": "exacta",
-      "zonaConsulta": "VERGEL OCCIDENTAL",
-      "zonaSlug": "vergel-occidental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 420000000,
-      "area": 88.0,
-      "precioM2": 4772727,
-      "administracion": 300000.0,
-      "barrio": "VERGEL OCCIDENTAL",
-      "upl": "Tintal",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-andalucia-bogota/192909401",
-      "titulo": "Apartamento en Venta en Andalucia, Bogotá",
-      "id_domus": "192909401",
-      "fechaPublicacion": "2025-09-24",
-      "lat": 4.6537731,
-      "lon": -74.1402965,
       "location_type": "exacta",
       "zonaConsulta": "VERGEL OCCIDENTAL",
       "zonaSlug": "vergel-occidental",
@@ -142,38 +142,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 255000000,
-      "area": 38.0,
-      "precioM2": 6710526,
-      "administracion": null,
-      "barrio": "VERGEL OCCIDENTAL",
-      "upl": "Tintal",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-felicidad-bogota/193934762",
-      "titulo": "Apartamento en Venta en La felicidad, Bogotá",
-      "id_domus": "193934762",
-      "fechaPublicacion": "2026-06-30",
-      "lat": 4.656222,
-      "lon": -74.137235,
-      "location_type": "exacta",
-      "zonaConsulta": "VERGEL OCCIDENTAL",
-      "zonaSlug": "vergel-occidental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 308000000,
       "area": 35.0,
       "precioM2": 8800000,
@@ -194,6 +162,38 @@
       "fechaPublicacion": "2026-06-04",
       "lat": 4.6535704,
       "lon": -74.1422408,
+      "location_type": "exacta",
+      "zonaConsulta": "VERGEL OCCIDENTAL",
+      "zonaSlug": "vergel-occidental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 245000000,
+      "area": 47.0,
+      "precioM2": 5212766,
+      "administracion": 143616.0,
+      "barrio": "VALLADOLID",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-valladolid-bogota/194649185",
+      "titulo": "Apartamento en Venta en Valladolid, Bogotá",
+      "id_domus": "194649185",
+      "fechaPublicacion": "2026-11-23",
+      "lat": 4.6489736117261,
+      "lon": -74.141492843628,
       "location_type": "exacta",
       "zonaConsulta": "VERGEL OCCIDENTAL",
       "zonaSlug": "vergel-occidental",
@@ -238,6 +238,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 253000000,
+      "area": 45.0,
+      "precioM2": 5622222,
+      "administracion": 161509.0,
+      "barrio": "RENANIA URAPANES",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-renania-urapanes-bogota/194660141",
+      "titulo": "Apartamento en Venta en Renania urapanes, Bogotá",
+      "id_domus": "194660141",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6511123160407,
+      "lon": -74.13745880127,
+      "location_type": "exacta",
+      "zonaConsulta": "VERGEL OCCIDENTAL",
+      "zonaSlug": "vergel-occidental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 295000000,
       "area": 54.0,
       "precioM2": 5462963,
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +360,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 230000000,
+      "area": 50.0,
+      "precioM2": 4600000,
+      "administracion": 120000.0,
+      "barrio": "VALLADOLID",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-valladolid-bogota/194677838",
+      "titulo": "Apartamento en Venta en Valladolid, Bogotá",
+      "id_domus": "194677838",
+      "fechaPublicacion": "2026-11-28",
+      "lat": 4.6533205,
+      "lon": -74.1412006,
+      "location_type": "exacta",
+      "zonaConsulta": "VERGEL OCCIDENTAL",
+      "zonaSlug": "vergel-occidental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
