@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-02T01:17:44",
-  "generado_humano": "2026.DIC.02 01:17",
-  "grupo_actual": "barrios_res",
+  "generado": "2026-12-02T04:13:36",
+  "generado_humano": "2026.DIC.02 04:13",
+  "grupo_actual": "barrios",
   "ciudad": "bogota",
   "datasets": [
     {
@@ -12074,7 +12074,7 @@
       "clave": "venta_oficina_bellavista",
       "etiqueta": "Venta - Oficina - BELLAVISTA",
       "archivo": "venta_oficina_bellavista.json",
-      "total": 14,
+      "total": 17,
       "operacion": "venta",
       "tipo": "oficina",
       "zona": "BELLAVISTA",
@@ -12086,13 +12086,13 @@
       "clave": "arriendo_oficina_bellavista",
       "etiqueta": "Arriendo - Oficina - BELLAVISTA",
       "archivo": "arriendo_oficina_bellavista.json",
-      "total": 48,
+      "total": 46,
       "operacion": "arriendo",
       "tipo": "oficina",
       "zona": "BELLAVISTA",
       "slug": "bellavista",
       "origen": "barrio",
-      "segundos": 6.8
+      "segundos": 6.9
     },
     {
       "clave": "venta_bodega_bellavista",
@@ -12104,43 +12104,43 @@
       "zona": "BELLAVISTA",
       "slug": "bellavista",
       "origen": "barrio",
-      "segundos": 4.3
+      "segundos": 4.6
     },
     {
       "clave": "arriendo_bodega_bellavista",
       "etiqueta": "Arriendo - Bodega - BELLAVISTA",
       "archivo": "arriendo_bodega_bellavista.json",
-      "total": 3,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "bodega",
+      "zona": "BELLAVISTA",
+      "slug": "bellavista",
+      "origen": "barrio",
+      "segundos": 4.8
+    },
+    {
+      "clave": "venta_edificio_bellavista",
+      "etiqueta": "Venta - Edificio - BELLAVISTA",
+      "archivo": "venta_edificio_bellavista.json",
+      "total": 47,
+      "operacion": "venta",
+      "tipo": "edificio",
       "zona": "BELLAVISTA",
       "slug": "bellavista",
       "origen": "barrio",
       "segundos": 6.8
     },
     {
-      "clave": "venta_edificio_bellavista",
-      "etiqueta": "Venta - Edificio - BELLAVISTA",
-      "archivo": "venta_edificio_bellavista.json",
-      "total": 50,
-      "operacion": "venta",
-      "tipo": "edificio",
-      "zona": "BELLAVISTA",
-      "slug": "bellavista",
-      "origen": "barrio",
-      "segundos": 7.0
-    },
-    {
       "clave": "arriendo_edificio_bellavista",
       "etiqueta": "Arriendo - Edificio - BELLAVISTA",
       "archivo": "arriendo_edificio_bellavista.json",
-      "total": 50,
+      "total": 49,
       "operacion": "arriendo",
       "tipo": "edificio",
       "zona": "BELLAVISTA",
       "slug": "bellavista",
       "origen": "barrio",
-      "segundos": 6.9
+      "segundos": 6.7
     },
     {
       "clave": "venta_local_bellavista",
@@ -12158,37 +12158,37 @@
       "clave": "arriendo_local_bellavista",
       "etiqueta": "Arriendo - Local - BELLAVISTA",
       "archivo": "arriendo_local_bellavista.json",
-      "total": 13,
+      "total": 12,
       "operacion": "arriendo",
       "tipo": "local",
       "zona": "BELLAVISTA",
       "slug": "bellavista",
       "origen": "barrio",
-      "segundos": 7.0
+      "segundos": 6.7
     },
     {
       "clave": "venta_lote_bellavista",
       "etiqueta": "Venta - Lote - BELLAVISTA",
       "archivo": "venta_lote_bellavista.json",
-      "total": 50,
+      "total": 0,
       "operacion": "venta",
       "tipo": "lote",
       "zona": "BELLAVISTA",
       "slug": "bellavista",
       "origen": "barrio",
-      "segundos": 6.8
+      "segundos": 4.4
     },
     {
       "clave": "arriendo_lote_bellavista",
       "etiqueta": "Arriendo - Lote - BELLAVISTA",
       "archivo": "arriendo_lote_bellavista.json",
-      "total": 50,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "lote",
       "zona": "BELLAVISTA",
       "slug": "bellavista",
       "origen": "barrio",
-      "segundos": 6.9
+      "segundos": 4.4
     },
     {
       "clave": "venta_oficina_bosque-calderon",
@@ -132080,7 +132080,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 6.9
+      "segundos": 4.4
     },
     {
       "clave": "arriendo_oficina_atlanta",
@@ -132092,7 +132092,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 4.9
+      "segundos": 4.4
     },
     {
       "clave": "venta_bodega_atlanta",
@@ -132104,7 +132104,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 4.7
+      "segundos": 4.4
     },
     {
       "clave": "arriendo_bodega_atlanta",
@@ -132116,19 +132116,19 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 4.8
+      "segundos": 4.4
     },
     {
       "clave": "venta_edificio_atlanta",
       "etiqueta": "Venta - Edificio - ATLANTA",
       "archivo": "venta_edificio_atlanta.json",
-      "total": 50,
+      "total": 49,
       "operacion": "venta",
       "tipo": "edificio",
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 6.9
+      "segundos": 6.7
     },
     {
       "clave": "arriendo_edificio_atlanta",
@@ -132140,7 +132140,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 7.0
+      "segundos": 6.7
     },
     {
       "clave": "venta_local_atlanta",
@@ -132152,7 +132152,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 4.5
+      "segundos": 4.3
     },
     {
       "clave": "arriendo_local_atlanta",
@@ -132164,7 +132164,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 4.4
+      "segundos": 4.1
     },
     {
       "clave": "venta_lote_atlanta",
@@ -132176,7 +132176,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 4.6
+      "segundos": 4.3
     },
     {
       "clave": "arriendo_lote_atlanta",
@@ -132188,7 +132188,7 @@
       "zona": "ATLANTA",
       "slug": "atlanta",
       "origen": "barrio",
-      "segundos": 4.6
+      "segundos": 4.3
     },
     {
       "clave": "venta_oficina_guadalupe",
@@ -139269,6 +139269,726 @@
       "slug": "arborizadora-alta",
       "origen": "barrio",
       "segundos": 5.0
+    },
+    {
+      "clave": "venta_oficina_arborizadora-alta-ii",
+      "etiqueta": "Venta - Oficina - ARBORIZADORA ALTA  II",
+      "archivo": "venta_oficina_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 7.5
+    },
+    {
+      "clave": "arriendo_oficina_arborizadora-alta-ii",
+      "etiqueta": "Arriendo - Oficina - ARBORIZADORA ALTA  II",
+      "archivo": "arriendo_oficina_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_bodega_arborizadora-alta-ii",
+      "etiqueta": "Venta - Bodega - ARBORIZADORA ALTA  II",
+      "archivo": "venta_bodega_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_bodega_arborizadora-alta-ii",
+      "etiqueta": "Arriendo - Bodega - ARBORIZADORA ALTA  II",
+      "archivo": "arriendo_bodega_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 4.7
+    },
+    {
+      "clave": "venta_edificio_arborizadora-alta-ii",
+      "etiqueta": "Venta - Edificio - ARBORIZADORA ALTA  II",
+      "archivo": "venta_edificio_arborizadora-alta-ii.json",
+      "total": 49,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 6.9
+    },
+    {
+      "clave": "arriendo_edificio_arborizadora-alta-ii",
+      "etiqueta": "Arriendo - Edificio - ARBORIZADORA ALTA  II",
+      "archivo": "arriendo_edificio_arborizadora-alta-ii.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "venta_local_arborizadora-alta-ii",
+      "etiqueta": "Venta - Local - ARBORIZADORA ALTA  II",
+      "archivo": "venta_local_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_local_arborizadora-alta-ii",
+      "etiqueta": "Arriendo - Local - ARBORIZADORA ALTA  II",
+      "archivo": "arriendo_local_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 4.1
+    },
+    {
+      "clave": "venta_lote_arborizadora-alta-ii",
+      "etiqueta": "Venta - Lote - ARBORIZADORA ALTA  II",
+      "archivo": "venta_lote_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_lote_arborizadora-alta-ii",
+      "etiqueta": "Arriendo - Lote - ARBORIZADORA ALTA  II",
+      "archivo": "arriendo_lote_arborizadora-alta-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "ARBORIZADORA ALTA  II",
+      "slug": "arborizadora-alta-ii",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_oficina_arborizadora-alta-i",
+      "etiqueta": "Venta - Oficina - ARBORIZADORA ALTA I",
+      "archivo": "venta_oficina_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "arriendo_oficina_arborizadora-alta-i",
+      "etiqueta": "Arriendo - Oficina - ARBORIZADORA ALTA I",
+      "archivo": "arriendo_oficina_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_bodega_arborizadora-alta-i",
+      "etiqueta": "Venta - Bodega - ARBORIZADORA ALTA I",
+      "archivo": "venta_bodega_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_bodega_arborizadora-alta-i",
+      "etiqueta": "Arriendo - Bodega - ARBORIZADORA ALTA I",
+      "archivo": "arriendo_bodega_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_edificio_arborizadora-alta-i",
+      "etiqueta": "Venta - Edificio - ARBORIZADORA ALTA I",
+      "archivo": "venta_edificio_arborizadora-alta-i.json",
+      "total": 49,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "arriendo_edificio_arborizadora-alta-i",
+      "etiqueta": "Arriendo - Edificio - ARBORIZADORA ALTA I",
+      "archivo": "arriendo_edificio_arborizadora-alta-i.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "venta_local_arborizadora-alta-i",
+      "etiqueta": "Venta - Local - ARBORIZADORA ALTA I",
+      "archivo": "venta_local_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_local_arborizadora-alta-i",
+      "etiqueta": "Arriendo - Local - ARBORIZADORA ALTA I",
+      "archivo": "arriendo_local_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "venta_lote_arborizadora-alta-i",
+      "etiqueta": "Venta - Lote - ARBORIZADORA ALTA I",
+      "archivo": "venta_lote_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "arriendo_lote_arborizadora-alta-i",
+      "etiqueta": "Arriendo - Lote - ARBORIZADORA ALTA I",
+      "archivo": "arriendo_lote_arborizadora-alta-i.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "ARBORIZADORA ALTA I",
+      "slug": "arborizadora-alta-i",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_oficina_arborizadora-baja",
+      "etiqueta": "Venta - Oficina - ARBORIZADORA BAJA",
+      "archivo": "venta_oficina_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "arriendo_oficina_arborizadora-baja",
+      "etiqueta": "Arriendo - Oficina - ARBORIZADORA BAJA",
+      "archivo": "arriendo_oficina_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_bodega_arborizadora-baja",
+      "etiqueta": "Venta - Bodega - ARBORIZADORA BAJA",
+      "archivo": "venta_bodega_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_bodega_arborizadora-baja",
+      "etiqueta": "Arriendo - Bodega - ARBORIZADORA BAJA",
+      "archivo": "arriendo_bodega_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_edificio_arborizadora-baja",
+      "etiqueta": "Venta - Edificio - ARBORIZADORA BAJA",
+      "archivo": "venta_edificio_arborizadora-baja.json",
+      "total": 49,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "arriendo_edificio_arborizadora-baja",
+      "etiqueta": "Arriendo - Edificio - ARBORIZADORA BAJA",
+      "archivo": "arriendo_edificio_arborizadora-baja.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "venta_local_arborizadora-baja",
+      "etiqueta": "Venta - Local - ARBORIZADORA BAJA",
+      "archivo": "venta_local_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.1
+    },
+    {
+      "clave": "arriendo_local_arborizadora-baja",
+      "etiqueta": "Arriendo - Local - ARBORIZADORA BAJA",
+      "archivo": "arriendo_local_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "venta_lote_arborizadora-baja",
+      "etiqueta": "Venta - Lote - ARBORIZADORA BAJA",
+      "archivo": "venta_lote_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_lote_arborizadora-baja",
+      "etiqueta": "Arriendo - Lote - ARBORIZADORA BAJA",
+      "archivo": "arriendo_lote_arborizadora-baja.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "ARBORIZADORA BAJA",
+      "slug": "arborizadora-baja",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_oficina_barlovento",
+      "etiqueta": "Venta - Oficina - BARLOVENTO",
+      "archivo": "venta_oficina_barlovento.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_oficina_barlovento",
+      "etiqueta": "Arriendo - Oficina - BARLOVENTO",
+      "archivo": "arriendo_oficina_barlovento.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_bodega_barlovento",
+      "etiqueta": "Venta - Bodega - BARLOVENTO",
+      "archivo": "venta_bodega_barlovento.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_bodega_barlovento",
+      "etiqueta": "Arriendo - Bodega - BARLOVENTO",
+      "archivo": "arriendo_bodega_barlovento.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_edificio_barlovento",
+      "etiqueta": "Venta - Edificio - BARLOVENTO",
+      "archivo": "venta_edificio_barlovento.json",
+      "total": 49,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "arriendo_edificio_barlovento",
+      "etiqueta": "Arriendo - Edificio - BARLOVENTO",
+      "archivo": "arriendo_edificio_barlovento.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "venta_local_barlovento",
+      "etiqueta": "Venta - Local - BARLOVENTO",
+      "archivo": "venta_local_barlovento.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_local_barlovento",
+      "etiqueta": "Arriendo - Local - BARLOVENTO",
+      "archivo": "arriendo_local_barlovento.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "venta_lote_barlovento",
+      "etiqueta": "Venta - Lote - BARLOVENTO",
+      "archivo": "venta_lote_barlovento.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_lote_barlovento",
+      "etiqueta": "Arriendo - Lote - BARLOVENTO",
+      "archivo": "arriendo_lote_barlovento.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "BARLOVENTO",
+      "slug": "barlovento",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_oficina_candelaria-la-nueva",
+      "etiqueta": "Venta - Oficina - CANDELARIA LA NUEVA",
+      "archivo": "venta_oficina_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "arriendo_oficina_candelaria-la-nueva",
+      "etiqueta": "Arriendo - Oficina - CANDELARIA LA NUEVA",
+      "archivo": "arriendo_oficina_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "venta_bodega_candelaria-la-nueva",
+      "etiqueta": "Venta - Bodega - CANDELARIA LA NUEVA",
+      "archivo": "venta_bodega_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.1
+    },
+    {
+      "clave": "arriendo_bodega_candelaria-la-nueva",
+      "etiqueta": "Arriendo - Bodega - CANDELARIA LA NUEVA",
+      "archivo": "arriendo_bodega_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_edificio_candelaria-la-nueva",
+      "etiqueta": "Venta - Edificio - CANDELARIA LA NUEVA",
+      "archivo": "venta_edificio_candelaria-la-nueva.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "arriendo_edificio_candelaria-la-nueva",
+      "etiqueta": "Arriendo - Edificio - CANDELARIA LA NUEVA",
+      "archivo": "arriendo_edificio_candelaria-la-nueva.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "venta_local_candelaria-la-nueva",
+      "etiqueta": "Venta - Local - CANDELARIA LA NUEVA",
+      "archivo": "venta_local_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_local_candelaria-la-nueva",
+      "etiqueta": "Arriendo - Local - CANDELARIA LA NUEVA",
+      "archivo": "arriendo_local_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.1
+    },
+    {
+      "clave": "venta_lote_candelaria-la-nueva",
+      "etiqueta": "Venta - Lote - CANDELARIA LA NUEVA",
+      "archivo": "venta_lote_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_lote_candelaria-la-nueva",
+      "etiqueta": "Arriendo - Lote - CANDELARIA LA NUEVA",
+      "archivo": "arriendo_lote_candelaria-la-nueva.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "CANDELARIA LA NUEVA",
+      "slug": "candelaria-la-nueva",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_oficina_caracoli",
+      "etiqueta": "Venta - Oficina - CARACOLI",
+      "archivo": "venta_oficina_caracoli.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_oficina_caracoli",
+      "etiqueta": "Arriendo - Oficina - CARACOLI",
+      "archivo": "arriendo_oficina_caracoli.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_bodega_caracoli",
+      "etiqueta": "Venta - Bodega - CARACOLI",
+      "archivo": "venta_bodega_caracoli.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "arriendo_bodega_caracoli",
+      "etiqueta": "Arriendo - Bodega - CARACOLI",
+      "archivo": "arriendo_bodega_caracoli.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_edificio_caracoli",
+      "etiqueta": "Venta - Edificio - CARACOLI",
+      "archivo": "venta_edificio_caracoli.json",
+      "total": 40,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "arriendo_edificio_caracoli",
+      "etiqueta": "Arriendo - Edificio - CARACOLI",
+      "archivo": "arriendo_edificio_caracoli.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "venta_local_caracoli",
+      "etiqueta": "Venta - Local - CARACOLI",
+      "archivo": "venta_local_caracoli.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_local_caracoli",
+      "etiqueta": "Arriendo - Local - CARACOLI",
+      "archivo": "arriendo_local_caracoli.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_lote_caracoli",
+      "etiqueta": "Venta - Lote - CARACOLI",
+      "archivo": "venta_lote_caracoli.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.7
+    },
+    {
+      "clave": "arriendo_lote_caracoli",
+      "etiqueta": "Arriendo - Lote - CARACOLI",
+      "archivo": "arriendo_lote_caracoli.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "CARACOLI",
+      "slug": "caracoli",
+      "origen": "barrio",
+      "segundos": 4.7
     }
   ],
   "consolidados": {
