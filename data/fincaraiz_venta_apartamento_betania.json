@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "zona": "BETANIA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.28 00:45",
+  "generado": "2026.DIC.03 12:06",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,70 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 187000000,
+      "area": 50.0,
+      "precioM2": 3740000,
+      "administracion": 89674.0,
+      "barrio": "BOSA",
+      "upl": "Edén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosa-bogota/194697969",
+      "titulo": "Apartamento en Venta en Bosa, Bogotá",
+      "id_domus": "194697969",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.6249333,
+      "lon": -74.1806888,
+      "location_type": "exacta",
+      "zonaConsulta": "BETANIA",
+      "zonaSlug": "betania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 11000000000,
+      "area": 600.0,
+      "precioM2": 18333333,
+      "administracion": 5000000.0,
+      "barrio": "LA CABRERA",
+      "upl": "Edén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 5,
+      "banos": 7,
+      "parqueaderos": 4.0,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-cabrera-bogota/8277748",
+      "titulo": "Apartamento en Venta en La cabrera, Bogotá",
+      "id_domus": "8277748",
+      "fechaPublicacion": "2023-10-12",
+      "lat": 4.6279713,
+      "lon": -74.1777274,
+      "location_type": "exacta",
+      "zonaConsulta": "BETANIA",
+      "zonaSlug": "betania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 298000000,
       "area": 43.0,
       "precioM2": 6930233,
@@ -72,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -130,38 +194,6 @@
       "fechaPublicacion": "2026-09-29",
       "lat": 4.6274271,
       "lon": -74.181928,
-      "location_type": "exacta",
-      "zonaConsulta": "BETANIA",
-      "zonaSlug": "betania",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 11000000000,
-      "area": 600.0,
-      "precioM2": 18333333,
-      "administracion": 5000000.0,
-      "barrio": "LA CABRERA",
-      "upl": "Edén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 5,
-      "banos": 7,
-      "parqueaderos": 4.0,
-      "estrato": 6.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-cabrera-bogota/8277748",
-      "titulo": "Apartamento en Venta en La cabrera, Bogotá",
-      "id_domus": "8277748",
-      "fechaPublicacion": "2023-10-12",
-      "lat": 4.6279713,
-      "lon": -74.1777274,
       "location_type": "exacta",
       "zonaConsulta": "BETANIA",
       "zonaSlug": "betania",
