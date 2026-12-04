@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "zona": "LAGO DE SUBA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.23 02:02",
+  "generado": "2026.DIC.04 18:31",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 200000000,
-      "area": 53.0,
-      "precioM2": 3773585,
-      "administracion": 120000.0,
-      "barrio": "LAGO DE SUBA",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-lago-de-suba-bogota/194532422",
-      "titulo": "Apartamento en Venta en Lago de suba, Bogotá",
-      "id_domus": "194532422",
-      "fechaPublicacion": "2026-11-10",
-      "lat": 4.729121,
-      "lon": -74.0997479,
-      "location_type": "exacta",
-      "zonaConsulta": "LAGO DE SUBA",
-      "zonaSlug": "lago-de-suba",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -104,16 +72,16 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 190000000,
-      "area": 52.0,
-      "precioM2": 3653846,
-      "administracion": 119000.0,
+      "precio": 200000000,
+      "area": 53.0,
+      "precioM2": 3773585,
+      "administracion": 120000.0,
       "barrio": "LAGO DE SUBA",
       "upl": "Rincón de Suba",
       "ciudad": "Bogotá",
@@ -124,10 +92,10 @@
       "estrato": 2,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-corinto-de-suba-bogota/194501974",
-      "titulo": "Apartamento en Venta en Corinto de suba, Bogotá",
-      "id_domus": "194501974",
-      "fechaPublicacion": "2026-11-04",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-lago-de-suba-bogota/194532422",
+      "titulo": "Apartamento en Venta en Lago de suba, Bogotá",
+      "id_domus": "194532422",
+      "fechaPublicacion": "2026-11-10",
       "lat": 4.729121,
       "lon": -74.0997479,
       "location_type": "exacta",

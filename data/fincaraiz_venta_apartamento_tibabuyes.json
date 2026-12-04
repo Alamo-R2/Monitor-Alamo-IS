@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 11,
+  "total": 9,
   "zona": "TIBABUYES",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.23 15:29",
+  "generado": "2026.DIC.04 18:31",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,42 +46,10 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 190000000,
-      "area": 52.0,
-      "precioM2": 3653846,
-      "administracion": 100000.0,
-      "barrio": "TIBABUYES",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": null,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibabuyes-bogota/194070766",
-      "titulo": "Apartamento en Venta en Tibabuyes, Bogotá",
-      "id_domus": "194070766",
-      "fechaPublicacion": "2026-08-04",
-      "lat": 4.7506283,
-      "lon": -74.109426,
-      "location_type": "exacta",
-      "zonaConsulta": "TIBABUYES",
-      "zonaSlug": "tibabuyes",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 220000000,
-      "area": 55.0,
-      "precioM2": 4000000,
-      "administracion": 196000.0,
+      "precio": 260000000,
+      "area": 51.0,
+      "precioM2": 5098039,
+      "administracion": null,
       "barrio": "TIBABUYES",
       "upl": "Rincón de Suba",
       "ciudad": "Bogotá",
@@ -92,19 +60,19 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibabuyes-bogota/194632512",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibabuyes-bogota/194377120",
       "titulo": "Apartamento en Venta en Tibabuyes, Bogotá",
-      "id_domus": "194632512",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.7520831,
-      "lon": -74.108855,
+      "id_domus": "194377120",
+      "fechaPublicacion": "2026-10-08",
+      "lat": 4.7378226,
+      "lon": -74.1012386,
       "location_type": "exacta",
       "zonaConsulta": "TIBABUYES",
       "zonaSlug": "tibabuyes",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -136,39 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 240000000,
-      "area": 55.0,
-      "precioM2": 4363636,
-      "administracion": 130000.0,
-      "barrio": "TIBABUYES",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2.0,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibabuyes-bogota/194232048",
-      "titulo": "Apartamento en Venta en Tibabuyes, Bogotá",
-      "id_domus": "194232048",
-      "fechaPublicacion": "2026-09-09",
-      "lat": 4.7587214,
-      "lon": -74.1161007,
-      "location_type": "exacta",
-      "zonaConsulta": "TIBABUYES",
-      "zonaSlug": "tibabuyes",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +136,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 190000000,
+      "area": 52.0,
+      "precioM2": 3653846,
+      "administracion": 100000.0,
+      "barrio": "TIBABUYES",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": null,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibabuyes-bogota/194070766",
+      "titulo": "Apartamento en Venta en Tibabuyes, Bogotá",
+      "id_domus": "194070766",
+      "fechaPublicacion": "2026-08-04",
+      "lat": 4.7506283,
+      "lon": -74.109426,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBABUYES",
+      "zonaSlug": "tibabuyes",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -232,15 +200,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 230000000,
+      "precio": 235000000,
       "area": 49.0,
-      "precioM2": 4693878,
+      "precioM2": 4795918,
       "administracion": 170000.0,
       "barrio": "TIBABUYES",
       "upl": "Rincón de Suba",
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -322,38 +290,6 @@
       "fechaPublicacion": "2026-04-13",
       "lat": 4.7511763,
       "lon": -74.0997758,
-      "location_type": "exacta",
-      "zonaConsulta": "TIBABUYES",
-      "zonaSlug": "tibabuyes",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 260000000,
-      "area": 51.0,
-      "precioM2": 5098039,
-      "administracion": null,
-      "barrio": "TIBABUYES",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2.0,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibabuyes-bogota/194377120",
-      "titulo": "Apartamento en Venta en Tibabuyes, Bogotá",
-      "id_domus": "194377120",
-      "fechaPublicacion": "2026-10-08",
-      "lat": 4.7378226,
-      "lon": -74.1012386,
       "location_type": "exacta",
       "zonaConsulta": "TIBABUYES",
       "zonaSlug": "tibabuyes",

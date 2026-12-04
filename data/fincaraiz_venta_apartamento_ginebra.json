@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.28 23:01",
+  "generado": "2026.DIC.04 18:31",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2200000000,
+      "area": 220.0,
+      "precioM2": 10000000,
+      "administracion": 2107500.0,
+      "barrio": "GINEBRA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 4,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ub-bosques-de-medina-bogota/194703839",
+      "titulo": "Apartamento en Venta en Ub. bosques de medina, Bogotá",
+      "id_domus": "194703839",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.7110953,
+      "lon": -74.0263401,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,39 +72,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1560000000,
-      "area": 215.0,
-      "precioM2": 7255814,
-      "administracion": 1450000.0,
-      "barrio": "BELLA SUIZA",
+      "precio": 2400000000,
+      "area": 267.0,
+      "precioM2": 8988764,
+      "administracion": 2050000.0,
+      "barrio": "BOSQUE MEDINA",
       "upl": "Usaquén",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 4,
-      "banos": 5,
+      "habitaciones": 3,
+      "banos": 4,
       "parqueaderos": 2,
-      "estrato": 5,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bella-suiza-bogota/193905224",
-      "titulo": "Apartamento en Venta en Bella suiza, Bogotá",
-      "id_domus": "193905224",
-      "fechaPublicacion": "2026-06-22",
-      "lat": 4.707755,
-      "lon": -74.029114,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-medina-bogota/194525713",
+      "titulo": "Apartamento en Venta en Bosque Medina, Bogotá",
+      "id_domus": "194525713",
+      "fechaPublicacion": "2026-11-09",
+      "lat": 4.7110992,
+      "lon": -74.0277516,
       "location_type": "exacta",
       "zonaConsulta": "GINEBRA",
       "zonaSlug": "ginebra",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +232,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1360000000,
+      "area": 176.0,
+      "precioM2": 7727273,
+      "administracion": 1300000.0,
+      "barrio": "GINEBRA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 5,
+      "parqueaderos": 2,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-altos-de-bella-suiza-bogota/194090137",
+      "titulo": "Apartamento en Venta en Altos de Bella Suiza, Bogotá",
+      "id_domus": "194090137",
+      "fechaPublicacion": "2026-08-07",
+      "lat": 4.7125398,
+      "lon": -74.0294194,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -328,39 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1750000000,
-      "area": 200.0,
-      "precioM2": 8750000,
-      "administracion": 1438200.0,
-      "barrio": "GINEBRA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 4,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosques-del-marques-bogota/194478247",
-      "titulo": "Apartamento en Venta en Bosques del Marques, Bogotá",
-      "id_domus": "194478247",
-      "fechaPublicacion": "2026-10-29",
-      "lat": 4.7110953,
-      "lon": -74.0263401,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -456,135 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2500000000,
-      "area": 301.0,
-      "precioM2": 8305648,
-      "administracion": 2652300.0,
-      "barrio": "BOSQUE MEDINA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 4,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-medina-bogota/194470925",
-      "titulo": "Apartamento en Venta en Bosque Medina, Bogotá",
-      "id_domus": "194470925",
-      "fechaPublicacion": "2026-10-28",
-      "lat": 4.710141230221,
-      "lon": -74.026520175975,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-16",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1680000000,
-      "area": 190.0,
-      "precioM2": 8842105,
-      "administracion": 1700000.0,
-      "barrio": "GINEBRA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 4,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ub-bosques-de-medina-bogota/194459011",
-      "titulo": "Apartamento en Venta en Ub. bosques de medina, Bogotá",
-      "id_domus": "194459011",
-      "fechaPublicacion": "2026-10-26",
-      "lat": 4.7115852,
-      "lon": -74.0273183,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-17",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1929000000,
-      "area": 209.0,
-      "precioM2": 9229665,
-      "administracion": 1600000.0,
-      "barrio": "BOSQUE MEDINA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-medina-bogota/193917123",
-      "titulo": "Apartamento en Venta en Bosque Medina, Bogotá",
-      "id_domus": "193917123",
-      "fechaPublicacion": "2026-06-25",
-      "lat": 4.7114423,
-      "lon": -74.0272762,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-18",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2150000000,
-      "area": 275.0,
-      "precioM2": 7818182,
-      "administracion": 1800000.0,
-      "barrio": "BOSQUE MEDINA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-medina-bogota/191402266",
-      "titulo": "Apartamento en  Venta en Bosque Medina, Bogotá",
-      "id_domus": "191402266",
-      "fechaPublicacion": "2024-09-16",
-      "lat": 4.7113803008032,
-      "lon": -74.027300166328,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +578,102 @@
       "fechaPublicacion": "2026-03-16",
       "lat": 4.7076202,
       "lon": -74.0291006,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2100000000,
+      "area": 277.0,
+      "precioM2": 7581227,
+      "administracion": 1900000.0,
+      "barrio": "GINEBRA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 6,
+      "parqueaderos": 3,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosques-del-marques-bogota/194100479",
+      "titulo": "Apartamento en Venta en Bosques del Marques, Bogotá",
+      "id_domus": "194100479",
+      "fechaPublicacion": "2026-08-11",
+      "lat": 4.7116386581764,
+      "lon": -74.027318304974,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2120000000,
+      "area": 300.0,
+      "precioM2": 7066667,
+      "administracion": 1780000.0,
+      "barrio": "USAQUEN",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 6,
+      "parqueaderos": 2,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usaquen-bogota/194172496",
+      "titulo": "Apartamento en Venta en Usaquen, Bogotá",
+      "id_domus": "194172496",
+      "fechaPublicacion": "2026-08-27",
+      "lat": 4.7110953,
+      "lon": -74.0263401,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2100000000,
+      "area": 280.0,
+      "precioM2": 7500000,
+      "administracion": 1300000.0,
+      "barrio": "BOSQUE MEDINA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 4,
+      "parqueaderos": 2,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-medina-bogota/193190524",
+      "titulo": "Apartamento en Venta en Bosque Medina, Bogotá",
+      "id_domus": "193190524",
+      "fechaPublicacion": "2025-12-11",
+      "lat": 4.7097516,
+      "lon": -74.0268335,
       "location_type": "exacta",
       "zonaConsulta": "GINEBRA",
       "zonaSlug": "ginebra",

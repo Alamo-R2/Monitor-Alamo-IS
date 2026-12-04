@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "zona": "SANTA TERESA DE SUBA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.26 14:33",
+  "generado": "2026.DIC.04 18:31",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -110,6 +110,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1500000000,
+      "area": 220.0,
+      "precioM2": 6818182,
+      "administracion": 3200000.0,
+      "barrio": "SANTA TERESA DE SUBA",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 3.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chico-bogota/194689284",
+      "titulo": "Apartamento en Venta en Chico, Bogotá",
+      "id_domus": "194689284",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.7171787,
+      "lon": -74.0992645,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA TERESA DE SUBA",
+      "zonaSlug": "santa-teresa-de-suba",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 310000000,
       "area": 50.0,
       "precioM2": 6200000,
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],

@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "zona": "PARAMO III RURAL",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.23 02:02",
+  "generado": "2026.DIC.04 18:31",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 4500000,
+      "area": 105.0,
+      "precioM2": 42857,
+      "administracion": null,
+      "barrio": "PARAMO III RURAL",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-reservado-bogota/194663061",
+      "titulo": "Apartamento en Arriendo en Chicó Reservado, Bogotá",
+      "id_domus": "194663061",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6799147,
+      "lon": -74.0386442,
+      "location_type": "exacta",
+      "zonaConsulta": "PARAMO III RURAL",
+      "zonaSlug": "paramo-iii-rural",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2590000,
+      "area": 44.0,
+      "precioM2": 58864,
+      "administracion": 310000.0,
+      "barrio": "SANTA ANA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-ana-bogota/194702770",
+      "titulo": "Apartamento en Arriendo en Santa Ana, Bogotá",
+      "id_domus": "194702770",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.6859199854945,
+      "lon": -74.036279960552,
+      "location_type": "exacta",
+      "zonaConsulta": "PARAMO III RURAL",
+      "zonaSlug": "paramo-iii-rural",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -130,38 +194,6 @@
       "fechaPublicacion": "2026-07-07",
       "lat": 4.685809428192,
       "lon": -74.03569146713,
-      "location_type": "exacta",
-      "zonaConsulta": "PARAMO III RURAL",
-      "zonaSlug": "paramo-iii-rural",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 5350000,
-      "area": 90.0,
-      "precioM2": 59444,
-      "administracion": 1392000.0,
-      "barrio": "SANTA ANA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-ana-bogota/193904271",
-      "titulo": "Apartamento en Arriendo en Santa Ana, Bogotá",
-      "id_domus": "193904271",
-      "fechaPublicacion": "2026-06-22",
-      "lat": 4.685814,
-      "lon": -74.0362284,
       "location_type": "exacta",
       "zonaConsulta": "PARAMO III RURAL",
       "zonaSlug": "paramo-iii-rural",

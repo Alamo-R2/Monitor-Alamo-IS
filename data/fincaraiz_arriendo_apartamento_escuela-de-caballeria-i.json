@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.23 02:02",
+  "generado": "2026.DIC.04 18:31",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 15000000,
+      "area": 220.0,
+      "precioM2": 68182,
+      "administracion": null,
+      "barrio": "ESCUELA DE CABALLERIA I",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 5,
+      "parqueaderos": 3,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-ana-oriental-bogota/194631781",
+      "titulo": "Apartamento en Arriendo en Santa ana oriental, Bogotá",
+      "id_domus": "194631781",
+      "fechaPublicacion": "2026-11-19",
+      "lat": 4.6874813,
+      "lon": -74.0341885,
+      "location_type": "exacta",
+      "zonaConsulta": "ESCUELA DE CABALLERIA I",
+      "zonaSlug": "escuela-de-caballeria-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2026-07-07",
       "lat": 4.685809428192,
       "lon": -74.03569146713,
-      "location_type": "exacta",
-      "zonaConsulta": "ESCUELA DE CABALLERIA I",
-      "zonaSlug": "escuela-de-caballeria-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 15000000,
-      "area": 220.0,
-      "precioM2": 68182,
-      "administracion": null,
-      "barrio": "ESCUELA DE CABALLERIA I",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 5,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-ana-oriental-bogota/194631781",
-      "titulo": "Apartamento en Arriendo en Santa ana oriental, Bogotá",
-      "id_domus": "194631781",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6874813,
-      "lon": -74.0341885,
       "location_type": "exacta",
       "zonaConsulta": "ESCUELA DE CABALLERIA I",
       "zonaSlug": "escuela-de-caballeria-i",
