@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.28 17:51",
+  "generado": "2026.DIC.04 08:26",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 549000000,
+      "area": 86.0,
+      "precioM2": 6383721,
+      "administracion": 562000.0,
+      "barrio": "INGEMAR",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/194334117",
+      "titulo": "Apartamento en Venta en Chapinero Alto, Bogotá",
+      "id_domus": "194334117",
+      "fechaPublicacion": "2026-09-29",
+      "lat": 4.6402431,
+      "lon": -74.0595842,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR",
+      "zonaSlug": "ingemar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -25,7 +57,7 @@
       "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bogota-dc-bogota/194520777",
@@ -40,7 +72,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 400000000,
+      "area": 49.0,
+      "precioM2": 8163265,
+      "administracion": 650000.0,
+      "barrio": "INGEMAR",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-chapinero-bogota/194171908",
+      "titulo": "Apartamento en Venta en El Castillo Chapinero, Bogotá",
+      "id_domus": "194171908",
+      "fechaPublicacion": "2026-08-27",
+      "lat": 4.639149,
+      "lon": -74.057774,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR",
+      "zonaSlug": "ingemar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -57,7 +121,7 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/194210710",
@@ -72,7 +136,71 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 625000000,
+      "area": 81.0,
+      "precioM2": 7716049,
+      "administracion": 1018000.0,
+      "barrio": "INGEMAR",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-chapinero-bogota/194683289",
+      "titulo": "Apartamento en Venta en El Castillo Chapinero, Bogotá",
+      "id_domus": "194683289",
+      "fechaPublicacion": "2026-11-30",
+      "lat": 4.642456674316,
+      "lon": -74.057053334106,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR",
+      "zonaSlug": "ingemar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1300000000,
+      "area": 126.0,
+      "precioM2": 10317460,
+      "administracion": null,
+      "barrio": "INGEMAR",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-chapinero-bogota/194690321",
+      "titulo": "Apartamento en Venta en El Castillo Chapinero, Bogotá",
+      "id_domus": "194690321",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.6394389,
+      "lon": -74.0591521,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR",
+      "zonaSlug": "ingemar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -82,18 +210,18 @@
       "area": 97.0,
       "precioM2": 9484536,
       "administracion": 990000.0,
-      "barrio": "INGEMAR",
+      "barrio": "CASTILLA",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-bogota/194531284",
-      "titulo": "Apartamento en Venta en El castillo, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/194531284",
+      "titulo": "Apartamento en Venta en Castilla, Bogotá",
       "id_domus": "194531284",
       "fechaPublicacion": "2026-11-10",
       "lat": 4.640238319822,
@@ -104,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -121,7 +249,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-pardo-rubio-bogota/194363769",
@@ -136,39 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 650000000,
-      "area": 81.0,
-      "precioM2": 8024691,
-      "administracion": 1018000.0,
-      "barrio": "INGEMAR",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 5.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-chapinero-bogota/194261241",
-      "titulo": "Apartamento en Venta en El Castillo Chapinero, Bogotá",
-      "id_domus": "194261241",
-      "fechaPublicacion": "2026-09-15",
-      "lat": 4.642456674316,
-      "lon": -74.057053334106,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR",
-      "zonaSlug": "ingemar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -185,7 +281,7 @@
       "habitaciones": 4,
       "banos": 3,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-chapinero-bogota/194060547",
@@ -200,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -217,7 +313,7 @@
       "habitaciones": 1,
       "banos": 1,
       "parqueaderos": null,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/193145030",
@@ -232,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -249,7 +345,7 @@
       "habitaciones": 1,
       "banos": 1,
       "parqueaderos": 1.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-chapinero-bogota/194551103",
@@ -264,7 +360,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-12",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 560000000,
+      "area": 57.0,
+      "precioM2": 9824561,
+      "administracion": 650000.0,
+      "barrio": "INGEMAR",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-chapinero-bogota/194557702",
+      "titulo": "Apartamento en Venta en El Castillo Chapinero, Bogotá",
+      "id_domus": "194557702",
+      "fechaPublicacion": "2026-11-13",
+      "lat": 4.6392608,
+      "lon": -74.0576895,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR",
+      "zonaSlug": "ingemar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -281,7 +409,7 @@
       "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 1.0,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194500558",
@@ -296,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -313,7 +441,7 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": 3.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/194141927",
@@ -328,39 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 475000000,
-      "area": 52.0,
-      "precioM2": 9134615,
-      "administracion": null,
-      "barrio": "INGEMAR",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194418984",
-      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
-      "id_domus": "194418984",
-      "fechaPublicacion": "2026-10-17",
-      "lat": 4.6437009,
-      "lon": -74.0565876,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR",
-      "zonaSlug": "ingemar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -377,7 +473,7 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": 1.0,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/193679652",
@@ -392,71 +488,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 580000000,
-      "area": 78.0,
-      "precioM2": 7435897,
-      "administracion": 150000.0,
+      "precio": 560000000,
+      "area": 58.0,
+      "precioM2": 9655172,
+      "administracion": 700000.0,
       "barrio": "INGEMAR",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
+      "habitaciones": 1,
+      "banos": 1,
       "parqueaderos": 1.0,
-      "estrato": 5.0,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-castillo-bogota/10912495",
-      "titulo": "Apartamento en venta en El castillo, Bogotá",
-      "id_domus": "10912495",
-      "fechaPublicacion": "2024-05-22",
-      "lat": 4.6399400078878,
-      "lon": -74.059010005584,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/194702073",
+      "titulo": "Apartamento en Venta en Chapinero Alto, Bogotá",
+      "id_domus": "194702073",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.639161,
+      "lon": -74.057948,
       "location_type": "exacta",
       "zonaConsulta": "INGEMAR",
       "zonaSlug": "ingemar",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 870000000,
-      "area": 65.0,
-      "precioM2": 13384615,
-      "administracion": 800000.0,
-      "barrio": "INGEMAR",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/193970136",
-      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
-      "id_domus": "193970136",
-      "fechaPublicacion": "2026-07-08",
-      "lat": 4.6434091,
-      "lon": -74.0565794,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR",
-      "zonaSlug": "ingemar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-15",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -473,7 +537,7 @@
       "habitaciones": 4,
       "banos": 3,
       "parqueaderos": 3.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/193867499",
@@ -488,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -505,7 +569,7 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/194158011",
@@ -520,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -537,7 +601,7 @@
       "habitaciones": 3,
       "banos": 3,
       "parqueaderos": 4.0,
-      "estrato": 6.0,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/193191156",
@@ -552,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -569,7 +633,7 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-calderon-bogota/194317106",
@@ -584,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],
@@ -601,7 +665,7 @@
       "habitaciones": 4,
       "banos": 3,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/194625797",
@@ -610,70 +674,6 @@
       "fechaPublicacion": "2026-11-18",
       "lat": 4.6394104486943,
       "lon": -74.058587938652,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR",
-      "zonaSlug": "ingemar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 500000000,
-      "area": 52.0,
-      "precioM2": 9615385,
-      "administracion": 450000.0,
-      "barrio": "CHAPINERO NORTE",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-norte-bogota/194673318",
-      "titulo": "Apartamento en Venta en Chapinero norte, Bogotá",
-      "id_domus": "194673318",
-      "fechaPublicacion": "2026-11-27",
-      "lat": 4.6402512,
-      "lon": -74.0546099,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR",
-      "zonaSlug": "ingemar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 985000000,
-      "area": 102.0,
-      "precioM2": 9656863,
-      "administracion": 890000.0,
-      "barrio": "INGEMAR",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 2.0,
-      "estrato": 5.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-alto-bogota/193600683",
-      "titulo": "Apartamento en Venta en Chapinero Alto, Bogotá",
-      "id_domus": "193600683",
-      "fechaPublicacion": "2026-04-07",
-      "lat": 4.6424712,
-      "lon": -74.0573219,
       "location_type": "exacta",
       "zonaConsulta": "INGEMAR",
       "zonaSlug": "ingemar",

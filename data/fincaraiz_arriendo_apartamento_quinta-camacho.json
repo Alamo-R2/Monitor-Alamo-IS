@@ -5,42 +5,10 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.26 14:33",
+  "generado": "2026.DIC.04 08:26",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 6400000,
-      "area": 87.0,
-      "precioM2": 73563,
-      "administracion": null,
-      "barrio": "EL VIRREY",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-virrey-bogota/194520730",
-      "titulo": "Apartamento en Arriendo en El Virrey, Bogotá",
-      "id_domus": "194520730",
-      "fechaPublicacion": "2026-11-08",
-      "lat": 4.6548153,
-      "lon": -74.0552684,
-      "location_type": "exacta",
-      "zonaConsulta": "QUINTA CAMACHO",
-      "zonaSlug": "quinta-camacho",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -98,6 +66,38 @@
       "fechaPublicacion": "2026-11-19",
       "lat": 4.6532155,
       "lon": -74.0629938,
+      "location_type": "exacta",
+      "zonaConsulta": "QUINTA CAMACHO",
+      "zonaSlug": "quinta-camacho",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2050000,
+      "area": 45.0,
+      "precioM2": 45556,
+      "administracion": 579000.0,
+      "barrio": "CHAPINERO NORTE",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-norte-bogota/194556533",
+      "titulo": "Apartamento en Arriendo en Chapinero norte, Bogotá",
+      "id_domus": "194556533",
+      "fechaPublicacion": "2026-11-13",
+      "lat": 4.6508532,
+      "lon": -74.0600986,
       "location_type": "exacta",
       "zonaConsulta": "QUINTA CAMACHO",
       "zonaSlug": "quinta-camacho",
@@ -174,38 +174,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 4900000,
-      "area": 60.0,
-      "precioM2": 81667,
-      "administracion": null,
-      "barrio": "QUINTA CAMACHO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-quinta-camacho-bogota/194497831",
-      "titulo": "Apartamento en Arriendo en Quinta camacho, Bogotá",
-      "id_domus": "194497831",
-      "fechaPublicacion": "2026-11-03",
-      "lat": 4.6372428,
-      "lon": -74.0629316,
-      "location_type": "exacta",
-      "zonaConsulta": "QUINTA CAMACHO",
-      "zonaSlug": "quinta-camacho",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 14300000,
       "area": 186.0,
       "precioM2": 76882,
@@ -232,7 +200,71 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 6400000,
+      "area": 87.0,
+      "precioM2": 73563,
+      "administracion": null,
+      "barrio": "EL VIRREY",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-virrey-bogota/194520730",
+      "titulo": "Apartamento en Arriendo en El Virrey, Bogotá",
+      "id_domus": "194520730",
+      "fechaPublicacion": "2026-11-08",
+      "lat": 4.6548153,
+      "lon": -74.0552684,
+      "location_type": "exacta",
+      "zonaConsulta": "QUINTA CAMACHO",
+      "zonaSlug": "quinta-camacho",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-8",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 4205000,
+      "area": 65.0,
+      "precioM2": 64692,
+      "administracion": 795000.0,
+      "barrio": "QUINTA CAMACHO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-quinta-camacho-bogota/194669148",
+      "titulo": "Apartamento en Arriendo en Quinta camacho, Bogotá",
+      "id_domus": "194669148",
+      "fechaPublicacion": "2026-11-26",
+      "lat": 4.6582819,
+      "lon": -74.0617987,
+      "location_type": "exacta",
+      "zonaConsulta": "QUINTA CAMACHO",
+      "zonaSlug": "quinta-camacho",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +360,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 4900000,
+      "area": 60.0,
+      "precioM2": 81667,
+      "administracion": null,
+      "barrio": "QUINTA CAMACHO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-quinta-camacho-bogota/194497831",
+      "titulo": "Apartamento en Arriendo en Quinta camacho, Bogotá",
+      "id_domus": "194497831",
+      "fechaPublicacion": "2026-11-03",
+      "lat": 4.6372428,
+      "lon": -74.0629316,
+      "location_type": "exacta",
+      "zonaConsulta": "QUINTA CAMACHO",
+      "zonaSlug": "quinta-camacho",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +424,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3700000,
+      "area": 55.0,
+      "precioM2": 67273,
+      "administracion": 800000.0,
+      "barrio": "QUINTA CAMACHO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/194682860",
+      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
+      "id_domus": "194682860",
+      "fechaPublicacion": "2026-11-30",
+      "lat": 4.654128,
+      "lon": -74.0569138,
+      "location_type": "exacta",
+      "zonaConsulta": "QUINTA CAMACHO",
+      "zonaSlug": "quinta-camacho",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -392,71 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 58.0,
-      "precioM2": 24138,
-      "administracion": null,
-      "barrio": "QUINTA CAMACHO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/194471828",
-      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
-      "id_domus": "194471828",
-      "fechaPublicacion": "2026-10-28",
-      "lat": 4.6583687278487,
-      "lon": -74.060587218944,
-      "location_type": "exacta",
-      "zonaConsulta": "QUINTA CAMACHO",
-      "zonaSlug": "quinta-camacho",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-14",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 4300000,
-      "area": 71.0,
-      "precioM2": 60563,
-      "administracion": null,
-      "barrio": "QUINTA CAMACHO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-alto-bogota/194182658",
-      "titulo": "Apartamento en Arriendo en Chapinero Alto, Bogotá",
-      "id_domus": "194182658",
-      "fechaPublicacion": "2026-08-29",
-      "lat": 4.6501474,
-      "lon": -74.0590352,
-      "location_type": "exacta",
-      "zonaConsulta": "QUINTA CAMACHO",
-      "zonaSlug": "quinta-camacho",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -616,64 +648,32 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 8500000,
-      "area": 156.0,
-      "precioM2": 54487,
-      "administracion": 200000.0,
-      "barrio": "QUINTA CAMACHO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/193911197",
-      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
-      "id_domus": "193911197",
-      "fechaPublicacion": "2026-06-24",
-      "lat": 4.6521173,
-      "lon": -74.060077,
-      "location_type": "exacta",
-      "zonaConsulta": "QUINTA CAMACHO",
-      "zonaSlug": "quinta-camacho",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 4431000,
-      "area": 135.0,
-      "precioM2": 32822,
-      "administracion": 1263000.0,
-      "barrio": "QUINTA CAMACHO",
+      "precio": 6700000,
+      "area": 127.0,
+      "precioM2": 52756,
+      "administracion": 2030000.0,
+      "barrio": "LA CABRERA",
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-quinta-camacho-bogota/194550933",
-      "titulo": "Apartamento en Arriendo en Quinta camacho, Bogotá",
-      "id_domus": "194550933",
-      "fechaPublicacion": "2026-11-12",
-      "lat": 4.652059988422,
-      "lon": -74.058350014527,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-cabrera-bogota/194678561",
+      "titulo": "Apartamento en Arriendo en La cabrera, Bogotá",
+      "id_domus": "194678561",
+      "fechaPublicacion": "2026-11-28",
+      "lat": 4.6551116756783,
+      "lon": -74.054996967316,
       "location_type": "exacta",
       "zonaConsulta": "QUINTA CAMACHO",
       "zonaSlug": "quinta-camacho",

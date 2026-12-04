@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.02 07:20",
+  "generado": "2026.DIC.04 08:26",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 760000000,
+      "area": 116.0,
+      "precioM2": 6551724,
+      "administracion": 692000.0,
+      "barrio": "CEDRITOS",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194703799",
+      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
+      "id_domus": "194703799",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.7305154,
+      "lon": -74.0339992,
+      "location_type": "exacta",
+      "zonaConsulta": "CAOBOS SALAZAR",
+      "zonaSlug": "caobos-salazar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,64 +72,32 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 825000000,
-      "area": 89.0,
-      "precioM2": 9269663,
-      "administracion": 582000.0,
-      "barrio": "CEDRITOS",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194652011",
-      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
-      "id_domus": "194652011",
-      "fechaPublicacion": "2026-11-24",
-      "lat": 4.7252328,
-      "lon": -74.0370604,
-      "location_type": "exacta",
-      "zonaConsulta": "CAOBOS SALAZAR",
-      "zonaSlug": "caobos-salazar",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-3",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 550000000,
-      "area": 87.0,
-      "precioM2": 6321839,
-      "administracion": 504000.0,
+      "precio": 850000000,
+      "area": 100.0,
+      "precioM2": 8500000,
+      "administracion": 601000.0,
       "barrio": "CEDRITOS",
       "upl": "Usaquén",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
+      "banos": 3,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194684361",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194289722",
       "titulo": "Apartamento en Venta en Cedritos, Bogotá",
-      "id_domus": "194684361",
-      "fechaPublicacion": "2026-11-30",
-      "lat": 4.7264714,
-      "lon": -74.0326642,
+      "id_domus": "194289722",
+      "fechaPublicacion": "2026-09-21",
+      "lat": 4.730853,
+      "lon": -74.033859,
       "location_type": "exacta",
       "zonaConsulta": "CAOBOS SALAZAR",
       "zonaSlug": "caobos-salazar",
@@ -206,6 +206,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 370000000,
+      "area": 60.0,
+      "precioM2": 6166667,
+      "administracion": 500000.0,
+      "barrio": "CEDRITOS",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194225131",
+      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
+      "id_domus": "194225131",
+      "fechaPublicacion": "2026-09-08",
+      "lat": 4.7271177,
+      "lon": -74.0385818,
+      "location_type": "exacta",
+      "zonaConsulta": "CAOBOS SALAZAR",
+      "zonaSlug": "caobos-salazar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 575000000,
       "area": 69.0,
       "precioM2": 8333333,
@@ -232,7 +264,71 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 628000000,
+      "area": 66.0,
+      "precioM2": 9515152,
+      "administracion": 532000.0,
+      "barrio": "CEDRITOS",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194690280",
+      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
+      "id_domus": "194690280",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.7257916615481,
+      "lon": -74.036531865131,
+      "location_type": "exacta",
+      "zonaConsulta": "CAOBOS SALAZAR",
+      "zonaSlug": "caobos-salazar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 600000000,
+      "area": 87.0,
+      "precioM2": 6896552,
+      "administracion": 500000.0,
+      "barrio": "CEDRITOS",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194183233",
+      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
+      "id_domus": "194183233",
+      "fechaPublicacion": "2026-08-29",
+      "lat": 4.7298465,
+      "lon": -74.0361153,
+      "location_type": "exacta",
+      "zonaConsulta": "CAOBOS SALAZAR",
+      "zonaSlug": "caobos-salazar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +360,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-12",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 938000000,
+      "area": 148.0,
+      "precioM2": 6337838,
+      "administracion": 774000.0,
+      "barrio": "CEDRITOS",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194694779",
+      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
+      "id_domus": "194694779",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.7284061,
+      "lon": -74.0391264,
+      "location_type": "exacta",
+      "zonaConsulta": "CAOBOS SALAZAR",
+      "zonaSlug": "caobos-salazar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -360,39 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 610000000,
-      "area": 130.0,
-      "precioM2": 4692308,
-      "administracion": 80000.0,
-      "barrio": "CEDRITOS",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194326288",
-      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
-      "id_domus": "194326288",
-      "fechaPublicacion": "2026-09-28",
-      "lat": 4.729088,
-      "lon": -74.0374269,
-      "location_type": "exacta",
-      "zonaConsulta": "CAOBOS SALAZAR",
-      "zonaSlug": "caobos-salazar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-13",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],
@@ -578,102 +674,6 @@
       "fechaPublicacion": "2026-11-14",
       "lat": 4.729189046067,
       "lon": -74.031368416749,
-      "location_type": "exacta",
-      "zonaConsulta": "CAOBOS SALAZAR",
-      "zonaSlug": "caobos-salazar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-19",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 490000000,
-      "area": 89.0,
-      "precioM2": 5505618,
-      "administracion": 602000.0,
-      "barrio": "CEDRO SALAZAR",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedro-salazar-bogota/194041410",
-      "titulo": "Apartamento en Venta en Cedro salazar, Bogotá",
-      "id_domus": "194041410",
-      "fechaPublicacion": "2026-07-27",
-      "lat": 4.7293465,
-      "lon": -74.0314142,
-      "location_type": "exacta",
-      "zonaConsulta": "CAOBOS SALAZAR",
-      "zonaSlug": "caobos-salazar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 400000000,
-      "area": 50.0,
-      "precioM2": 8000000,
-      "administracion": 438000.0,
-      "barrio": "CEDRITOS",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/194136494",
-      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
-      "id_domus": "194136494",
-      "fechaPublicacion": "2026-08-19",
-      "lat": 4.7267778,
-      "lon": -74.0398131,
-      "location_type": "exacta",
-      "zonaConsulta": "CAOBOS SALAZAR",
-      "zonaSlug": "caobos-salazar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 710000000,
-      "area": 120.0,
-      "precioM2": 5916667,
-      "administracion": 660000.0,
-      "barrio": "CEDRITOS",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cedritos-bogota/193415376",
-      "titulo": "Apartamento en Venta en Cedritos, Bogotá",
-      "id_domus": "193415376",
-      "fechaPublicacion": "2026-02-19",
-      "lat": 4.7310435498693,
-      "lon": -74.037380280292,
       "location_type": "exacta",
       "zonaConsulta": "CAOBOS SALAZAR",
       "zonaSlug": "caobos-salazar",
