@@ -5,42 +5,10 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.27 01:12",
+  "generado": "2026.DIC.05 13:54",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1300000000,
-      "area": 112.0,
-      "precioM2": 11607143,
-      "administracion": 850000.0,
-      "barrio": "TEUSAQUILLO",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/192517854",
-      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
-      "id_domus": "192517854",
-      "fechaPublicacion": "2025-06-11",
-      "lat": 4.621811503175,
-      "lon": -74.076878428459,
-      "location_type": "exacta",
-      "zonaConsulta": "ESTRELLA",
-      "zonaSlug": "estrella",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -66,6 +34,38 @@
       "fechaPublicacion": "2026-11-20",
       "lat": 4.6220316,
       "lon": -74.0748598,
+      "location_type": "exacta",
+      "zonaConsulta": "ESTRELLA",
+      "zonaSlug": "estrella",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 320000000,
+      "area": 32.0,
+      "precioM2": 10000000,
+      "administracion": 335000.0,
+      "barrio": "TEUSAQUILLO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194703912",
+      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
+      "id_domus": "194703912",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.6218361,
+      "lon": -74.0749618,
       "location_type": "exacta",
       "zonaConsulta": "ESTRELLA",
       "zonaSlug": "estrella",
@@ -110,26 +110,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 500000000,
-      "area": 71.0,
-      "precioM2": 7042254,
+      "precio": 650000000,
+      "area": 123.0,
+      "precioM2": 5284553,
       "administracion": null,
-      "barrio": "SANTA FE",
+      "barrio": "TEUSAQUILLO",
       "upl": "Centro Histórico",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": null,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-fe-bogota/194504960",
-      "titulo": "Apartamento en Venta en Santa fe, Bogotá",
-      "id_domus": "194504960",
-      "fechaPublicacion": "2026-11-04",
-      "lat": 4.621512,
-      "lon": -74.077525,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194677637",
+      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
+      "id_domus": "194677637",
+      "fechaPublicacion": "2026-11-28",
+      "lat": 4.6192953,
+      "lon": -74.0743506,
       "location_type": "exacta",
       "zonaConsulta": "ESTRELLA",
       "zonaSlug": "estrella",
@@ -174,6 +174,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 500000000,
+      "area": 71.0,
+      "precioM2": 7042254,
+      "administracion": null,
+      "barrio": "SANTA FE",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-fe-bogota/194504960",
+      "titulo": "Apartamento en Venta en Santa fe, Bogotá",
+      "id_domus": "194504960",
+      "fechaPublicacion": "2026-11-04",
+      "lat": 4.621512,
+      "lon": -74.077525,
+      "location_type": "exacta",
+      "zonaConsulta": "ESTRELLA",
+      "zonaSlug": "estrella",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 460000000,
       "area": 48.0,
       "precioM2": 9583333,
@@ -200,7 +232,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1300000000,
+      "area": 112.0,
+      "precioM2": 11607143,
+      "administracion": 850000.0,
+      "barrio": "TEUSAQUILLO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/192517854",
+      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
+      "id_domus": "192517854",
+      "fechaPublicacion": "2025-06-11",
+      "lat": 4.621811503175,
+      "lon": -74.076878428459,
+      "location_type": "exacta",
+      "zonaConsulta": "ESTRELLA",
+      "zonaSlug": "estrella",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -584,70 +648,6 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 850000000,
-      "area": 157.0,
-      "precioM2": 5414013,
-      "administracion": null,
-      "barrio": "TEUSAQUILLO",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/casa-en-venta-en-teusaquillo-bogota/193488703",
-      "titulo": "Casa en Venta en Teusaquillo, Bogotá",
-      "id_domus": "193488703",
-      "fechaPublicacion": "2026-03-10",
-      "lat": 4.622869298152,
-      "lon": -74.075696027873,
-      "location_type": "exacta",
-      "zonaConsulta": "ESTRELLA",
-      "zonaSlug": "estrella",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 580000000,
-      "area": 150.0,
-      "precioM2": 3866667,
-      "administracion": null,
-      "barrio": "TEUSAQUILLO",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194307880",
-      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
-      "id_domus": "194307880",
-      "fechaPublicacion": "2026-09-23",
-      "lat": 4.622867998957,
-      "lon": -74.076116631774,
-      "location_type": "exacta",
-      "zonaConsulta": "ESTRELLA",
-      "zonaSlug": "estrella",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-21",
       "operacion": [
         "Venta"
@@ -655,25 +655,25 @@
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
       "precio": 680000000,
-      "area": 93.0,
-      "precioM2": 7311828,
-      "administracion": 820000.0,
+      "area": 133.0,
+      "precioM2": 5112782,
+      "administracion": 125000.0,
       "barrio": "TEUSAQUILLO",
       "upl": "Centro Histórico",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 5,
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194244677",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194694500",
       "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
-      "id_domus": "194244677",
-      "fechaPublicacion": "2026-09-11",
-      "lat": 4.621010359666,
-      "lon": -74.075258743984,
+      "id_domus": "194694500",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.622469,
+      "lon": -74.075483,
       "location_type": "exacta",
       "zonaConsulta": "ESTRELLA",
       "zonaSlug": "estrella",

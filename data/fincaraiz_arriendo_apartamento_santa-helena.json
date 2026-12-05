@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 03:11",
+  "generado": "2026.DIC.05 13:54",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 6000000,
+      "area": 100.0,
+      "precioM2": 60000,
+      "administracion": null,
+      "barrio": "SANTA HELENA",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-colina-campestre-bogota/194684860",
+      "titulo": "Apartamento en Arriendo en Colina Campestre, Bogotá",
+      "id_domus": "194684860",
+      "fechaPublicacion": "2026-11-30",
+      "lat": 4.7352104,
+      "lon": -74.0638833,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA HELENA",
+      "zonaSlug": "santa-helena",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2026-11-10",
       "lat": 4.729028448802,
       "lon": -74.062796278886,
-      "location_type": "exacta",
-      "zonaConsulta": "SANTA HELENA",
-      "zonaSlug": "santa-helena",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 6000000,
-      "area": 100.0,
-      "precioM2": 60000,
-      "administracion": null,
-      "barrio": "SANTA HELENA",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-colina-campestre-bogota/194684860",
-      "titulo": "Apartamento en Arriendo en Colina Campestre, Bogotá",
-      "id_domus": "194684860",
-      "fechaPublicacion": "2026-11-30",
-      "lat": 4.7352104,
-      "lon": -74.0638833,
       "location_type": "exacta",
       "zonaConsulta": "SANTA HELENA",
       "zonaSlug": "santa-helena",
