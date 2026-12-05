@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.24 15:23",
+  "generado": "2026.DIC.05 21:37",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,26 +14,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 619000000,
-      "area": 162.0,
-      "precioM2": 3820988,
-      "administracion": 400000.0,
-      "barrio": "PUENTE ARANDA",
+      "precio": 400000000,
+      "area": 110.0,
+      "precioM2": 3636364,
+      "administracion": null,
+      "barrio": "SANTA MATILDE",
       "upl": "Centro Histórico",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 4,
-      "banos": 3,
+      "habitaciones": 3,
+      "banos": 2,
       "parqueaderos": 1.0,
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puente-aranda-bogota/194344815",
-      "titulo": "Apartamento en Venta en Puente aranda, Bogotá",
-      "id_domus": "194344815",
-      "fechaPublicacion": "2026-10-01",
-      "lat": 4.6025257,
-      "lon": -74.1054638,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-matilde-bogota/194698989",
+      "titulo": "Apartamento en Venta en Santa matilde, Bogotá",
+      "id_domus": "194698989",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.6022687,
+      "lon": -74.1078871,
       "location_type": "exacta",
       "zonaConsulta": "LA ASUNCION",
       "zonaSlug": "la-asuncion",
@@ -41,6 +41,38 @@
     },
     {
       "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 410000000,
+      "area": 106.0,
+      "precioM2": 3867925,
+      "administracion": null,
+      "barrio": "LA ASUNCION",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-asuncion-bogota/194550011",
+      "titulo": "Apartamento en Venta en La asuncion, Bogotá",
+      "id_domus": "194550011",
+      "fechaPublicacion": "2026-11-12",
+      "lat": 4.605362184628,
+      "lon": -74.105854283136,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ASUNCION",
+      "zonaSlug": "la-asuncion",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -194,38 +226,6 @@
       "fechaPublicacion": "2024-11-22",
       "lat": 4.604462010136,
       "lon": -74.104180668529,
-      "location_type": "exacta",
-      "zonaConsulta": "LA ASUNCION",
-      "zonaSlug": "la-asuncion",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 410000000,
-      "area": 106.0,
-      "precioM2": 3867925,
-      "administracion": null,
-      "barrio": "LA ASUNCION",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-asuncion-bogota/194550011",
-      "titulo": "Apartamento en Venta en La asuncion, Bogotá",
-      "id_domus": "194550011",
-      "fechaPublicacion": "2026-11-12",
-      "lat": 4.605362184628,
-      "lon": -74.105854283136,
       "location_type": "exacta",
       "zonaConsulta": "LA ASUNCION",
       "zonaSlug": "la-asuncion",
