@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-05T17:36:32",
-  "generado_humano": "2026.DIC.05 17:36",
-  "grupo_actual": "diario",
+  "generado": "2026-12-05T18:37:28",
+  "generado_humano": "2026.DIC.05 18:37",
+  "grupo_actual": "cada5",
   "ciudad": "bogota",
   "datasets": [
     {
@@ -914,73 +914,73 @@
       "clave": "venta_apartamento_restrepo",
       "etiqueta": "Venta - Apartamento - Restrepo",
       "archivo": "venta_apartamento_restrepo.json",
-      "total": 44,
+      "total": 45,
       "operacion": "venta",
       "tipo": "apartamento",
       "zona": "Restrepo",
       "slug": "restrepo",
       "origen": "upl",
-      "segundos": 7.2
+      "segundos": 8.8
     },
     {
       "clave": "arriendo_apartamento_restrepo",
       "etiqueta": "Arriendo - Apartamento - Restrepo",
       "archivo": "arriendo_apartamento_restrepo.json",
-      "total": 15,
+      "total": 16,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Restrepo",
       "slug": "restrepo",
       "origen": "upl",
-      "segundos": 7.0
+      "segundos": 7.5
     },
     {
       "clave": "venta_apartamento_salitre",
       "etiqueta": "Venta - Apartamento - Salitre",
       "archivo": "venta_apartamento_salitre.json",
-      "total": 51,
+      "total": 53,
       "operacion": "venta",
       "tipo": "apartamento",
       "zona": "Salitre",
       "slug": "salitre",
       "origen": "upl",
-      "segundos": 7.1
+      "segundos": 10.1
     },
     {
       "clave": "arriendo_apartamento_salitre",
       "etiqueta": "Arriendo - Apartamento - Salitre",
       "archivo": "arriendo_apartamento_salitre.json",
-      "total": 55,
+      "total": 56,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Salitre",
       "slug": "salitre",
       "origen": "upl",
-      "segundos": 7.1
+      "segundos": 10.4
     },
     {
       "clave": "venta_apartamento_torca",
       "etiqueta": "Venta - Apartamento - Torca",
       "archivo": "venta_apartamento_torca.json",
-      "total": 35,
+      "total": 33,
       "operacion": "venta",
       "tipo": "apartamento",
       "zona": "Torca",
       "slug": "torca",
       "origen": "upl",
-      "segundos": 6.9
+      "segundos": 10.8
     },
     {
       "clave": "arriendo_apartamento_torca",
       "etiqueta": "Arriendo - Apartamento - Torca",
       "archivo": "arriendo_apartamento_torca.json",
-      "total": 26,
+      "total": 25,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Torca",
       "slug": "torca",
       "origen": "upl",
-      "segundos": 7.0
+      "segundos": 12.8
     },
     {
       "clave": "venta_apartamento_suba",
@@ -992,19 +992,19 @@
       "zona": "Suba",
       "slug": "suba",
       "origen": "upl",
-      "segundos": 7.0
+      "segundos": 16.5
     },
     {
       "clave": "arriendo_apartamento_suba",
       "etiqueta": "Arriendo - Apartamento - Suba",
       "archivo": "arriendo_apartamento_suba.json",
-      "total": 63,
+      "total": 64,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Suba",
       "slug": "suba",
       "origen": "upl",
-      "segundos": 6.9
+      "segundos": 18.5
     },
     {
       "clave": "venta_apartamento_rincon-de-suba",
@@ -1016,7 +1016,7 @@
       "zona": "Rincon de Suba",
       "slug": "rincon-de-suba",
       "origen": "upl",
-      "segundos": 4.7
+      "segundos": 41.7
     },
     {
       "clave": "arriendo_apartamento_rincon-de-suba",
@@ -1028,31 +1028,31 @@
       "zona": "Rincon de Suba",
       "slug": "rincon-de-suba",
       "origen": "upl",
-      "segundos": 4.8
+      "segundos": 47.9
     },
     {
       "clave": "venta_apartamento_tibabuyes",
       "etiqueta": "Venta - Apartamento - Tibabuyes",
       "archivo": "venta_apartamento_tibabuyes.json",
-      "total": 50,
+      "total": 51,
       "operacion": "venta",
       "tipo": "apartamento",
       "zona": "Tibabuyes",
       "slug": "tibabuyes",
       "origen": "upl",
-      "segundos": 7.0
+      "segundos": 32.6
     },
     {
       "clave": "arriendo_apartamento_tibabuyes",
       "etiqueta": "Arriendo - Apartamento - Tibabuyes",
       "archivo": "arriendo_apartamento_tibabuyes.json",
-      "total": 7,
+      "total": 5,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Tibabuyes",
       "slug": "tibabuyes",
       "origen": "upl",
-      "segundos": 6.8
+      "segundos": 33.6
     },
     {
       "clave": "venta_apartamento_chapinero-norte",
@@ -142399,8 +142399,5 @@
   },
   "tipos": "tipos.json",
   "historial": "historial.json",
-  "noticias": {
-    "archivo": "noticias.json",
-    "total": 17
-  }
+  "noticias": null
 }
