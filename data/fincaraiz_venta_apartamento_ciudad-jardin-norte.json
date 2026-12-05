@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.23 15:29",
+  "generado": "2026.DIC.05 03:11",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -25,7 +25,7 @@
       "habitaciones": 1,
       "banos": 2,
       "parqueaderos": null,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-norte-bogota/194348695",
@@ -57,7 +57,7 @@
       "habitaciones": 1,
       "banos": 2,
       "parqueaderos": null,
-      "estrato": 3.0,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-norte-bogota/194510701",
@@ -78,6 +78,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 555000000,
+      "area": 75.0,
+      "precioM2": 7400000,
+      "administracion": 450000.0,
+      "barrio": "CIUDAD JARDIN NORTE",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gratamira-bogota/194254785",
+      "titulo": "Apartamento en Venta en Gratamira, Bogotá",
+      "id_domus": "194254785",
+      "fechaPublicacion": "2026-09-14",
+      "lat": 4.7274999,
+      "lon": -74.0747216,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD JARDIN NORTE",
+      "zonaSlug": "ciudad-jardin-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 850000000,
       "area": 134.0,
       "precioM2": 6343284,
@@ -89,7 +121,7 @@
       "habitaciones": 3,
       "banos": 3,
       "parqueaderos": 2.0,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gratamira-bogota/194415074",
@@ -104,7 +136,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 790000000,
+      "area": 141.0,
+      "precioM2": 5602837,
+      "administracion": 650000.0,
+      "barrio": "CIUDAD JARDIN NORTE",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/192757114",
+      "titulo": "Apartamento en Venta en Colina Campestre, Bogotá",
+      "id_domus": "192757114",
+      "fechaPublicacion": "2025-08-15",
+      "lat": 4.7207926,
+      "lon": -74.074768,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD JARDIN NORTE",
+      "zonaSlug": "ciudad-jardin-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -121,7 +185,7 @@
       "habitaciones": 1,
       "banos": 1,
       "parqueaderos": null,
-      "estrato": 3.0,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-norte-bogota/194509861",
@@ -136,39 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 420000000,
-      "area": 59.0,
-      "precioM2": 7118644,
-      "administracion": 382000.0,
-      "barrio": "CIUDAD JARDIN NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gratamira-bogota/194308857",
-      "titulo": "Apartamento en Venta en Gratamira, Bogotá",
-      "id_domus": "194308857",
-      "fechaPublicacion": "2026-09-23",
-      "lat": 4.7238928,
-      "lon": -74.0743413,
-      "location_type": "exacta",
-      "zonaConsulta": "CIUDAD JARDIN NORTE",
-      "zonaSlug": "ciudad-jardin-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -185,7 +217,7 @@
       "habitaciones": 1,
       "banos": 2,
       "parqueaderos": null,
-      "estrato": 3.0,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-norte-bogota/194509997",
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -217,7 +249,7 @@
       "habitaciones": 4,
       "banos": 6,
       "parqueaderos": 4.0,
-      "estrato": 6.0,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-altos-de-suba-bogota/193837275",
@@ -232,7 +264,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 360000000,
+      "area": 62.0,
+      "precioM2": 5806452,
+      "administracion": null,
+      "barrio": "PRADO VERANIEGO",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-prado-veraniego-bogota/194113569",
+      "titulo": "Apartamento en Venta en Prado veraniego, Bogotá",
+      "id_domus": "194113569",
+      "fechaPublicacion": "2026-08-13",
+      "lat": 4.7195961,
+      "lon": -74.0729642,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD JARDIN NORTE",
+      "zonaSlug": "ciudad-jardin-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -249,7 +313,7 @@
       "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/194567879",
@@ -264,39 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 800000000,
-      "area": 122.0,
-      "precioM2": 6557377,
-      "administracion": 730000.0,
-      "barrio": "CIUDAD JARDIN NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 5.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/194367697",
-      "titulo": "Apartamento en Venta en Colina Campestre, Bogotá",
-      "id_domus": "194367697",
-      "fechaPublicacion": "2026-10-07",
-      "lat": 4.7229051,
-      "lon": -74.0731233,
-      "location_type": "exacta",
-      "zonaConsulta": "CIUDAD JARDIN NORTE",
-      "zonaSlug": "ciudad-jardin-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -313,7 +345,7 @@
       "habitaciones": 1,
       "banos": 2,
       "parqueaderos": null,
-      "estrato": 3.0,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-norte-bogota/194509737",
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -345,7 +377,7 @@
       "habitaciones": 1,
       "banos": 2,
       "parqueaderos": null,
-      "estrato": 3.0,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-norte-bogota/194509969",
@@ -360,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -377,7 +409,7 @@
       "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/194382408",
@@ -392,64 +424,32 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 600000000,
-      "area": 52.0,
-      "precioM2": 11538462,
-      "administracion": 250000.0,
-      "barrio": "CIUDAD JARDIN NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-suba-bogota/194414974",
-      "titulo": "Apartamento en Venta en Suba, Bogotá",
-      "id_domus": "194414974",
-      "fechaPublicacion": "2026-10-16",
-      "lat": 4.7207926,
-      "lon": -74.074768,
-      "location_type": "exacta",
-      "zonaConsulta": "CIUDAD JARDIN NORTE",
-      "zonaSlug": "ciudad-jardin-norte",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-14",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 586000000,
-      "area": 62.0,
-      "precioM2": 9451613,
-      "administracion": 470000.0,
+      "precio": 840000000,
+      "area": 128.0,
+      "precioM2": 6562500,
+      "administracion": 708000.0,
       "barrio": "CIUDAD JARDIN NORTE",
       "upl": "Niza",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1,
-      "banos": 2,
+      "habitaciones": 3,
+      "banos": 3,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-niza-bogota/194489874",
-      "titulo": "Apartamento en Venta en Niza, Bogotá",
-      "id_domus": "194489874",
-      "fechaPublicacion": "2026-11-01",
-      "lat": 4.7202744511787,
-      "lon": -74.067224683684,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gratamira-bogota/194694874",
+      "titulo": "Apartamento en Venta en Gratamira, Bogotá",
+      "id_domus": "194694874",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.7274999,
+      "lon": -74.0747216,
       "location_type": "exacta",
       "zonaConsulta": "CIUDAD JARDIN NORTE",
       "zonaSlug": "ciudad-jardin-norte",
@@ -457,38 +457,6 @@
     },
     {
       "id": "MI-15",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 900000000,
-      "area": 122.0,
-      "precioM2": 7377049,
-      "administracion": 700000.0,
-      "barrio": "CIUDAD JARDIN NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/193861217",
-      "titulo": "Apartamento en Venta en Colina Campestre, Bogotá",
-      "id_domus": "193861217",
-      "fechaPublicacion": "2026-06-10",
-      "lat": 4.7236486227218,
-      "lon": -74.071326255798,
-      "location_type": "exacta",
-      "zonaConsulta": "CIUDAD JARDIN NORTE",
-      "zonaSlug": "ciudad-jardin-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -505,7 +473,7 @@
       "habitaciones": 2,
       "banos": 1,
       "parqueaderos": null,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-casablanca-suba-urbano-bogota/194532423",
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -537,7 +505,7 @@
       "habitaciones": 4,
       "banos": 2,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gratamira-bogota/191685450",
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -569,7 +537,7 @@
       "habitaciones": 1,
       "banos": 1,
       "parqueaderos": null,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/192985573",
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -601,7 +569,7 @@
       "habitaciones": 3,
       "banos": 3,
       "parqueaderos": 2.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-pasadena-bogota/193985257",
@@ -616,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -633,7 +601,7 @@
       "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 1.0,
-      "estrato": 5.0,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gratamira-bogota/194363328",
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -665,7 +633,7 @@
       "habitaciones": 4,
       "banos": 5,
       "parqueaderos": 4.0,
-      "estrato": 6.0,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-suba-bogota/194172500",
@@ -674,6 +642,38 @@
       "fechaPublicacion": "2026-08-27",
       "lat": 4.7207926,
       "lon": -74.074768,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD JARDIN NORTE",
+      "zonaSlug": "ciudad-jardin-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 225000000,
+      "area": 46.0,
+      "precioM2": 4891304,
+      "administracion": 169229.0,
+      "barrio": "LOS NARANJOS",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-los-naranjos-bogota/194505824",
+      "titulo": "Apartamento en Venta en Los naranjos, Bogotá",
+      "id_domus": "194505824",
+      "fechaPublicacion": "2026-11-04",
+      "lat": 4.7206166537307,
+      "lon": -74.069437980652,
       "location_type": "exacta",
       "zonaConsulta": "CIUDAD JARDIN NORTE",
       "zonaSlug": "ciudad-jardin-norte",

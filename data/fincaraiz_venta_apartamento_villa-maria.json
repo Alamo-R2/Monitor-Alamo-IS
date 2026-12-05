@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 13,
+  "total": 14,
   "zona": "VILLA MARIA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.23 15:29",
+  "generado": "2026.DIC.05 03:11",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -274,7 +274,7 @@
       "area": 35.0,
       "precioM2": 5000000,
       "administracion": 340000.0,
-      "barrio": "COSTA AZUL",
+      "barrio": "VILLA MARIA I",
       "upl": "Rincón de Suba",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -284,8 +284,8 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-costa-azul-bogota/194451397",
-      "titulo": "Apartamento en Venta en Costa azul, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-villa-maria-i-bogota/194451397",
+      "titulo": "Apartamento en Venta en Villa maria i, Bogotá",
       "id_domus": "194451397",
       "fechaPublicacion": "2026-10-24",
       "lat": 4.7406216109766,
@@ -302,9 +302,41 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 298000000,
+      "precio": 227000000,
+      "area": 51.0,
+      "precioM2": 4450980,
+      "administracion": 163000.0,
+      "barrio": "VILLA MARIA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-villa-maria-bogota/194680806",
+      "titulo": "Apartamento en Venta en Villa maria, Bogotá",
+      "id_domus": "194680806",
+      "fechaPublicacion": "2026-11-30",
+      "lat": 4.7368924,
+      "lon": -74.1067784,
+      "location_type": "exacta",
+      "zonaConsulta": "VILLA MARIA",
+      "zonaSlug": "villa-maria",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 295000000,
       "area": 64.0,
-      "precioM2": 4656250,
+      "precioM2": 4609375,
       "administracion": null,
       "barrio": "VILLA MARIA",
       "upl": "Rincón de Suba",
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
