@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "SAN JOSE SUR",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.25 01:40",
+  "generado": "2026.DIC.06 02:50",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 300000000,
+      "area": 153.0,
+      "precioM2": 1960784,
+      "administracion": null,
+      "barrio": "SAN JOSE SUR",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 6,
+      "banos": 3,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-jose-sur-bogota/194661207",
+      "titulo": "Apartamento en Venta en San jose sur, Bogotá",
+      "id_domus": "194661207",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.579376105489,
+      "lon": -74.105818324772,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE SUR",
+      "zonaSlug": "san-jose-sur",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 255000000,
       "area": 25.0,
       "precioM2": 10200000,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
