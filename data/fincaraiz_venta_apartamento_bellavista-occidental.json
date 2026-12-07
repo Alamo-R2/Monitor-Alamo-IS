@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "zona": "BELLAVISTA OCCIDENTAL",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.26 14:33",
+  "generado": "2026.DIC.06 23:41",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,26 +14,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 255000000,
-      "area": 41.0,
-      "precioM2": 6219512,
-      "administracion": 100000.0,
-      "barrio": "LA ESTRADITA",
+      "precio": 1150000000,
+      "area": 212.0,
+      "precioM2": 5424528,
+      "administracion": 772000.0,
+      "barrio": "BELLAVISTA OCCIDENTAL",
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
+      "habitaciones": 5,
+      "banos": 4,
+      "parqueaderos": 2.0,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-estradita-bogota/194279344",
-      "titulo": "Apartamento en Venta en La Estradita, Bogotá",
-      "id_domus": "194279344",
-      "fechaPublicacion": "2026-09-18",
-      "lat": 4.6745931,
-      "lon": -74.0928549,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/7209010",
+      "titulo": "Apartamento en Venta en Engativá, Bogotá",
+      "id_domus": "7209010",
+      "fechaPublicacion": "2022-04-20",
+      "lat": 4.67395305633545,
+      "lon": -74.0869903564453,
       "location_type": "exacta",
       "zonaConsulta": "BELLAVISTA OCCIDENTAL",
       "zonaSlug": "bellavista-occidental",
@@ -41,6 +41,38 @@
     },
     {
       "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 360000000,
+      "area": 52.0,
+      "precioM2": 6923077,
+      "administracion": 150000.0,
+      "barrio": "LA ESTRADA",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-estrada-bogota/194663256",
+      "titulo": "Apartamento en Venta en La Estrada, Bogotá",
+      "id_domus": "194663256",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6749403,
+      "lon": -74.0931659,
+      "location_type": "exacta",
+      "zonaConsulta": "BELLAVISTA OCCIDENTAL",
+      "zonaSlug": "bellavista-occidental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -96,38 +128,6 @@
       "titulo": "Apartamento en venta en Engativá, Bogotá",
       "id_domus": "6493566",
       "fechaPublicacion": "2021-07-12",
-      "lat": 4.67395305633545,
-      "lon": -74.0869903564453,
-      "location_type": "exacta",
-      "zonaConsulta": "BELLAVISTA OCCIDENTAL",
-      "zonaSlug": "bellavista-occidental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1150000000,
-      "area": 212.0,
-      "precioM2": 5424528,
-      "administracion": 772000.0,
-      "barrio": "BELLAVISTA OCCIDENTAL",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 5,
-      "banos": 4,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/7209010",
-      "titulo": "Apartamento en Venta en Engativá, Bogotá",
-      "id_domus": "7209010",
-      "fechaPublicacion": "2022-04-20",
       "lat": 4.67395305633545,
       "lon": -74.0869903564453,
       "location_type": "exacta",
@@ -206,38 +206,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 360000000,
-      "area": 52.0,
-      "precioM2": 6923077,
-      "administracion": 150000.0,
-      "barrio": "LA ESTRADA",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-estrada-bogota/194663256",
-      "titulo": "Apartamento en Venta en La Estrada, Bogotá",
-      "id_domus": "194663256",
-      "fechaPublicacion": "2026-11-25",
-      "lat": 4.6749403,
-      "lon": -74.0931659,
-      "location_type": "exacta",
-      "zonaConsulta": "BELLAVISTA OCCIDENTAL",
-      "zonaSlug": "bellavista-occidental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 275000000,
       "area": 34.0,
       "precioM2": 8088235,
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
