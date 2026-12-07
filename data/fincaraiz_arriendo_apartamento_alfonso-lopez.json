@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 17,
+  "total": 21,
   "zona": "ALFONSO LOPEZ",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.27 01:12",
+  "generado": "2026.DIC.07 23:26",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,10 +14,10 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1200000,
-      "area": 26.0,
-      "precioM2": 46154,
-      "administracion": 300000.0,
+      "precio": 1700000,
+      "area": 35.0,
+      "precioM2": 48571,
+      "administracion": 100000.0,
       "barrio": "ALFONSO LOPEZ",
       "upl": "Teusaquillo",
       "ciudad": "Bogotá",
@@ -28,12 +28,12 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-alfonso-lopez-bogota/194344630",
-      "titulo": "Apartamento en Arriendo en Alfonso lopez, Bogotá",
-      "id_domus": "194344630",
-      "fechaPublicacion": "2026-10-01",
-      "lat": 4.6384364,
-      "lon": -74.0753392,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/193862928",
+      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
+      "id_domus": "193862928",
+      "fechaPublicacion": "2026-06-10",
+      "lat": 4.6389902,
+      "lon": -74.0687517,
       "location_type": "exacta",
       "zonaConsulta": "ALFONSO LOPEZ",
       "zonaSlug": "alfonso-lopez",
@@ -78,6 +78,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 2150000,
+      "area": 62.0,
+      "precioM2": 34677,
+      "administracion": null,
+      "barrio": "GALERIAS",
+      "upl": "Teusaquillo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-galerias-bogota/194703125",
+      "titulo": "Apartamento en Arriendo en Galerias, Bogotá",
+      "id_domus": "194703125",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.6403300832714,
+      "lon": -74.077244394216,
+      "location_type": "exacta",
+      "zonaConsulta": "ALFONSO LOPEZ",
+      "zonaSlug": "alfonso-lopez",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 2000000,
       "area": 40.0,
       "precioM2": 50000,
@@ -104,7 +136,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2700000,
+      "area": 66.0,
+      "precioM2": 40909,
+      "administracion": null,
+      "barrio": "ALFONSO LOPEZ",
+      "upl": "Teusaquillo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-alfonso-lopez-bogota/194658537",
+      "titulo": "Apartamento en Arriendo en Alfonso lopez, Bogotá",
+      "id_domus": "194658537",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6387101,
+      "lon": -74.0733742,
+      "location_type": "exacta",
+      "zonaConsulta": "ALFONSO LOPEZ",
+      "zonaSlug": "alfonso-lopez",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +200,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1770000,
+      "area": 42.0,
+      "precioM2": 42143,
+      "administracion": 330000.0,
+      "barrio": "GALERIAS",
+      "upl": "Teusaquillo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-galerias-bogota/194689351",
+      "titulo": "Apartamento en Arriendo en Galerias, Bogotá",
+      "id_domus": "194689351",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.639495,
+      "lon": -74.0763574,
+      "location_type": "exacta",
+      "zonaConsulta": "ALFONSO LOPEZ",
+      "zonaSlug": "alfonso-lopez",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -200,16 +296,48 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1500000,
-      "area": 27.0,
-      "precioM2": 55556,
+      "precio": 2950000,
+      "area": 50.0,
+      "precioM2": 59000,
       "administracion": null,
+      "barrio": "ALFONSO LOPEZ",
+      "upl": "Teusaquillo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-alfonso-lopez-bogota/194704990",
+      "titulo": "Apartamento en Arriendo en Alfonso lopez, Bogotá",
+      "id_domus": "194704990",
+      "fechaPublicacion": "2026-12-04",
+      "lat": 4.6390232,
+      "lon": -74.0732161,
+      "location_type": "exacta",
+      "zonaConsulta": "ALFONSO LOPEZ",
+      "zonaSlug": "alfonso-lopez",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 26.0,
+      "precioM2": 46154,
+      "administracion": 300000.0,
       "barrio": "ALFONSO LOPEZ",
       "upl": "Teusaquillo",
       "ciudad": "Bogotá",
@@ -220,19 +348,19 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/194505837",
-      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
-      "id_domus": "194505837",
-      "fechaPublicacion": "2026-11-04",
-      "lat": 4.6388425,
-      "lon": -74.0691897,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-alfonso-lopez-bogota/194707087",
+      "titulo": "Apartamento en Arriendo en Alfonso lopez, Bogotá",
+      "id_domus": "194707087",
+      "fechaPublicacion": "2026-12-04",
+      "lat": 4.6384364,
+      "lon": -74.0753392,
       "location_type": "exacta",
       "zonaConsulta": "ALFONSO LOPEZ",
       "zonaSlug": "alfonso-lopez",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -264,39 +392,71 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2333000,
-      "area": 54.0,
-      "precioM2": 43204,
-      "administracion": 275000.0,
-      "barrio": "ALFONSO LOPEZ",
+      "precio": 1700000,
+      "area": 55.0,
+      "precioM2": 30909,
+      "administracion": null,
+      "barrio": "QUESADA",
       "upl": "Teusaquillo",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
+      "banos": 1,
+      "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-alfonso-lopez-bogota/194632156",
-      "titulo": "Apartamento en Arriendo en Alfonso lopez, Bogotá",
-      "id_domus": "194632156",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.637990000024,
-      "lon": -74.073220013675,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-quesada-bogota/194688021",
+      "titulo": "Apartamento en Arriendo en Quesada, Bogotá",
+      "id_domus": "194688021",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.637763,
+      "lon": -74.0704949,
       "location_type": "exacta",
       "zonaConsulta": "ALFONSO LOPEZ",
       "zonaSlug": "alfonso-lopez",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-14",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3300000,
+      "area": 129.0,
+      "precioM2": 25581,
+      "administracion": 100000.0,
+      "barrio": "GALERIAS",
+      "upl": "Teusaquillo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-galerias-bogota/194687470",
+      "titulo": "Apartamento en Arriendo en Galerias, Bogotá",
+      "id_domus": "194687470",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.64169283148,
+      "lon": -74.07679917015,
+      "location_type": "exacta",
+      "zonaConsulta": "ALFONSO LOPEZ",
+      "zonaSlug": "alfonso-lopez",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -392,15 +552,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 3200000,
+      "precio": 2900000,
       "area": 88.0,
-      "precioM2": 36364,
+      "precioM2": 32955,
       "administracion": 580000.0,
       "barrio": "PALERMO",
       "upl": "Teusaquillo",
@@ -424,15 +584,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 3100000,
+      "precio": 3000000,
       "area": 100.0,
-      "precioM2": 31000,
+      "precioM2": 30000,
       "administracion": null,
       "barrio": "GALERIAS",
       "upl": "Teusaquillo",
@@ -456,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
@@ -514,38 +674,6 @@
       "fechaPublicacion": "2026-11-10",
       "lat": 4.640254329257,
       "lon": -74.071762316894,
-      "location_type": "exacta",
-      "zonaConsulta": "ALFONSO LOPEZ",
-      "zonaSlug": "alfonso-lopez",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-17",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2100000,
-      "area": 44.0,
-      "precioM2": 47727,
-      "administracion": 50000.0,
-      "barrio": "PALERMO",
-      "upl": "Teusaquillo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": 2023.0,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-palermo-bogota/10044450",
-      "titulo": "Apartamento en arriendo en Palermo, Bogotá",
-      "id_domus": "10044450",
-      "fechaPublicacion": "2023-03-23",
-      "lat": 4.63668213762809,
-      "lon": -74.0727030233292,
       "location_type": "exacta",
       "zonaConsulta": "ALFONSO LOPEZ",
       "zonaSlug": "alfonso-lopez",

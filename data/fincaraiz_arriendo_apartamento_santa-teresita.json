@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 12,
+  "total": 13,
   "zona": "SANTA TERESITA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 13:54",
+  "generado": "2026.DIC.07 23:26",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1600000,
-      "area": 30.0,
-      "precioM2": 53333,
-      "administracion": null,
-      "barrio": "SAGRADO CORAZON",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-sagrado-corazon-bogota/194364620",
-      "titulo": "Apartamento en Arriendo en Sagrado corazon, Bogotá",
-      "id_domus": "194364620",
-      "fechaPublicacion": "2026-10-06",
-      "lat": 4.628418,
-      "lon": -74.0690609,
-      "location_type": "exacta",
-      "zonaConsulta": "SANTA TERESITA",
-      "zonaSlug": "santa-teresita",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -66,6 +34,38 @@
       "fechaPublicacion": "2026-10-17",
       "lat": 4.6323657,
       "lon": -74.0705862,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA TERESITA",
+      "zonaSlug": "santa-teresita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1600000,
+      "area": 30.0,
+      "precioM2": 53333,
+      "administracion": null,
+      "barrio": "SAGRADO CORAZON",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-sagrado-corazon-bogota/194364620",
+      "titulo": "Apartamento en Arriendo en Sagrado corazon, Bogotá",
+      "id_domus": "194364620",
+      "fechaPublicacion": "2026-10-06",
+      "lat": 4.628418,
+      "lon": -74.0690609,
       "location_type": "exacta",
       "zonaConsulta": "SANTA TERESITA",
       "zonaSlug": "santa-teresita",
@@ -206,6 +206,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 940000,
+      "area": 25.0,
+      "precioM2": 37600,
+      "administracion": null,
+      "barrio": "PALERMO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-palermo-bogota/194716548",
+      "titulo": "Apartamento en Arriendo en Palermo, Bogotá",
+      "id_domus": "194716548",
+      "fechaPublicacion": "2026-12-07",
+      "lat": 4.6330951033061,
+      "lon": -74.073062926984,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA TERESITA",
+      "zonaSlug": "santa-teresita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 2500000,
       "area": 50.0,
       "precioM2": 50000,
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
