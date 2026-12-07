@@ -1,10 +1,75 @@
 {
   "ok": true,
-  "total": 0,
+  "total": 2,
   "zona": "PARIS GAITAN",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.NOV.26 14:33",
-  "inmuebles": []
+  "generado": "2026.DIC.07 09:08",
+  "inmuebles": [
+    {
+      "id": "MI-2",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2100000,
+      "area": 55.0,
+      "precioM2": 38182,
+      "administracion": null,
+      "barrio": "LOS CEREZOS",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-cerezos-bogota/194682829",
+      "titulo": "Apartamento en Arriendo en Los cerezos, Bogotá",
+      "id_domus": "194682829",
+      "fechaPublicacion": "2026-11-30",
+      "lat": 4.7090002,
+      "lon": -74.0965033,
+      "location_type": "exacta",
+      "zonaConsulta": "PARIS GAITAN",
+      "zonaSlug": "paris-gaitan",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1500000,
+      "area": 75.0,
+      "precioM2": 20000,
+      "administracion": null,
+      "barrio": "LA SERENA",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-serena-bogota/194400183",
+      "titulo": "Apartamento en Arriendo en La serena, Bogotá",
+      "id_domus": "194400183",
+      "fechaPublicacion": "2026-10-14",
+      "lat": 4.7068665,
+      "lon": -74.0924692,
+      "location_type": "exacta",
+      "zonaConsulta": "PARIS GAITAN",
+      "zonaSlug": "paris-gaitan",
+      "origenZona": "barrio"
+    }
+  ]
 }

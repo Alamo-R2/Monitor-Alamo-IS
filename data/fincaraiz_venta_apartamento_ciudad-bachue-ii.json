@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.26 14:33",
+  "generado": "2026.DIC.07 09:08",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2950000000,
+      "area": 337.0,
+      "precioM2": 8753709,
+      "administracion": 2125000.0,
+      "barrio": "CIUDAD BACHUE II",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chico-alto-bogota/193777396",
+      "titulo": "Apartamento en Venta en Chicó Alto, Bogotá",
+      "id_domus": "193777396",
+      "fechaPublicacion": "2026-05-21",
+      "lat": 4.718270548488,
+      "lon": -74.10439876565,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD BACHUE II",
+      "zonaSlug": "ciudad-bachue-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -96,38 +128,6 @@
       "titulo": "Apartamento en Venta en El retiro, Bogotá",
       "id_domus": "193800495",
       "fechaPublicacion": "2026-05-26",
-      "lat": 4.718270548488,
-      "lon": -74.10439876565,
-      "location_type": "exacta",
-      "zonaConsulta": "CIUDAD BACHUE II",
-      "zonaSlug": "ciudad-bachue-ii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2950000000,
-      "area": 337.0,
-      "precioM2": 8753709,
-      "administracion": 2125000.0,
-      "barrio": "CIUDAD BACHUE II",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chico-alto-bogota/193777396",
-      "titulo": "Apartamento en Venta en Chicó Alto, Bogotá",
-      "id_domus": "193777396",
-      "fechaPublicacion": "2026-05-21",
       "lat": 4.718270548488,
       "lon": -74.10439876565,
       "location_type": "exacta",

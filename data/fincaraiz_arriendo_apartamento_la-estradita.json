@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 23:41",
+  "generado": "2026.DIC.07 09:08",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1000000,
+      "area": 42.0,
+      "precioM2": 23810,
+      "administracion": null,
+      "barrio": "LA ESTRADA",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-estrada-bogota/192399308",
+      "titulo": "Apartamento en Arriendo en La Estrada, Bogotá",
+      "id_domus": "192399308",
+      "fechaPublicacion": "2025-05-16",
+      "lat": 4.6734559,
+      "lon": -74.0917948,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ESTRADITA",
+      "zonaSlug": "la-estradita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2026-09-29",
       "lat": 4.6736449,
       "lon": -74.092634,
-      "location_type": "exacta",
-      "zonaConsulta": "LA ESTRADITA",
-      "zonaSlug": "la-estradita",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1000000,
-      "area": 42.0,
-      "precioM2": 23810,
-      "administracion": null,
-      "barrio": "LA ESTRADA",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-estrada-bogota/192399308",
-      "titulo": "Apartamento en Arriendo en La Estrada, Bogotá",
-      "id_domus": "192399308",
-      "fechaPublicacion": "2025-05-16",
-      "lat": 4.6734559,
-      "lon": -74.0917948,
       "location_type": "exacta",
       "zonaConsulta": "LA ESTRADITA",
       "zonaSlug": "la-estradita",

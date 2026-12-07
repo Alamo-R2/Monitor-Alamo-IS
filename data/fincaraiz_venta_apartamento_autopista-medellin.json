@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "zona": "AUTOPISTA MEDELLIN",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.26 14:33",
+  "generado": "2026.DIC.07 09:08",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 495000000,
+      "area": 92.0,
+      "precioM2": 5380435,
+      "administracion": 242000,
+      "barrio": "AUTOPISTA MEDELLIN",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-maria-del-lago-bogota/194210148",
+      "titulo": "Apartamento en Venta en Santa Maria del Lago, Bogotá",
+      "id_domus": "194210148",
+      "fechaPublicacion": "2026-09-04",
+      "lat": 4.696894,
+      "lon": -74.0929792,
+      "location_type": "exacta",
+      "zonaConsulta": "AUTOPISTA MEDELLIN",
+      "zonaSlug": "autopista-medellin",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2026-10-05",
       "lat": 4.7039598677773,
       "lon": -74.092037698148,
-      "location_type": "exacta",
-      "zonaConsulta": "AUTOPISTA MEDELLIN",
-      "zonaSlug": "autopista-medellin",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 495000000,
-      "area": 92.0,
-      "precioM2": 5380435,
-      "administracion": 242000,
-      "barrio": "AUTOPISTA MEDELLIN",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-maria-del-lago-bogota/194210148",
-      "titulo": "Apartamento en Venta en Santa Maria del Lago, Bogotá",
-      "id_domus": "194210148",
-      "fechaPublicacion": "2026-09-04",
-      "lat": 4.696894,
-      "lon": -74.0929792,
       "location_type": "exacta",
       "zonaConsulta": "AUTOPISTA MEDELLIN",
       "zonaSlug": "autopista-medellin",
@@ -162,38 +162,6 @@
       "fechaPublicacion": "2026-09-07",
       "lat": 4.7031765,
       "lon": -74.091419,
-      "location_type": "exacta",
-      "zonaConsulta": "AUTOPISTA MEDELLIN",
-      "zonaSlug": "autopista-medellin",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 330000000,
-      "area": 60.0,
-      "precioM2": 5500000,
-      "administracion": 60000,
-      "barrio": "AUTOPISTA MEDELLIN",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194193886",
-      "titulo": "Apartamento en Venta en Engativá, Bogotá",
-      "id_domus": "194193886",
-      "fechaPublicacion": "2026-09-01",
-      "lat": 4.7016842266697,
-      "lon": -74.092160132277,
       "location_type": "exacta",
       "zonaConsulta": "AUTOPISTA MEDELLIN",
       "zonaSlug": "autopista-medellin",
