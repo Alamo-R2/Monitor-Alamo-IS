@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 04:00",
+  "generado": "2026.DIC.07 18:31",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -206,6 +206,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 4600000,
+      "area": 87.0,
+      "precioM2": 52874,
+      "administracion": null,
+      "barrio": "LOS CEREZOS",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-los-cedritos-bogota-3966563",
+      "titulo": "Apartamento en Los Cedritos",
+      "id_domus": "3966563",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "LOS CEREZOS",
+      "zonaSlug": "los-cerezos",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 4000000,
       "area": 103.0,
       "precioM2": 38835,
@@ -223,38 +255,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-polo-club-bogota-3938634",
       "titulo": "Apartamento en Polo Club",
       "id_domus": "3938634",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "LOS CEREZOS",
-      "zonaSlug": "los-cerezos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1200000,
-      "area": 38.0,
-      "precioM2": 31579,
-      "administracion": null,
-      "barrio": "LAS BRISAS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-las-brisas-bogota-3965297",
-      "titulo": "Apartamento en Las Brisas",
-      "id_domus": "3965297",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -622,6 +622,70 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 2894300,
+      "area": 72.0,
+      "precioM2": 40199,
+      "administracion": null,
+      "barrio": "EL TINTAL",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-tintal-bogota-3956759",
+      "titulo": "Apartamento en El Tintal",
+      "id_domus": "3956759",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "LOS CEREZOS",
+      "zonaSlug": "los-cerezos",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 38.0,
+      "precioM2": 31579,
+      "administracion": null,
+      "barrio": "LAS BRISAS",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-las-brisas-bogota-3965297",
+      "titulo": "Apartamento en Las Brisas",
+      "id_domus": "3965297",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "LOS CEREZOS",
+      "zonaSlug": "los-cerezos",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-22",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 2480000,
       "area": 64.0,
       "precioM2": 38750,
@@ -648,7 +712,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-23",
       "operacion": [
         "Arriendo"
       ],
@@ -680,7 +744,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-22",
+      "id": "MI-24",
       "operacion": [
         "Arriendo"
       ],
@@ -712,7 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-23",
+      "id": "MI-25",
       "operacion": [
         "Arriendo"
       ],
@@ -744,7 +808,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-24",
+      "id": "MI-26",
       "operacion": [
         "Arriendo"
       ],
@@ -776,7 +840,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-25",
+      "id": "MI-27",
       "operacion": [
         "Arriendo"
       ],
@@ -808,7 +872,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-26",
+      "id": "MI-28",
       "operacion": [
         "Arriendo"
       ],
@@ -831,70 +895,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-san-jose-de-usaquen-bogota-3768091",
       "titulo": "Apartamento en San Jose De Usaquen",
       "id_domus": "3768091",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "LOS CEREZOS",
-      "zonaSlug": "los-cerezos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-27",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1200000,
-      "area": 38.0,
-      "precioM2": 31579,
-      "administracion": null,
-      "barrio": "SIETE DE AGOSTO",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-siete-de-agosto-bogota-3964333",
-      "titulo": "Apartamento en Siete De Agosto",
-      "id_domus": "3964333",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "LOS CEREZOS",
-      "zonaSlug": "los-cerezos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-28",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1759000,
-      "area": 39.0,
-      "precioM2": 45103,
-      "administracion": null,
-      "barrio": "LOS CEREZOS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-cr-guacari-bogota-3964849",
-      "titulo": "Apartamento en Cr. Guacari",
-      "id_domus": "3964849",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
