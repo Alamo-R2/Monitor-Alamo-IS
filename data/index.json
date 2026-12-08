@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-08T11:25:34",
-  "generado_humano": "2026.DIC.08 11:25",
-  "grupo_actual": "barrios_res",
+  "generado": "2026-12-08T19:26:42",
+  "generado_humano": "2026.DIC.08 19:26",
+  "grupo_actual": "barrios",
   "ciudad": "bogota",
   "datasets": [
     {
@@ -87314,13 +87314,13 @@
       "clave": "venta_oficina_san-francisco",
       "etiqueta": "Venta - Oficina - SAN FRANCISCO",
       "archivo": "venta_oficina_san-francisco.json",
-      "total": 50,
+      "total": 0,
       "operacion": "venta",
       "tipo": "oficina",
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 9.0
+      "segundos": 4.6
     },
     {
       "clave": "arriendo_oficina_san-francisco",
@@ -87332,79 +87332,79 @@
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 6.4
+      "segundos": 4.5
     },
     {
       "clave": "venta_bodega_san-francisco",
       "etiqueta": "Venta - Bodega - SAN FRANCISCO",
       "archivo": "venta_bodega_san-francisco.json",
-      "total": 3,
+      "total": 0,
       "operacion": "venta",
       "tipo": "bodega",
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 8.9
+      "segundos": 4.6
     },
     {
       "clave": "arriendo_bodega_san-francisco",
       "etiqueta": "Arriendo - Bodega - SAN FRANCISCO",
       "archivo": "arriendo_bodega_san-francisco.json",
-      "total": 4,
+      "total": 5,
       "operacion": "arriendo",
       "tipo": "bodega",
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 8.9
+      "segundos": 6.9
     },
     {
       "clave": "venta_edificio_san-francisco",
       "etiqueta": "Venta - Edificio - SAN FRANCISCO",
       "archivo": "venta_edificio_san-francisco.json",
-      "total": 42,
+      "total": 44,
       "operacion": "venta",
       "tipo": "edificio",
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 8.9
+      "segundos": 6.8
     },
     {
       "clave": "arriendo_edificio_san-francisco",
       "etiqueta": "Arriendo - Edificio - SAN FRANCISCO",
       "archivo": "arriendo_edificio_san-francisco.json",
-      "total": 48,
+      "total": 49,
       "operacion": "arriendo",
       "tipo": "edificio",
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 8.9
+      "segundos": 6.8
     },
     {
       "clave": "venta_local_san-francisco",
       "etiqueta": "Venta - Local - SAN FRANCISCO",
       "archivo": "venta_local_san-francisco.json",
-      "total": 22,
+      "total": 0,
       "operacion": "venta",
       "tipo": "local",
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 8.8
+      "segundos": 4.4
     },
     {
       "clave": "arriendo_local_san-francisco",
       "etiqueta": "Arriendo - Local - SAN FRANCISCO",
       "archivo": "arriendo_local_san-francisco.json",
-      "total": 49,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "local",
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 9.0
+      "segundos": 4.4
     },
     {
       "clave": "venta_lote_san-francisco",
@@ -87416,7 +87416,7 @@
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 6.3
+      "segundos": 4.6
     },
     {
       "clave": "arriendo_lote_san-francisco",
@@ -87428,7 +87428,7 @@
       "zona": "SAN FRANCISCO",
       "slug": "san-francisco",
       "origen": "barrio",
-      "segundos": 6.4
+      "segundos": 4.5
     },
     {
       "clave": "venta_oficina_san-gabriel",
@@ -132944,7 +132944,7 @@
       "zona": "RONDA",
       "slug": "ronda",
       "origen": "barrio",
-      "segundos": 4.6
+      "segundos": 5.1
     },
     {
       "clave": "arriendo_bodega_ronda",
@@ -132956,7 +132956,7 @@
       "zona": "RONDA",
       "slug": "ronda",
       "origen": "barrio",
-      "segundos": 4.6
+      "segundos": 4.8
     },
     {
       "clave": "venta_edificio_ronda",
@@ -132980,7 +132980,7 @@
       "zona": "RONDA",
       "slug": "ronda",
       "origen": "barrio",
-      "segundos": 7.0
+      "segundos": 6.9
     },
     {
       "clave": "venta_local_ronda",
@@ -132992,7 +132992,7 @@
       "zona": "RONDA",
       "slug": "ronda",
       "origen": "barrio",
-      "segundos": 4.4
+      "segundos": 4.2
     },
     {
       "clave": "arriendo_local_ronda",
@@ -133004,7 +133004,7 @@
       "zona": "RONDA",
       "slug": "ronda",
       "origen": "barrio",
-      "segundos": 4.6
+      "segundos": 4.2
     },
     {
       "clave": "venta_lote_ronda",
@@ -133016,7 +133016,7 @@
       "zona": "RONDA",
       "slug": "ronda",
       "origen": "barrio",
-      "segundos": 4.6
+      "segundos": 4.7
     },
     {
       "clave": "arriendo_lote_ronda",
@@ -133028,7 +133028,7 @@
       "zona": "RONDA",
       "slug": "ronda",
       "origen": "barrio",
-      "segundos": 4.9
+      "segundos": 4.5
     },
     {
       "clave": "venta_oficina_san-benito",
@@ -143827,6 +143827,726 @@
       "tipo": "lote",
       "zona": "RINCON DE LA VALVANERA",
       "slug": "rincon-de-la-valvanera",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_oficina_san-antonio-del-mirador",
+      "etiqueta": "Venta - Oficina - SAN ANTONIO DEL MIRADOR",
+      "archivo": "venta_oficina_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.7
+    },
+    {
+      "clave": "arriendo_oficina_san-antonio-del-mirador",
+      "etiqueta": "Arriendo - Oficina - SAN ANTONIO DEL MIRADOR",
+      "archivo": "arriendo_oficina_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.8
+    },
+    {
+      "clave": "venta_bodega_san-antonio-del-mirador",
+      "etiqueta": "Venta - Bodega - SAN ANTONIO DEL MIRADOR",
+      "archivo": "venta_bodega_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_bodega_san-antonio-del-mirador",
+      "etiqueta": "Arriendo - Bodega - SAN ANTONIO DEL MIRADOR",
+      "archivo": "arriendo_bodega_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_edificio_san-antonio-del-mirador",
+      "etiqueta": "Venta - Edificio - SAN ANTONIO DEL MIRADOR",
+      "archivo": "venta_edificio_san-antonio-del-mirador.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 6.9
+    },
+    {
+      "clave": "arriendo_edificio_san-antonio-del-mirador",
+      "etiqueta": "Arriendo - Edificio - SAN ANTONIO DEL MIRADOR",
+      "archivo": "arriendo_edificio_san-antonio-del-mirador.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "venta_local_san-antonio-del-mirador",
+      "etiqueta": "Venta - Local - SAN ANTONIO DEL MIRADOR",
+      "archivo": "venta_local_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "arriendo_local_san-antonio-del-mirador",
+      "etiqueta": "Arriendo - Local - SAN ANTONIO DEL MIRADOR",
+      "archivo": "arriendo_local_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "venta_lote_san-antonio-del-mirador",
+      "etiqueta": "Venta - Lote - SAN ANTONIO DEL MIRADOR",
+      "archivo": "venta_lote_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_lote_san-antonio-del-mirador",
+      "etiqueta": "Arriendo - Lote - SAN ANTONIO DEL MIRADOR",
+      "archivo": "arriendo_lote_san-antonio-del-mirador.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "SAN ANTONIO DEL MIRADOR",
+      "slug": "san-antonio-del-mirador",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_oficina_santa-viviana",
+      "etiqueta": "Venta - Oficina - SANTA VIVIANA",
+      "archivo": "venta_oficina_santa-viviana.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_oficina_santa-viviana",
+      "etiqueta": "Arriendo - Oficina - SANTA VIVIANA",
+      "archivo": "arriendo_oficina_santa-viviana.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_bodega_santa-viviana",
+      "etiqueta": "Venta - Bodega - SANTA VIVIANA",
+      "archivo": "venta_bodega_santa-viviana.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_bodega_santa-viviana",
+      "etiqueta": "Arriendo - Bodega - SANTA VIVIANA",
+      "archivo": "arriendo_bodega_santa-viviana.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_edificio_santa-viviana",
+      "etiqueta": "Venta - Edificio - SANTA VIVIANA",
+      "archivo": "venta_edificio_santa-viviana.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "arriendo_edificio_santa-viviana",
+      "etiqueta": "Arriendo - Edificio - SANTA VIVIANA",
+      "archivo": "arriendo_edificio_santa-viviana.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 7.0
+    },
+    {
+      "clave": "venta_local_santa-viviana",
+      "etiqueta": "Venta - Local - SANTA VIVIANA",
+      "archivo": "venta_local_santa-viviana.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_local_santa-viviana",
+      "etiqueta": "Arriendo - Local - SANTA VIVIANA",
+      "archivo": "arriendo_local_santa-viviana.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_lote_santa-viviana",
+      "etiqueta": "Venta - Lote - SANTA VIVIANA",
+      "archivo": "venta_lote_santa-viviana.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_lote_santa-viviana",
+      "etiqueta": "Arriendo - Lote - SANTA VIVIANA",
+      "archivo": "arriendo_lote_santa-viviana.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "SANTA VIVIANA",
+      "slug": "santa-viviana",
+      "origen": "barrio",
+      "segundos": 4.8
+    },
+    {
+      "clave": "venta_oficina_santo-domingo",
+      "etiqueta": "Venta - Oficina - SANTO DOMINGO",
+      "archivo": "venta_oficina_santo-domingo.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 4.9
+    },
+    {
+      "clave": "arriendo_oficina_santo-domingo",
+      "etiqueta": "Arriendo - Oficina - SANTO DOMINGO",
+      "archivo": "arriendo_oficina_santo-domingo.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 5.2
+    },
+    {
+      "clave": "venta_bodega_santo-domingo",
+      "etiqueta": "Venta - Bodega - SANTO DOMINGO",
+      "archivo": "venta_bodega_santo-domingo.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "arriendo_bodega_santo-domingo",
+      "etiqueta": "Arriendo - Bodega - SANTO DOMINGO",
+      "archivo": "arriendo_bodega_santo-domingo.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_edificio_santo-domingo",
+      "etiqueta": "Venta - Edificio - SANTO DOMINGO",
+      "archivo": "venta_edificio_santo-domingo.json",
+      "total": 32,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "arriendo_edificio_santo-domingo",
+      "etiqueta": "Arriendo - Edificio - SANTO DOMINGO",
+      "archivo": "arriendo_edificio_santo-domingo.json",
+      "total": 48,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 6.9
+    },
+    {
+      "clave": "venta_local_santo-domingo",
+      "etiqueta": "Venta - Local - SANTO DOMINGO",
+      "archivo": "venta_local_santo-domingo.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_local_santo-domingo",
+      "etiqueta": "Arriendo - Local - SANTO DOMINGO",
+      "archivo": "arriendo_local_santo-domingo.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_lote_santo-domingo",
+      "etiqueta": "Venta - Lote - SANTO DOMINGO",
+      "archivo": "venta_lote_santo-domingo.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_lote_santo-domingo",
+      "etiqueta": "Arriendo - Lote - SANTO DOMINGO",
+      "archivo": "arriendo_lote_santo-domingo.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "SANTO DOMINGO",
+      "slug": "santo-domingo",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_oficina_sierra-morena",
+      "etiqueta": "Venta - Oficina - SIERRA MORENA",
+      "archivo": "venta_oficina_sierra-morena.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "arriendo_oficina_sierra-morena",
+      "etiqueta": "Arriendo - Oficina - SIERRA MORENA",
+      "archivo": "arriendo_oficina_sierra-morena.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.8
+    },
+    {
+      "clave": "venta_bodega_sierra-morena",
+      "etiqueta": "Venta - Bodega - SIERRA MORENA",
+      "archivo": "venta_bodega_sierra-morena.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_bodega_sierra-morena",
+      "etiqueta": "Arriendo - Bodega - SIERRA MORENA",
+      "archivo": "arriendo_bodega_sierra-morena.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_edificio_sierra-morena",
+      "etiqueta": "Venta - Edificio - SIERRA MORENA",
+      "archivo": "venta_edificio_sierra-morena.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 6.9
+    },
+    {
+      "clave": "arriendo_edificio_sierra-morena",
+      "etiqueta": "Arriendo - Edificio - SIERRA MORENA",
+      "archivo": "arriendo_edificio_sierra-morena.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 7.0
+    },
+    {
+      "clave": "venta_local_sierra-morena",
+      "etiqueta": "Venta - Local - SIERRA MORENA",
+      "archivo": "venta_local_sierra-morena.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "arriendo_local_sierra-morena",
+      "etiqueta": "Arriendo - Local - SIERRA MORENA",
+      "archivo": "arriendo_local_sierra-morena.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_lote_sierra-morena",
+      "etiqueta": "Venta - Lote - SIERRA MORENA",
+      "archivo": "venta_lote_sierra-morena.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "arriendo_lote_sierra-morena",
+      "etiqueta": "Arriendo - Lote - SIERRA MORENA",
+      "archivo": "arriendo_lote_sierra-morena.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "SIERRA MORENA",
+      "slug": "sierra-morena",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_oficina_sierra-morena-ii",
+      "etiqueta": "Venta - Oficina - SIERRA MORENA II",
+      "archivo": "venta_oficina_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_oficina_sierra-morena-ii",
+      "etiqueta": "Arriendo - Oficina - SIERRA MORENA II",
+      "archivo": "arriendo_oficina_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_bodega_sierra-morena-ii",
+      "etiqueta": "Venta - Bodega - SIERRA MORENA II",
+      "archivo": "venta_bodega_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.7
+    },
+    {
+      "clave": "arriendo_bodega_sierra-morena-ii",
+      "etiqueta": "Arriendo - Bodega - SIERRA MORENA II",
+      "archivo": "arriendo_bodega_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_edificio_sierra-morena-ii",
+      "etiqueta": "Venta - Edificio - SIERRA MORENA II",
+      "archivo": "venta_edificio_sierra-morena-ii.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 6.9
+    },
+    {
+      "clave": "arriendo_edificio_sierra-morena-ii",
+      "etiqueta": "Arriendo - Edificio - SIERRA MORENA II",
+      "archivo": "arriendo_edificio_sierra-morena-ii.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "venta_local_sierra-morena-ii",
+      "etiqueta": "Venta - Local - SIERRA MORENA II",
+      "archivo": "venta_local_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_local_sierra-morena-ii",
+      "etiqueta": "Arriendo - Local - SIERRA MORENA II",
+      "archivo": "arriendo_local_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.3
+    },
+    {
+      "clave": "venta_lote_sierra-morena-ii",
+      "etiqueta": "Venta - Lote - SIERRA MORENA II",
+      "archivo": "venta_lote_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.8
+    },
+    {
+      "clave": "arriendo_lote_sierra-morena-ii",
+      "etiqueta": "Arriendo - Lote - SIERRA MORENA II",
+      "archivo": "arriendo_lote_sierra-morena-ii.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "SIERRA MORENA II",
+      "slug": "sierra-morena-ii",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_oficina_verona",
+      "etiqueta": "Venta - Oficina - VERONA",
+      "archivo": "venta_oficina_verona.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "arriendo_oficina_verona",
+      "etiqueta": "Arriendo - Oficina - VERONA",
+      "archivo": "arriendo_oficina_verona.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_bodega_verona",
+      "etiqueta": "Venta - Bodega - VERONA",
+      "archivo": "venta_bodega_verona.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_bodega_verona",
+      "etiqueta": "Arriendo - Bodega - VERONA",
+      "archivo": "arriendo_bodega_verona.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "venta_edificio_verona",
+      "etiqueta": "Venta - Edificio - VERONA",
+      "archivo": "venta_edificio_verona.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "arriendo_edificio_verona",
+      "etiqueta": "Arriendo - Edificio - VERONA",
+      "archivo": "arriendo_edificio_verona.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 7.0
+    },
+    {
+      "clave": "venta_local_verona",
+      "etiqueta": "Venta - Local - VERONA",
+      "archivo": "venta_local_verona.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_local_verona",
+      "etiqueta": "Arriendo - Local - VERONA",
+      "archivo": "arriendo_local_verona.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "venta_lote_verona",
+      "etiqueta": "Venta - Lote - VERONA",
+      "archivo": "venta_lote_verona.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "VERONA",
+      "slug": "verona",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "arriendo_lote_verona",
+      "etiqueta": "Arriendo - Lote - VERONA",
+      "archivo": "arriendo_lote_verona.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "VERONA",
+      "slug": "verona",
       "origen": "barrio",
       "segundos": 4.6
     }
