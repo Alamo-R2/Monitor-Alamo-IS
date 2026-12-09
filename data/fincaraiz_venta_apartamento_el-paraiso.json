@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "zona": "EL PARAISO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 13:54",
+  "generado": "2026.DIC.09 12:06",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 342678032,
+      "area": 39.0,
+      "precioM2": 8786616,
+      "administracion": 250000,
+      "barrio": "EL PARAISO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194719513",
+      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
+      "id_domus": "194719513",
+      "fechaPublicacion": "2026-12-07",
+      "lat": 4.6285213,
+      "lon": -74.0606546,
+      "location_type": "exacta",
+      "zonaConsulta": "EL PARAISO",
+      "zonaSlug": "el-paraiso",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1930000000,
       "area": 273.0,
       "precioM2": 7069597,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],

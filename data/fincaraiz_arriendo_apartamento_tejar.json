@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "TEJAR",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 21:37",
+  "generado": "2026.DIC.09 12:06",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -78,6 +78,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1500000,
+      "area": 63.0,
+      "precioM2": 23810,
+      "administracion": null,
+      "barrio": "ALQUERIA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-alqueria-bogota/194722900",
+      "titulo": "Apartamento en Arriendo en Alqueria, Bogotá",
+      "id_domus": "194722900",
+      "fechaPublicacion": "2026-12-08",
+      "lat": 4.6027216,
+      "lon": -74.1300064,
+      "location_type": "exacta",
+      "zonaConsulta": "TEJAR",
+      "zonaSlug": "tejar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 2000000,
       "area": 90.0,
       "precioM2": 22222,
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
