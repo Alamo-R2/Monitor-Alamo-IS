@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "SAN ISIDRO",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 14:01",
+  "generado": "2026.DIC.10 04:45",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 4500000,
-      "area": 100.0,
-      "precioM2": 45000,
-      "administracion": null,
-      "barrio": "SAN ISIDRO",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-paramo-ii-rural-bogota/194697781",
-      "titulo": "Apartamento en Arriendo en Paramo ii rural, Bogotá",
-      "id_domus": "194697781",
-      "fechaPublicacion": "2026-12-02",
-      "lat": 4.6636894367641,
-      "lon": -74.01426458035,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN ISIDRO",
-      "zonaSlug": "san-isidro",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +40,71 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-2",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 4500000,
+      "area": 100.0,
+      "precioM2": 45000,
+      "administracion": null,
+      "barrio": "SAN ISIDRO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-paramo-ii-rural-bogota/194697781",
+      "titulo": "Apartamento en Arriendo en Paramo ii rural, Bogotá",
+      "id_domus": "194697781",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.6636894367641,
+      "lon": -74.01426458035,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN ISIDRO",
+      "zonaSlug": "san-isidro",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 900000,
+      "area": 53.0,
+      "precioM2": 16981,
+      "administracion": null,
+      "barrio": "SAN ISIDRO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-altos-del-cabo-bogota/194714504",
+      "titulo": "Apartamento en Arriendo en San luis - altos del cabo, Bogotá",
+      "id_domus": "194714504",
+      "fechaPublicacion": "2026-12-05",
+      "lat": 4.6677835156967,
+      "lon": -74.020266294165,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN ISIDRO",
+      "zonaSlug": "san-isidro",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
