@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 20,
+  "total": 21,
   "zona": "LA ALAMEDA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 21:37",
+  "generado": "2026.DIC.11 11:13",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 600000000,
+      "area": 100.0,
+      "precioM2": 6000000,
+      "administracion": null,
+      "barrio": "LA ALAMEDA",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194342503",
+      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
+      "id_domus": "194342503",
+      "fechaPublicacion": "2026-10-01",
+      "lat": 4.608007,
+      "lon": -74.075663,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ALAMEDA",
+      "zonaSlug": "la-alameda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -46,6 +78,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 600000000,
+      "area": 100.0,
+      "precioM2": 6000000,
+      "administracion": 650000.0,
+      "barrio": "LAS NIEVES",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-las-nieves-bogota/193929644",
+      "titulo": "Apartamento en Venta en Las nieves, Bogotá",
+      "id_domus": "193929644",
+      "fechaPublicacion": "2026-06-29",
+      "lat": 4.608007,
+      "lon": -74.075663,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ALAMEDA",
+      "zonaSlug": "la-alameda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 465000000,
       "area": 145.0,
       "precioM2": 3206897,
@@ -72,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +232,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 299000000,
+      "area": 35.0,
+      "precioM2": 8542857,
+      "administracion": 336000.0,
+      "barrio": "LAS NIEVES",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-las-nieves-bogota/192989100",
+      "titulo": "Apartamento en Venta en Las nieves, Bogotá",
+      "id_domus": "192989100",
+      "fechaPublicacion": "2025-10-16",
+      "lat": 4.609518,
+      "lon": -74.0713811,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ALAMEDA",
+      "zonaSlug": "la-alameda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -200,39 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 850000000,
-      "area": 101.0,
-      "precioM2": 8415842,
-      "administracion": 432000.0,
-      "barrio": "LA ALAMEDA",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-alameda-centro-bogota/194258155",
-      "titulo": "Apartamento en Venta en La alameda Centro, Bogotá",
-      "id_domus": "194258155",
-      "fechaPublicacion": "2026-09-15",
-      "lat": 4.7553562,
-      "lon": -74.0373249,
-      "location_type": "exacta",
-      "zonaConsulta": "LA ALAMEDA",
-      "zonaSlug": "la-alameda",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -360,15 +424,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 233000000,
+      "precio": 232000000,
       "area": 22.0,
-      "precioM2": 10590909,
+      "precioM2": 10545455,
       "administracion": 140000.0,
       "barrio": "LA ALAMEDA",
       "upl": "Centro Histórico",
@@ -392,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -546,38 +610,6 @@
       "fechaPublicacion": "2026-10-05",
       "lat": 4.75313610153,
       "lon": -74.035968153754,
-      "location_type": "exacta",
-      "zonaConsulta": "LA ALAMEDA",
-      "zonaSlug": "la-alameda",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-19",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 600000000,
-      "area": 100.0,
-      "precioM2": 6000000,
-      "administracion": null,
-      "barrio": "LA ALAMEDA",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194342503",
-      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
-      "id_domus": "194342503",
-      "fechaPublicacion": "2026-10-01",
-      "lat": 4.608007,
-      "lon": -74.075663,
       "location_type": "exacta",
       "zonaConsulta": "LA ALAMEDA",
       "zonaSlug": "la-alameda",
