@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 14,
+  "total": 16,
   "zona": "SANTA LUCIA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 23:41",
+  "generado": "2026.DIC.12 06:49",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 218000000,
+      "area": 36.0,
+      "precioM2": 6055556,
+      "administracion": 170000.0,
+      "barrio": "SANTA LUCIA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-lucia-bogota/194249571",
+      "titulo": "Apartamento en Venta en Santa lucia, Bogotá",
+      "id_domus": "194249571",
+      "fechaPublicacion": "2026-09-12",
+      "lat": 4.5755590503691,
+      "lon": -74.119989720785,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA LUCIA",
+      "zonaSlug": "santa-lucia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 270000000,
       "area": 41.0,
       "precioM2": 6585366,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,39 +136,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 218000000,
-      "area": 36.0,
-      "precioM2": 6055556,
-      "administracion": 170000.0,
-      "barrio": "SANTA LUCIA",
+      "precio": 320000000,
+      "area": 58.0,
+      "precioM2": 5517241,
+      "administracion": 371550.0,
+      "barrio": "TUNJUELITO",
       "upl": "Restrepo",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2.0,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-lucia-bogota/194249571",
-      "titulo": "Apartamento en Venta en Santa lucia, Bogotá",
-      "id_domus": "194249571",
-      "fechaPublicacion": "2026-09-12",
-      "lat": 4.5755590503691,
-      "lon": -74.119989720785,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tunjuelito-bogota/194663248",
+      "titulo": "Apartamento en Venta en Tunjuelito, Bogotá",
+      "id_domus": "194663248",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.5789745,
+      "lon": -74.1278039,
       "location_type": "exacta",
       "zonaConsulta": "SANTA LUCIA",
       "zonaSlug": "santa-lucia",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +296,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 235000000,
+      "area": 44.0,
+      "precioM2": 5340909,
+      "administracion": 165000.0,
+      "barrio": "SANTA LUCIA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-tunal-bogota/194021895",
+      "titulo": "Apartamento en Venta en El Tunal, Bogotá",
+      "id_domus": "194021895",
+      "fechaPublicacion": "2026-07-22",
+      "lat": 4.57579607,
+      "lon": -74.12734381,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA LUCIA",
+      "zonaSlug": "santa-lucia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -328,15 +392,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 258000000,
+      "precio": 257000000,
       "area": 45.0,
-      "precioM2": 5733333,
+      "precioM2": 5711111,
       "administracion": 166900.0,
       "barrio": "SANTA LUCIA",
       "upl": "Restrepo",
@@ -360,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],

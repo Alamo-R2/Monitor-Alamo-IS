@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 23:41",
+  "generado": "2026.DIC.12 06:49",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -270,6 +270,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 260000000,
+      "area": 55.0,
+      "precioM2": 4727273,
+      "administracion": 160000.0,
+      "barrio": "MADELENA",
+      "upl": "Tunjuelito",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3.0,
+      "banos": 1.0,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-madelena-bogota/194270464",
+      "titulo": "Apartamento en Venta en Madelena, Bogotá",
+      "id_domus": "194270464",
+      "fechaPublicacion": "2026-09-17",
+      "lat": 4.5954177,
+      "lon": -74.1542355,
+      "location_type": "exacta",
+      "zonaConsulta": "TUNJUELITO",
+      "zonaSlug": "tunjuelito",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 280000000,
       "area": 60.0,
       "precioM2": 4666667,
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -328,103 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 250000000,
-      "area": 52.0,
-      "precioM2": 4807692,
-      "administracion": null,
-      "barrio": "MUZU",
-      "upl": "Tunjuelito",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 2.0,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-muzu-bogota/194535438",
-      "titulo": "Apartamento en Venta en Muzu, Bogotá",
-      "id_domus": "194535438",
-      "fechaPublicacion": "2026-11-10",
-      "lat": 4.5853342,
-      "lon": -74.1426039,
-      "location_type": "exacta",
-      "zonaConsulta": "TUNJUELITO",
-      "zonaSlug": "tunjuelito",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-12",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 160000000,
-      "area": 62.0,
-      "precioM2": 2580645,
-      "administracion": null,
-      "barrio": "TUNJUELITO",
-      "upl": "Tunjuelito",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 1.0,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-tunal-bogota/194555434",
-      "titulo": "Apartamento en Venta en El Tunal, Bogotá",
-      "id_domus": "194555434",
-      "fechaPublicacion": "2026-11-13",
-      "lat": 4.575752,
-      "lon": -74.1383522,
-      "location_type": "exacta",
-      "zonaConsulta": "TUNJUELITO",
-      "zonaSlug": "tunjuelito",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-13",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 215000000,
-      "area": 52.0,
-      "precioM2": 4134615,
-      "administracion": 180000.0,
-      "barrio": "TUNJUELITO",
-      "upl": "Tunjuelito",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2.0,
-      "banos": 1.0,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-tunal-bogota/193890882",
-      "titulo": "Apartamento en Venta en El Tunal, Bogotá",
-      "id_domus": "193890882",
-      "fechaPublicacion": "2026-06-18",
-      "lat": 4.5749004,
-      "lon": -74.1275163,
-      "location_type": "exacta",
-      "zonaConsulta": "TUNJUELITO",
-      "zonaSlug": "tunjuelito",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -616,39 +552,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 245000000,
-      "area": 52.0,
-      "precioM2": 4711538,
-      "administracion": null,
+      "precio": 320000000,
+      "area": 58.0,
+      "precioM2": 5517241,
+      "administracion": 371550.0,
       "barrio": "TUNJUELITO",
       "upl": "Tunjuelito",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3.0,
+      "habitaciones": 2.0,
       "banos": 2.0,
-      "parqueaderos": null,
+      "parqueaderos": 1.0,
       "estrato": 3.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bogota/194530746",
-      "titulo": "Apartamento en Venta en Bogotá",
-      "id_domus": "194530746",
-      "fechaPublicacion": "2026-11-10",
-      "lat": 4.5581185,
-      "lon": -74.1236352,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tunjuelito-bogota/194663248",
+      "titulo": "Apartamento en Venta en Tunjuelito, Bogotá",
+      "id_domus": "194663248",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.5789745,
+      "lon": -74.1278039,
       "location_type": "exacta",
       "zonaConsulta": "TUNJUELITO",
       "zonaSlug": "tunjuelito",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +610,70 @@
       "fechaPublicacion": "2026-09-04",
       "lat": 4.5877764,
       "lon": -74.1568726,
+      "location_type": "exacta",
+      "zonaConsulta": "TUNJUELITO",
+      "zonaSlug": "tunjuelito",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 290000000,
+      "area": 31.0,
+      "precioM2": 9354839,
+      "administracion": 690000.0,
+      "barrio": "TUNJUELITO",
+      "upl": "Tunjuelito",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1.0,
+      "banos": 2.0,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-tunal-bogota/193710931",
+      "titulo": "Apartamento en Venta en El Tunal, Bogotá",
+      "id_domus": "193710931",
+      "fechaPublicacion": "2026-05-05",
+      "lat": 4.5810547,
+      "lon": -74.1280493,
+      "location_type": "exacta",
+      "zonaConsulta": "TUNJUELITO",
+      "zonaSlug": "tunjuelito",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 230000000,
+      "area": 70.0,
+      "precioM2": 3285714,
+      "administracion": null,
+      "barrio": "NUEVO MUZU",
+      "upl": "Tunjuelito",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3.0,
+      "banos": 2.0,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-nuevo-muzu-bogota/193836607",
+      "titulo": "Apartamento en Venta en Nuevo muzu, Bogotá",
+      "id_domus": "193836607",
+      "fechaPublicacion": "2026-06-03",
+      "lat": 4.5855096,
+      "lon": -74.1487412,
       "location_type": "exacta",
       "zonaConsulta": "TUNJUELITO",
       "zonaSlug": "tunjuelito",

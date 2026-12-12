@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "zona": "GUSTAVO RESTREPO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 02:50",
+  "generado": "2026.DIC.12 06:49",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 273000000,
+      "area": 57.0,
+      "precioM2": 4789474,
+      "administracion": 174800.0,
+      "barrio": "GUSTAVO RESTREPO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-de-san-carlos-bogota/194736549",
+      "titulo": "Apartamento en Venta en Bosque de san carlos, Bogotá",
+      "id_domus": "194736549",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.5730383,
+      "lon": -74.1073788,
+      "location_type": "exacta",
+      "zonaConsulta": "GUSTAVO RESTREPO",
+      "zonaSlug": "gustavo-restrepo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2026-11-19",
       "lat": 4.5784229,
       "lon": -74.1096191,
-      "location_type": "exacta",
-      "zonaConsulta": "GUSTAVO RESTREPO",
-      "zonaSlug": "gustavo-restrepo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1200000000,
-      "area": 175.0,
-      "precioM2": 6857143,
-      "administracion": 780000.0,
-      "barrio": "GUSTAVO RESTREPO",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bogota/192249910",
-      "titulo": "Apartamento en  Venta en Bogotá",
-      "id_domus": "192249910",
-      "fechaPublicacion": "2025-04-08",
-      "lat": 4.5764093287254,
-      "lon": -74.108326436654,
       "location_type": "exacta",
       "zonaConsulta": "GUSTAVO RESTREPO",
       "zonaSlug": "gustavo-restrepo",
@@ -354,6 +354,38 @@
       "fechaPublicacion": "2026-08-19",
       "lat": 4.579358252035,
       "lon": -74.107956967367,
+      "location_type": "exacta",
+      "zonaConsulta": "GUSTAVO RESTREPO",
+      "zonaSlug": "gustavo-restrepo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-12",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000000,
+      "area": 175.0,
+      "precioM2": 6857143,
+      "administracion": 780000.0,
+      "barrio": "GUSTAVO RESTREPO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bogota/192249910",
+      "titulo": "Apartamento en  Venta en Bogotá",
+      "id_domus": "192249910",
+      "fechaPublicacion": "2025-04-08",
+      "lat": 4.5764093287254,
+      "lon": -74.108326436654,
       "location_type": "exacta",
       "zonaConsulta": "GUSTAVO RESTREPO",
       "zonaSlug": "gustavo-restrepo",

@@ -1,816 +1,6 @@
 [
   {
     "grupo": "barrios_res",
-    "generado": "2026.OCT.11 22:40",
-    "iso": "2026-10-11T22:40:52",
-    "total": 875,
-    "segundos_total": 894.6,
-    "datasets": [
-      {
-        "clave": "ciencuadras_venta_apartamento_benjamin-herrera",
-        "total": 6,
-        "segundos": 9.0
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_benjamin-herrera",
-        "total": 19,
-        "segundos": 8.9
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_bosque-popular",
-        "total": 14,
-        "segundos": 9.3
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_bosque-popular",
-        "total": 20,
-        "segundos": 8.8
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_campin",
-        "total": 0,
-        "segundos": 8.2
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_campin",
-        "total": 20,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_campin-occidental",
-        "total": 20,
-        "segundos": 8.4
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_campin-occidental",
-        "total": 20,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_campo-eucaristico",
-        "total": 20,
-        "segundos": 8.9
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_campo-eucaristico",
-        "total": 20,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_chapinero-occidental",
-        "total": 28,
-        "segundos": 8.7
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_chapinero-occidental",
-        "total": 20,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-rosario",
-        "total": 0,
-        "segundos": 8.6
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-rosario",
-        "total": 20,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_la-esperanza",
-        "total": 20,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_la-esperanza",
-        "total": 20,
-        "segundos": 8.7
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_muequeta",
-        "total": 10,
-        "segundos": 8.4
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_muequeta",
-        "total": 20,
-        "segundos": 8.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_nicolas-de-federman",
-        "total": 25,
-        "segundos": 9.0
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_nicolas-de-federman",
-        "total": 20,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_pablo-vi-norte",
-        "total": 20,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_pablo-vi-norte",
-        "total": 20,
-        "segundos": 9.5
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_parque-popular-salitre",
-        "total": 5,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_parque-popular-salitre",
-        "total": 20,
-        "segundos": 8.8
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_quinta-mutis",
-        "total": 0,
-        "segundos": 8.0
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_quinta-mutis",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_san-luis",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_san-luis",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_chapinero-central",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_chapinero-central",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_chapinero-norte",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_chapinero-norte",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_palermo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_palermo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_quesada",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_quesada",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_santa-teresita",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_santa-teresita",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-salitre",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-salitre",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_jardin-botanico",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_jardin-botanico",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_ciudad-salitre-nor-oriental",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_ciudad-salitre-nor-oriental",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_ciudad-salitre-sur-oriental",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_ciudad-salitre-sur-oriental",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_salitre-occidental",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_salitre-occidental",
-        "total": 0,
-        "segundos": 4.2
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_armenia",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_armenia",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_estrella",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_estrella",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_florida",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_florida",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_la-florida-occidental",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_la-florida-occidental",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_santa-fe",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_santa-fe",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_centro-industrial",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_centro-industrial",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_montevideo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_montevideo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_ortezal",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_ortezal",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_puente-aranda",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_puente-aranda",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_la-magdalena",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_la-magdalena",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_sagrado-corazon",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_sagrado-corazon",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_samper",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_samper",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_san-diego",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_san-diego",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_teusaquillo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_teusaquillo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_acevedo-tejada",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_acevedo-tejada",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_alfonso-lopez",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_alfonso-lopez",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_banco-central",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_banco-central",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_belalcazar",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_belalcazar",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_centro-administrativo-occ",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_centro-administrativo-occ",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_centro-narino",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_centro-narino",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_ciudad-universitaria",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_ciudad-universitaria",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-recuerdo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-recuerdo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_galerias",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_galerias",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_gran-america",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_gran-america",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_la-esmeralda",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_la-esmeralda",
-        "total": 20,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_la-soledad",
-        "total": 11,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_la-soledad",
-        "total": 20,
-        "segundos": 8.0
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_las-americas",
-        "total": 20,
-        "segundos": 8.6
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_las-americas",
-        "total": 20,
-        "segundos": 8.2
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_paulo-vi",
-        "total": 0,
-        "segundos": 8.7
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_paulo-vi",
-        "total": 20,
-        "segundos": 8.8
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_quinta-paredes",
-        "total": 22,
-        "segundos": 9.3
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_quinta-paredes",
-        "total": 20,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_rafael-nunez",
-        "total": 4,
-        "segundos": 8.7
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_rafael-nunez",
-        "total": 20,
-        "segundos": 8.2
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_corredor-ferreo-del-sur",
-        "total": 20,
-        "segundos": 8.4
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_corredor-ferreo-del-sur",
-        "total": 20,
-        "segundos": 8.4
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_guadalupe",
-        "total": 0,
-        "segundos": 8.2
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_guadalupe",
-        "total": 20,
-        "segundos": 8.4
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_la-estancia",
-        "total": 7,
-        "segundos": 8.2
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_la-estancia",
-        "total": 20,
-        "segundos": 10.6
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_primavera-ii",
-        "total": 20,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_primavera-ii",
-        "total": 20,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_villa-del-rio",
-        "total": 19,
-        "segundos": 10.7
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_villa-del-rio",
-        "total": 20,
-        "segundos": 8.3
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_arborizadora-alta",
-        "total": 3,
-        "segundos": 7.9
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_arborizadora-alta",
-        "total": 20,
-        "segundos": 8.7
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_arborizadora-alta-ii",
-        "total": 28,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_arborizadora-alta-ii",
-        "total": 23,
-        "segundos": 8.5
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_arborizadora-alta-i",
-        "total": 28,
-        "segundos": 9.6
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_arborizadora-alta-i",
-        "total": 23,
-        "segundos": 8.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_arborizadora-baja",
-        "total": 0,
-        "segundos": 7.9
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_arborizadora-baja",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_atlanta",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_atlanta",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_barlovento",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_barlovento",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_bellavista",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_bellavista",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_candelaria-la-nueva",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_candelaria-la-nueva",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_caracoli",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_caracoli",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_cerro-colorado",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_cerro-colorado",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_ciudad-bolivar",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_ciudad-bolivar",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_ciudad-bolivar-rural-iii",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_ciudad-bolivar-rural-iii",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_compartir",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_compartir",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-chircal-sur",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-chircal-sur",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-ensueno",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-ensueno",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-mirador",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-mirador",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-mirador-de-la-estancia",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-mirador-de-la-estancia",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-penon-del-cortijo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-penon-del-cortijo",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_el-satelite",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_el-satelite",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_espino",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_espino",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_venta_apartamento_espino-i",
-        "total": 0,
-        "segundos": 4.1
-      },
-      {
-        "clave": "ciencuadras_arriendo_apartamento_espino-i",
-        "total": 0,
-        "segundos": 4.1
-      }
-    ],
-    "variaciones": {}
-  },
-  {
-    "grupo": "barrios_res",
     "generado": "2026.OCT.12 00:47",
     "iso": "2026-10-12T00:47:42",
     "total": 711,
@@ -318935,6 +318125,821 @@
       "arriendo_apartamento_cuenca-del-tunjuelo": 0,
       "venta_apartamento_cerros-orientales": -11,
       "arriendo_apartamento_cerros-orientales": -3
+    }
+  },
+  {
+    "grupo": "barrios_res",
+    "generado": "2026.DIC.12 06:49",
+    "iso": "2026-12-12T06:49:24",
+    "total": 596,
+    "segundos_total": 1019.1,
+    "datasets": [
+      {
+        "clave": "fincaraiz_venta_apartamento_canada-o-guira",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_canada-o-guira",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_carmen-del-sol",
+        "total": 10,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_carmen-del-sol",
+        "total": 3,
+        "segundos": 7.6
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_cerros-de-oriente",
+        "total": 8,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_cerros-de-oriente",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_danubio",
+        "total": 10,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_danubio",
+        "total": 4,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_danubio-ii",
+        "total": 0,
+        "segundos": 5.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_danubio-ii",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_diana-turbay",
+        "total": 4,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_diana-turbay",
+        "total": 7,
+        "segundos": 7.5
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_diana-turbay-arrayanes",
+        "total": 0,
+        "segundos": 5.8
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_diana-turbay-arrayanes",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_diana-turbay-cultivos",
+        "total": 0,
+        "segundos": 5.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_diana-turbay-cultivos",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-playon",
+        "total": 5,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-playon",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_granjas-de-santa-sofia",
+        "total": 5,
+        "segundos": 7.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_granjas-de-santa-sofia",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_granjas-san-pablo",
+        "total": 16,
+        "segundos": 8.6
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_granjas-san-pablo",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_guiparma",
+        "total": 18,
+        "segundos": 7.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_guiparma",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_gustavo-restrepo",
+        "total": 12,
+        "segundos": 7.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_gustavo-restrepo",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_hospital-san-carlos",
+        "total": 8,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_hospital-san-carlos",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-fiscala-norte",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-fiscala-norte",
+        "total": 4,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-paz",
+        "total": 21,
+        "segundos": 7.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-paz",
+        "total": 9,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-picota",
+        "total": 16,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-picota",
+        "total": 6,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-picota-oriental",
+        "total": 0,
+        "segundos": 5.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-picota-oriental",
+        "total": 0,
+        "segundos": 5.6
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-resurreccion",
+        "total": 3,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-resurreccion",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-resurreccion-i",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-resurreccion-i",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_las-lomas",
+        "total": 3,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_las-lomas",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_los-arrayanes-ii",
+        "total": 0,
+        "segundos": 5.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_los-arrayanes-ii",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_los-molinos",
+        "total": 6,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_los-molinos",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_marco-fidel-suarez",
+        "total": 11,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_marco-fidel-suarez",
+        "total": 4,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_marco-fidel-suarez-i",
+        "total": 19,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_marco-fidel-suarez-i",
+        "total": 6,
+        "segundos": 7.6
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_marruecos",
+        "total": 14,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_marruecos",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_molinos-del-sur",
+        "total": 12,
+        "segundos": 8.2
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_molinos-del-sur",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_palermo-sur",
+        "total": 0,
+        "segundos": 5.6
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_palermo-sur",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_puerto-rico",
+        "total": 7,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_puerto-rico",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_quiroga-central",
+        "total": 6,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_quiroga-central",
+        "total": 7,
+        "segundos": 7.6
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-agustin",
+        "total": 5,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-agustin",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-carlos",
+        "total": 0,
+        "segundos": 5.6
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-carlos",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-jorge-sur",
+        "total": 3,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-jorge-sur",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-luis",
+        "total": 21,
+        "segundos": 7.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-luis",
+        "total": 21,
+        "segundos": 7.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-martin-sur",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-martin-sur",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_santa-lucia",
+        "total": 16,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_santa-lucia",
+        "total": 5,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_tunjuelito",
+        "total": 21,
+        "segundos": 7.3
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_tunjuelito",
+        "total": 21,
+        "segundos": 7.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_bolonia-i",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_bolonia-i",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_fiscala-alta",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_fiscala-alta",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_juan-rey-sur",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_juan-rey-sur",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-belleza",
+        "total": 3,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-belleza",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_yomasa",
+        "total": 0,
+        "segundos": 5.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_yomasa",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_alaska",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_alaska",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_barranquillita",
+        "total": 0,
+        "segundos": 5.6
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_barranquillita",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_bolonia",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_bolonia",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_chapinerito",
+        "total": 6,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_chapinerito",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_chuniza",
+        "total": 9,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_chuniza",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_duitama",
+        "total": 0,
+        "segundos": 5.8
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_duitama",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-bosque",
+        "total": 6,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-bosque",
+        "total": 0,
+        "segundos": 4.9
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-bosque-central",
+        "total": 0,
+        "segundos": 5.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-bosque-central",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-bosque-central-i",
+        "total": 0,
+        "segundos": 5.6
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-bosque-central-i",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-curubo",
+        "total": 3,
+        "segundos": 8.3
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-curubo",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-nevado",
+        "total": 4,
+        "segundos": 7.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-nevado",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-nevado-ii",
+        "total": 0,
+        "segundos": 5.8
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-nevado-ii",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-pedregal",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-pedregal",
+        "total": 15,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_el-pedregal-ii",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_el-pedregal-ii",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_gran-yomasa",
+        "total": 14,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_gran-yomasa",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_granada-sur",
+        "total": 7,
+        "segundos": 8.2
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_granada-sur",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-andrea",
+        "total": 5,
+        "segundos": 7.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-andrea",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-aurora",
+        "total": 6,
+        "segundos": 7.6
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-aurora",
+        "total": 5,
+        "segundos": 7.6
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-cabana",
+        "total": 19,
+        "segundos": 8.2
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-cabana",
+        "total": 9,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-comuna",
+        "total": 0,
+        "segundos": 5.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-comuna",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-esperanza-sur",
+        "total": 21,
+        "segundos": 8.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-esperanza-sur",
+        "total": 16,
+        "segundos": 7.6
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-esperanza-sur-i",
+        "total": 0,
+        "segundos": 5.6
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-esperanza-sur-i",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-fiscala",
+        "total": 3,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-fiscala",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-marichuela",
+        "total": 7,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-marichuela",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_la-reforma",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_la-reforma",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_los-olivares",
+        "total": 3,
+        "segundos": 8.2
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_los-olivares",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_monteblanco",
+        "total": 8,
+        "segundos": 8.1
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_monteblanco",
+        "total": 3,
+        "segundos": 7.7
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_nuevo-san-andres",
+        "total": 0,
+        "segundos": 5.7
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_nuevo-san-andres",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_pepinitos",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_pepinitos",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_porvenir",
+        "total": 21,
+        "segundos": 8.3
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_porvenir",
+        "total": 15,
+        "segundos": 8.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_salazar-usme",
+        "total": 0,
+        "segundos": 5.5
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_salazar-usme",
+        "total": 5,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-felipe-de-usme",
+        "total": 0,
+        "segundos": 5.8
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-felipe-de-usme",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-felipe-de-usme-rural",
+        "total": 0,
+        "segundos": 5.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-felipe-de-usme-rural",
+        "total": 0,
+        "segundos": 5.1
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_san-juan-bautista",
+        "total": 3,
+        "segundos": 8.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_san-juan-bautista",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_santa-librada",
+        "total": 0,
+        "segundos": 5.3
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_santa-librada",
+        "total": 3,
+        "segundos": 7.8
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_santa-librada-norte",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_santa-librada-norte",
+        "total": 0,
+        "segundos": 5.4
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_tocaimita-oriental",
+        "total": 0,
+        "segundos": 6.2
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_tocaimita-oriental",
+        "total": 0,
+        "segundos": 5.2
+      },
+      {
+        "clave": "fincaraiz_venta_apartamento_tocaimita-oriental-i",
+        "total": 0,
+        "segundos": 5.9
+      },
+      {
+        "clave": "fincaraiz_arriendo_apartamento_tocaimita-oriental-i",
+        "total": 0,
+        "segundos": 5.3
+      }
+    ],
+    "variaciones": {
+      "fincaraiz_venta_apartamento_la-marichuela": 0,
+      "fincaraiz_arriendo_apartamento_la-marichuela": 0,
+      "fincaraiz_venta_apartamento_monteblanco": 0,
+      "fincaraiz_arriendo_apartamento_monteblanco": 0
     }
   }
 ]
