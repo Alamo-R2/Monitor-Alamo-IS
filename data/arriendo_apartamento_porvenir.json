@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "zona": "Porvenir",
   "origen": "upl",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.02 08:42",
+  "generado": "2026.DIC.12 04:03",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1150000,
-      "area": 42.0,
-      "precioM2": 27381,
-      "administracion": 150000.0,
-      "barrio": "PORVENIR",
-      "upl": "Rafael Uribe",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "metrocuadrado",
-      "sourceLink": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-bogota-danubio-azul-2-habitaciones-1-banos/183-M7234217",
-      "titulo": "Apartamento en Arriendo, Danubio Azul, Bogotá D.C.",
-      "id_domus": "183-M7234217",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "Porvenir",
-      "zonaSlug": "porvenir",
-      "origenZona": "upl"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -72,29 +40,29 @@
       "origenZona": "upl"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1700000,
-      "area": 50.0,
-      "precioM2": 34000,
-      "administracion": null,
-      "barrio": "PRADO VERANIEGO NORTE",
+      "precio": 1150000,
+      "area": 42.0,
+      "precioM2": 27381,
+      "administracion": 150000.0,
+      "barrio": "PORVENIR",
       "upl": "Rafael Uribe",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 2,
-      "banos": 2,
+      "banos": 1,
       "parqueaderos": 0,
-      "estrato": 4,
+      "estrato": 2,
       "antiguedad": null,
       "portalNombre": "metrocuadrado",
-      "sourceLink": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-rionegro-prado-veraniego-norte-2-habitaciones-2-banos/12257-M7233186",
-      "titulo": "Apartamento en Arriendo, Porvenir, Rionegro",
-      "id_domus": "12257-M7233186",
+      "sourceLink": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-bogota-danubio-azul-2-habitaciones-1-banos/183-M7234217",
+      "titulo": "Apartamento en Arriendo, Danubio Azul, Bogotá D.C.",
+      "id_domus": "183-M7234217",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -104,7 +72,7 @@
       "origenZona": "upl"
     },
     {
-      "id": "MI-4",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
