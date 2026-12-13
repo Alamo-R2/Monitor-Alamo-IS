@@ -1,10 +1,75 @@
 {
   "ok": true,
-  "total": 0,
+  "total": 2,
   "zona": "LA ESPERANZA DE USME",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.NOV.30 03:00",
-  "inmuebles": []
+  "generado": "2026.DIC.13 01:38",
+  "inmuebles": [
+    {
+      "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 128000000,
+      "area": 43.0,
+      "precioM2": 2976744,
+      "administracion": null,
+      "barrio": "LA ESPERANZA DE USME",
+      "upl": "Usme - Entrenubes",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usme-bogota/194719470",
+      "titulo": "Apartamento en Venta en Usme, Bogotá",
+      "id_domus": "194719470",
+      "fechaPublicacion": "2026-12-07",
+      "lat": 4.4947808,
+      "lon": -74.1135467,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ESPERANZA DE USME",
+      "zonaSlug": "la-esperanza-de-usme",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 137000000,
+      "area": 43.0,
+      "precioM2": 3186047,
+      "administracion": 130000.0,
+      "barrio": "USMINIA",
+      "upl": "Usme - Entrenubes",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usminia-bogota/194661249",
+      "titulo": "Apartamento en Venta en Usminia, Bogotá",
+      "id_domus": "194661249",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.4947808,
+      "lon": -74.1135467,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ESPERANZA DE USME",
+      "zonaSlug": "la-esperanza-de-usme",
+      "origenZona": "barrio"
+    }
+  ]
 }
