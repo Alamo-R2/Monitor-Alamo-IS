@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.13 19:35",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3500000,
+      "area": 61.0,
+      "precioM2": 57377,
+      "administracion": null,
+      "barrio": "EL MADRIGAL",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194221214",
+      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
+      "id_domus": "194221214",
+      "fechaPublicacion": "2026-09-07",
+      "lat": 4.7072598,
+      "lon": -74.1094635,
+      "location_type": "exacta",
+      "zonaConsulta": "EL MADRIGAL",
+      "zonaSlug": "el-madrigal",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-11-13",
       "lat": 4.7080204,
       "lon": -74.1126406,
-      "location_type": "exacta",
-      "zonaConsulta": "EL MADRIGAL",
-      "zonaSlug": "el-madrigal",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3500000,
-      "area": 61.0,
-      "precioM2": 57377,
-      "administracion": null,
-      "barrio": "EL MADRIGAL",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194221214",
-      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
-      "id_domus": "194221214",
-      "fechaPublicacion": "2026-09-07",
-      "lat": 4.7072598,
-      "lon": -74.1094635,
       "location_type": "exacta",
       "zonaConsulta": "EL MADRIGAL",
       "zonaSlug": "el-madrigal",
