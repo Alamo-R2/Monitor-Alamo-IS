@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.04 08:26",
+  "generado": "2026.DIC.14 09:44",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 5400000,
+      "area": 50.0,
+      "precioM2": 108000,
+      "administracion": null,
+      "barrio": "LOS ROSALES",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 2,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194721504",
+      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
+      "id_domus": "194721504",
+      "fechaPublicacion": "2026-12-08",
+      "lat": 4.6638094,
+      "lon": -74.0461673,
+      "location_type": "exacta",
+      "zonaConsulta": "EL REFUGIO",
+      "zonaSlug": "el-refugio",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 17000000,
       "area": 191.0,
       "precioM2": 89005,
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-10-19",
       "lat": 4.6709177,
       "lon": -74.0430295,
-      "location_type": "exacta",
-      "zonaConsulta": "EL REFUGIO",
-      "zonaSlug": "el-refugio",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 16000000,
-      "area": 249.0,
-      "precioM2": 64257,
-      "administracion": 3367000.0,
-      "barrio": "EL REFUGIO",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 4,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-bogota/194647311",
-      "titulo": "Apartamento en Arriendo en El refugio, Bogotá",
-      "id_domus": "194647311",
-      "fechaPublicacion": "2026-11-23",
-      "lat": 4.6683911,
-      "lon": -74.0441857,
       "location_type": "exacta",
       "zonaConsulta": "EL REFUGIO",
       "zonaSlug": "el-refugio",
@@ -142,38 +142,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 9500000,
-      "area": 140.0,
-      "precioM2": 67857,
-      "administracion": null,
-      "barrio": "EL CHICO",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 3,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-chico-bogota/194237104",
-      "titulo": "Apartamento en Arriendo en El chico, Bogotá",
-      "id_domus": "194237104",
-      "fechaPublicacion": "2026-09-10",
-      "lat": 4.668425,
-      "lon": -74.044815,
-      "location_type": "exacta",
-      "zonaConsulta": "EL REFUGIO",
-      "zonaSlug": "el-refugio",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 23000000,
       "area": 218.0,
       "precioM2": 105505,
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -584,39 +552,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 20500000,
-      "area": 360.0,
-      "precioM2": 56944,
-      "administracion": 4300000.0,
-      "barrio": "EL REFUGIO",
+      "precio": 15000000,
+      "area": 350.0,
+      "precioM2": 42857,
+      "administracion": 3001420.0,
+      "barrio": "CHICO NORTE",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
       "banos": 4,
-      "parqueaderos": 9,
+      "parqueaderos": 3,
       "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-bogota/193358002",
-      "titulo": "Apartamento en Arriendo en El refugio, Bogotá",
-      "id_domus": "193358002",
-      "fechaPublicacion": "2026-02-04",
-      "lat": 4.666348,
-      "lon": -74.045581,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-norte-bogota/194448240",
+      "titulo": "Apartamento en Arriendo en Chico norte, Bogotá",
+      "id_domus": "194448240",
+      "fechaPublicacion": "2026-10-23",
+      "lat": 4.669129985696,
+      "lon": -74.041979989988,
       "location_type": "exacta",
       "zonaConsulta": "EL REFUGIO",
       "zonaSlug": "el-refugio",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -674,6 +642,38 @@
       "fechaPublicacion": "2026-11-20",
       "lat": 4.668875,
       "lon": -74.0419939,
+      "location_type": "exacta",
+      "zonaConsulta": "EL REFUGIO",
+      "zonaSlug": "el-refugio",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 12000000,
+      "area": 220.0,
+      "precioM2": 54545,
+      "administracion": 2100000.0,
+      "barrio": "EL REFUGIO",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 3,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-alto-bogota/194572193",
+      "titulo": "Apartamento en Arriendo en Chicó Alto, Bogotá",
+      "id_domus": "194572193",
+      "fechaPublicacion": "2026-11-17",
+      "lat": 4.669458711548,
+      "lon": -74.04162911321,
       "location_type": "exacta",
       "zonaConsulta": "EL REFUGIO",
       "zonaSlug": "el-refugio",
