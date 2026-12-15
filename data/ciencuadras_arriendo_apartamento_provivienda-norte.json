@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.08 22:13",
+  "generado": "2026.DIC.15 00:37",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1600000,
+      "area": 34.0,
+      "precioM2": 47059,
+      "administracion": null,
+      "barrio": "ALQUERÍA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-alqueria-bogota-3978673",
+      "titulo": "Apartamento en Alquería",
+      "id_domus": "3978673",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PROVIVIENDA NORTE",
+      "zonaSlug": "provivienda-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,47 +72,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1200000,
-      "area": 40.0,
-      "precioM2": 30000,
-      "administracion": null,
-      "barrio": "PROVIVIENDA NORTE",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-tejar-bogota-3906214",
-      "titulo": "Apartamento en El Tejar",
-      "id_domus": "3906214",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PROVIVIENDA NORTE",
-      "zonaSlug": "provivienda-norte",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1600000,
-      "area": 30.0,
-      "precioM2": 53333,
+      "precio": 1500000,
+      "area": 27.0,
+      "precioM2": 55556,
       "administracion": null,
       "barrio": "INDUSTRIAL CENTENARIO",
       "upl": "Puente Aranda",
@@ -92,9 +92,9 @@
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-industrial-centenario-bogota-3864293",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-industrial-centenario-bogota-3814588",
       "titulo": "Apartamento en Industrial Centenario",
-      "id_domus": "3864293",
+      "id_domus": "3814588",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -105,38 +105,6 @@
     },
     {
       "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Bodega",
-      "precio": 80000000,
-      "area": 2500.0,
-      "precioM2": 32000,
-      "administracion": null,
-      "barrio": "VILLA ALSACIA",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 0,
-      "banos": 5,
-      "parqueaderos": 5,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/bodega-en-arriendo-en-villa-alsacia-bogota-3942661",
-      "titulo": "Bodega en Villa Alsacia",
-      "id_domus": "3942661",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PROVIVIENDA NORTE",
-      "zonaSlug": "provivienda-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -200,29 +168,61 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
-      "tipoPortal": "Apartaestudio",
-      "precio": 2850000,
-      "area": 35.0,
-      "precioM2": 81429,
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 40.0,
+      "precioM2": 30000,
       "administracion": null,
-      "barrio": "ESTACIÓN CENTRAL",
+      "barrio": "PROVIVIENDA NORTE",
       "upl": "Puente Aranda",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1,
+      "habitaciones": 2,
       "banos": 1,
       "parqueaderos": 0,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartaestudio-en-arriendo-en-estacion-central-bogota-3705344",
-      "titulo": "Apartaestudio en Estación Central",
-      "id_domus": "3705344",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-tejar-bogota-3906214",
+      "titulo": "Apartamento en El Tejar",
+      "id_domus": "3906214",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PROVIVIENDA NORTE",
+      "zonaSlug": "provivienda-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Comercial",
+      "precio": 550000,
+      "area": 4.0,
+      "precioM2": 137500,
+      "administracion": null,
+      "barrio": "LOS EJIDOS",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 0,
+      "banos": 0,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/local-comercial-en-arriendo-en-los-ejidos-bogota-3935268",
+      "titulo": "Comercial en Los Ejidos",
+      "id_domus": "3935268",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -269,6 +269,70 @@
         "Arriendo"
       ],
       "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1600000,
+      "area": 38.0,
+      "precioM2": 42105,
+      "administracion": null,
+      "barrio": "TIBANA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-tibana-bogota-3974439",
+      "titulo": "Apartamento en Tibana",
+      "id_domus": "3974439",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PROVIVIENDA NORTE",
+      "zonaSlug": "provivienda-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1600000,
+      "area": 80.0,
+      "precioM2": 20000,
+      "administracion": null,
+      "barrio": "MUZU",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-muzu-bogota-3979095",
+      "titulo": "Apartamento en Muzu",
+      "id_domus": "3979095",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PROVIVIENDA NORTE",
+      "zonaSlug": "provivienda-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
       "tipoPortal": "Edificio",
       "precio": 18000000,
       "area": 124.0,
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -456,17 +520,17 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 30.0,
-      "precioM2": 46667,
+      "precio": 1545000,
+      "area": 32.0,
+      "precioM2": 48281,
       "administracion": null,
-      "barrio": "PUENTE ARANDA",
+      "barrio": "PRIMAVERA OCCIDENTAL",
       "upl": "Puente Aranda",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -476,9 +540,9 @@
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-puente-aranda-bogota-3951115",
-      "titulo": "Apartamento en Puente Aranda",
-      "id_domus": "3951115",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-primavera-occidental-bogota-3922939",
+      "titulo": "Apartamento en Primavera Occidental",
+      "id_domus": "3922939",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -488,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -584,39 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 60.0,
-      "precioM2": 23333,
-      "administracion": null,
-      "barrio": "LA CAMELIA",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-la-camelia-bogota-3920897",
-      "titulo": "Apartamento en La Camelia",
-      "id_domus": "3920897",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PROVIVIENDA NORTE",
-      "zonaSlug": "provivienda-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
+      "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
@@ -648,7 +680,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-22",
       "operacion": [
         "Arriendo"
       ],
@@ -671,38 +703,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-arriendo-en-la-trinidad-bogota-3890840",
       "titulo": "Casa en La Trinidad",
       "id_domus": "3890840",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PROVIVIENDA NORTE",
-      "zonaSlug": "provivienda-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-22",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3500000,
-      "area": 69.0,
-      "precioM2": 50725,
-      "administracion": null,
-      "barrio": "MONTEVIDEO",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-montevideo-bogota-3954695",
-      "titulo": "Apartamento en Montevideo",
-      "id_domus": "3954695",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -750,38 +750,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1600000,
-      "area": 50.0,
-      "precioM2": 32000,
-      "administracion": null,
-      "barrio": "COLÓN",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-colon-bogota-3683911",
-      "titulo": "Apartamento en Colón",
-      "id_domus": "3683911",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PROVIVIENDA NORTE",
-      "zonaSlug": "provivienda-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-25",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 1000000,
       "area": 50.0,
       "precioM2": 20000,
@@ -808,39 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-26",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1500000,
-      "area": 38.0,
-      "precioM2": 39474,
-      "administracion": null,
-      "barrio": "VERAGUAS",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-veraguas-bogota-3739192",
-      "titulo": "Apartamento en Veraguas",
-      "id_domus": "3739192",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PROVIVIENDA NORTE",
-      "zonaSlug": "provivienda-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-27",
+      "id": "MI-25",
       "operacion": [
         "Arriendo"
       ],
@@ -872,7 +808,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-28",
+      "id": "MI-26",
       "operacion": [
         "Arriendo"
       ],
@@ -895,6 +831,70 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/bodega-en-arriendo-en-niza-bogota-3837211",
       "titulo": "Bodega en Niza",
       "id_domus": "3837211",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PROVIVIENDA NORTE",
+      "zonaSlug": "provivienda-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-27",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1450000,
+      "area": 32.09,
+      "precioM2": 45185,
+      "administracion": null,
+      "barrio": "PRIMAVERA OCCIDENTAL",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-primavera-occidental-bogota-3941419",
+      "titulo": "Apartamento en Primavera Occidental",
+      "id_domus": "3941419",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PROVIVIENDA NORTE",
+      "zonaSlug": "provivienda-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-28",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Bodega",
+      "precio": 4500000,
+      "area": 210.0,
+      "precioM2": 21429,
+      "administracion": null,
+      "barrio": "PROVIVIENDA NORTE",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 0,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/bodega-en-arriendo-en-la-alqueria-bogota-3942422",
+      "titulo": "Bodega en La Alqueria",
+      "id_domus": "3942422",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
