@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 12:06",
+  "generado": "2026.DIC.15 07:09",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 270000000,
+      "area": 57.0,
+      "precioM2": 4736842,
+      "administracion": 120000.0,
+      "barrio": "PIO XII",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-pio-xii-bogota/194408573",
+      "titulo": "Apartamento en Venta en Pio xii, Bogotá",
+      "id_domus": "194408573",
+      "fechaPublicacion": "2026-10-15",
+      "lat": 4.635853,
+      "lon": -74.1505539,
+      "location_type": "exacta",
+      "zonaConsulta": "PIO XII",
+      "zonaSlug": "pio-xii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -81,8 +113,8 @@
       "precio": 265000000,
       "area": 54.0,
       "precioM2": 4907407,
-      "administracion": null,
-      "barrio": "CASTILLA",
+      "administracion": 190000.0,
+      "barrio": "NUEVO TECHO",
       "upl": "Kennedy",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -92,8 +124,8 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/194661353",
-      "titulo": "Apartamento en Venta en Castilla, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-nuevo-techo-bogota/194661353",
+      "titulo": "Apartamento en Venta en Nuevo Techo, Bogotá",
       "id_domus": "194661353",
       "fechaPublicacion": "2026-11-25",
       "lat": 4.6362656,
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2025-09-23",
       "lat": 4.634171,
       "lon": -74.146785,
-      "location_type": "exacta",
-      "zonaConsulta": "PIO XII",
-      "zonaSlug": "pio-xii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 240000000,
-      "area": 57.0,
-      "precioM2": 4210526,
-      "administracion": 150000.0,
-      "barrio": "CASTILLA",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/194506204",
-      "titulo": "Apartamento en Venta en Castilla, Bogotá",
-      "id_domus": "194506204",
-      "fechaPublicacion": "2026-11-04",
-      "lat": 4.63598,
-      "lon": -74.1501436,
       "location_type": "exacta",
       "zonaConsulta": "PIO XII",
       "zonaSlug": "pio-xii",
@@ -206,70 +206,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 270000000,
-      "area": 57.0,
-      "precioM2": 4736842,
-      "administracion": 120000.0,
-      "barrio": "PIO XII",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-pio-xii-bogota/194408573",
-      "titulo": "Apartamento en Venta en Pio xii, Bogotá",
-      "id_domus": "194408573",
-      "fechaPublicacion": "2026-10-15",
-      "lat": 4.635853,
-      "lon": -74.1505539,
-      "location_type": "exacta",
-      "zonaConsulta": "PIO XII",
-      "zonaSlug": "pio-xii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 323000000,
-      "area": 49.0,
-      "precioM2": 6591837,
-      "administracion": null,
-      "barrio": "PIO XII",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-kennedy-bogota/194697997",
-      "titulo": "Apartamento en Venta en Kennedy, Bogotá",
-      "id_domus": "194697997",
-      "fechaPublicacion": "2026-12-02",
-      "lat": 4.6358261,
-      "lon": -74.1474044,
-      "location_type": "exacta",
-      "zonaConsulta": "PIO XII",
-      "zonaSlug": "pio-xii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 269000000,
       "area": 55.0,
       "precioM2": 4890909,
@@ -296,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -328,39 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 410000000,
-      "area": 78.0,
-      "precioM2": 5256410,
-      "administracion": null,
-      "barrio": "CASTILLA",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/194397043",
-      "titulo": "Apartamento en Venta en Castilla, Bogotá",
-      "id_domus": "194397043",
-      "fechaPublicacion": "2026-10-13",
-      "lat": 4.6327644,
-      "lon": -74.1474151,
-      "location_type": "exacta",
-      "zonaConsulta": "PIO XII",
-      "zonaSlug": "pio-xii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +578,102 @@
       "fechaPublicacion": "2026-10-20",
       "lat": 4.6331572,
       "lon": -74.1499596,
+      "location_type": "exacta",
+      "zonaConsulta": "PIO XII",
+      "zonaSlug": "pio-xii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 220000000,
+      "area": 60.0,
+      "precioM2": 3666667,
+      "administracion": null,
+      "barrio": "CASTILLA",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/191578267",
+      "titulo": "Apartamento en  Venta en Castilla, Bogotá",
+      "id_domus": "191578267",
+      "fechaPublicacion": "2024-10-17",
+      "lat": 4.635611,
+      "lon": -74.1474854,
+      "location_type": "exacta",
+      "zonaConsulta": "PIO XII",
+      "zonaSlug": "pio-xii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 260000000,
+      "area": 55.0,
+      "precioM2": 4727273,
+      "administracion": null,
+      "barrio": "CASTILLA",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/194482853",
+      "titulo": "Apartamento en Venta en Castilla, Bogotá",
+      "id_domus": "194482853",
+      "fechaPublicacion": "2026-10-30",
+      "lat": 4.6361645807943,
+      "lon": -74.148380756378,
+      "location_type": "exacta",
+      "zonaConsulta": "PIO XII",
+      "zonaSlug": "pio-xii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 226000000,
+      "area": 59.0,
+      "precioM2": 3830508,
+      "administracion": 140000.0,
+      "barrio": "CASTILLA",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-castilla-bogota/194079791",
+      "titulo": "Apartamento en Venta en Castilla, Bogotá",
+      "id_domus": "194079791",
+      "fechaPublicacion": "2026-08-05",
+      "lat": 4.6357818,
+      "lon": -74.1473584,
       "location_type": "exacta",
       "zonaConsulta": "PIO XII",
       "zonaSlug": "pio-xii",

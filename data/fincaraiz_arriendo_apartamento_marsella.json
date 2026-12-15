@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 18,
+  "total": 17,
   "zona": "MARSELLA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 00:25",
+  "generado": "2026.DIC.15 07:09",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,26 +46,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1100000,
-      "area": 36.0,
-      "precioM2": 30556,
+      "precio": 2750000,
+      "area": 115.0,
+      "precioM2": 23913,
       "administracion": null,
       "barrio": "MARSELLA",
       "upl": "Kennedy",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-marsella-bogota/193880047",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-marsella-bogota/194725653",
       "titulo": "Apartamento en Arriendo en Marsella, Bogotá",
-      "id_domus": "193880047",
-      "fechaPublicacion": "2026-06-16",
-      "lat": 4.6324273,
-      "lon": -74.1306025,
+      "id_domus": "194725653",
+      "fechaPublicacion": "2026-12-09",
+      "lat": 4.6331696655574,
+      "lon": -74.129853918385,
       "location_type": "exacta",
       "zonaConsulta": "MARSELLA",
       "zonaSlug": "marsella",
@@ -174,38 +174,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2500000,
-      "area": 60.0,
-      "precioM2": 41667,
-      "administracion": null,
-      "barrio": "MARSELLA",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-marsella-bogota/194504990",
-      "titulo": "Apartamento en Arriendo en Marsella, Bogotá",
-      "id_domus": "194504990",
-      "fechaPublicacion": "2026-11-04",
-      "lat": 4.6261934,
-      "lon": -74.13209,
-      "location_type": "exacta",
-      "zonaConsulta": "MARSELLA",
-      "zonaSlug": "marsella",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 3800000,
       "area": 98.0,
       "precioM2": 38776,
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -418,6 +386,38 @@
       "fechaPublicacion": "2026-12-01",
       "lat": 4.6255816,
       "lon": -74.1312082,
+      "location_type": "exacta",
+      "zonaConsulta": "MARSELLA",
+      "zonaSlug": "marsella",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-13",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2400000,
+      "area": 60.0,
+      "precioM2": 40000,
+      "administracion": null,
+      "barrio": "MARSELLA",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-marsella-bogota/194741951",
+      "titulo": "Apartamento en Arriendo en Marsella, Bogotá",
+      "id_domus": "194741951",
+      "fechaPublicacion": "2026-12-14",
+      "lat": 4.6339714,
+      "lon": -74.1257164,
       "location_type": "exacta",
       "zonaConsulta": "MARSELLA",
       "zonaSlug": "marsella",
@@ -463,25 +463,25 @@
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
       "precio": 3000000,
-      "area": 75.0,
-      "precioM2": 40000,
+      "area": 86.0,
+      "precioM2": 34884,
       "administracion": null,
       "barrio": "MARSELLA",
       "upl": "Kennedy",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
+      "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 1.0,
-      "estrato": 3,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-marsella-bogota/194569651",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-marsella-bogota/194725217",
       "titulo": "Apartamento en Arriendo en Marsella, Bogotá",
-      "id_domus": "194569651",
-      "fechaPublicacion": "2026-11-17",
-      "lat": 4.6329267,
-      "lon": -74.1238103,
+      "id_domus": "194725217",
+      "fechaPublicacion": "2026-12-09",
+      "lat": 4.6260956,
+      "lon": -74.1238321,
       "location_type": "exacta",
       "zonaConsulta": "MARSELLA",
       "zonaSlug": "marsella",
@@ -489,38 +489,6 @@
     },
     {
       "id": "MI-16",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2100000,
-      "area": 58.0,
-      "precioM2": 36207,
-      "administracion": null,
-      "barrio": "MARSELLA",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-marsella-bogota/194702754",
-      "titulo": "Apartamento en Arriendo en Marsella, Bogotá",
-      "id_domus": "194702754",
-      "fechaPublicacion": "2026-12-03",
-      "lat": 4.6357423,
-      "lon": -74.1276714,
-      "location_type": "exacta",
-      "zonaConsulta": "MARSELLA",
-      "zonaSlug": "marsella",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],

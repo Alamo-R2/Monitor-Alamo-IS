@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 00:25",
+  "generado": "2026.DIC.15 07:09",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 320000000,
+      "area": 57.0,
+      "precioM2": 5614035,
+      "administracion": 255000.0,
+      "barrio": "MARSELLA",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-marsella-bogota/194530792",
+      "titulo": "Apartamento en Venta en Marsella, Bogotá",
+      "id_domus": "194530792",
+      "fechaPublicacion": "2026-11-10",
+      "lat": 4.6357697,
+      "lon": -74.1252561,
+      "location_type": "exacta",
+      "zonaConsulta": "MARSELLA",
+      "zonaSlug": "marsella",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2024-09-13",
       "lat": 4.6321204,
       "lon": -74.1245368,
-      "location_type": "exacta",
-      "zonaConsulta": "MARSELLA",
-      "zonaSlug": "marsella",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 495000000,
-      "area": 95.0,
-      "precioM2": 5210526,
-      "administracion": null,
-      "barrio": "MARSELLA",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-marsella-bogota/193949220",
-      "titulo": "Apartamento en Venta en Marsella, Bogotá",
-      "id_domus": "193949220",
-      "fechaPublicacion": "2026-07-03",
-      "lat": 4.6355626,
-      "lon": -74.1301585,
       "location_type": "exacta",
       "zonaConsulta": "MARSELLA",
       "zonaSlug": "marsella",
@@ -398,6 +398,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 750000000,
+      "area": 96.0,
+      "precioM2": 7812500,
+      "administracion": 300000.0,
+      "barrio": "MARSELLA",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-marsella-bogota/10284694",
+      "titulo": "Apartamento en Venta en Marsella, Bogotá",
+      "id_domus": "10284694",
+      "fechaPublicacion": "2023-11-10",
+      "lat": 4.6377316,
+      "lon": -74.1251056,
+      "location_type": "exacta",
+      "zonaConsulta": "MARSELLA",
+      "zonaSlug": "marsella",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 619000000,
       "area": 73.0,
       "precioM2": 8479452,
@@ -424,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -488,16 +520,16 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 420000000,
-      "area": 70.0,
-      "precioM2": 6000000,
-      "administracion": 246275.0,
+      "precio": 481000000,
+      "area": 79.0,
+      "precioM2": 6088608,
+      "administracion": null,
       "barrio": "MARSELLA",
       "upl": "Kennedy",
       "ciudad": "Bogotá",
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +584,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 492000000,
+      "area": 76.0,
+      "precioM2": 6473684,
+      "administracion": null,
+      "barrio": "MARSELLA",
+      "upl": "Kennedy",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-marsella-bogota/194086058",
+      "titulo": "Apartamento en Venta en Marsella, Bogotá",
+      "id_domus": "194086058",
+      "fechaPublicacion": "2026-08-06",
+      "lat": 4.6339714,
+      "lon": -74.1257164,
+      "location_type": "exacta",
+      "zonaConsulta": "MARSELLA",
+      "zonaSlug": "marsella",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],
@@ -610,70 +674,6 @@
       "fechaPublicacion": "2026-10-26",
       "lat": 4.6365228,
       "lon": -74.1286641,
-      "location_type": "exacta",
-      "zonaConsulta": "MARSELLA",
-      "zonaSlug": "marsella",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 572000000,
-      "area": 74.0,
-      "precioM2": 7729730,
-      "administracion": 270647.0,
-      "barrio": "BAVARIA",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bavaria-bogota/194508009",
-      "titulo": "Apartamento en Venta en Bavaria, Bogotá",
-      "id_domus": "194508009",
-      "fechaPublicacion": "2026-11-05",
-      "lat": 4.6343774,
-      "lon": -74.1262205,
-      "location_type": "exacta",
-      "zonaConsulta": "MARSELLA",
-      "zonaSlug": "marsella",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 343000000,
-      "area": 49.0,
-      "precioM2": 7000000,
-      "administracion": 280000.0,
-      "barrio": "MARSELLA",
-      "upl": "Kennedy",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-marsella-bogota/194663617",
-      "titulo": "Apartamento en Venta en Marsella, Bogotá",
-      "id_domus": "194663617",
-      "fechaPublicacion": "2026-11-25",
-      "lat": 4.6339831,
-      "lon": -74.1256661,
       "location_type": "exacta",
       "zonaConsulta": "MARSELLA",
       "zonaSlug": "marsella",
