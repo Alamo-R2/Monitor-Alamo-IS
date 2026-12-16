@@ -1,148 +1,5 @@
 [
   {
-    "grupo": "diario",
-    "generado": "2026.OCT.14 14:10",
-    "iso": "2026-10-14T14:10:13",
-    "total": 947,
-    "segundos_total": 193.9,
-    "datasets": [
-      {
-        "clave": "venta_apartamento_centro-historico",
-        "total": 3,
-        "segundos": 10.3
-      },
-      {
-        "clave": "arriendo_apartamento_centro-historico",
-        "total": 6,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_teusaquillo",
-        "total": 50,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_teusaquillo",
-        "total": 51,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_puente-aranda",
-        "total": 50,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_puente-aranda",
-        "total": 41,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_barrios-unidos",
-        "total": 42,
-        "segundos": 8.7
-      },
-      {
-        "clave": "arriendo_apartamento_barrios-unidos",
-        "total": 50,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_chapinero",
-        "total": 51,
-        "segundos": 8.7
-      },
-      {
-        "clave": "arriendo_apartamento_chapinero",
-        "total": 58,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_britalia",
-        "total": 50,
-        "segundos": 8.7
-      },
-      {
-        "clave": "arriendo_apartamento_britalia",
-        "total": 9,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_toberin",
-        "total": 50,
-        "segundos": 8.7
-      },
-      {
-        "clave": "arriendo_apartamento_toberin",
-        "total": 30,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_usaquen",
-        "total": 52,
-        "segundos": 9.0
-      },
-      {
-        "clave": "arriendo_apartamento_usaquen",
-        "total": 53,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_niza",
-        "total": 53,
-        "segundos": 8.7
-      },
-      {
-        "clave": "arriendo_apartamento_niza",
-        "total": 50,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_fontibon",
-        "total": 53,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_fontibon",
-        "total": 52,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_engativa",
-        "total": 50,
-        "segundos": 8.7
-      },
-      {
-        "clave": "arriendo_apartamento_engativa",
-        "total": 43,
-        "segundos": 8.8
-      }
-    ],
-    "variaciones": {
-      "venta_apartamento_centro-historico": 0,
-      "arriendo_apartamento_centro-historico": 0,
-      "venta_apartamento_teusaquillo": -1,
-      "arriendo_apartamento_teusaquillo": 1,
-      "venta_apartamento_puente-aranda": 0,
-      "arriendo_apartamento_puente-aranda": -2,
-      "venta_apartamento_barrios-unidos": 0,
-      "arriendo_apartamento_barrios-unidos": 0,
-      "venta_apartamento_chapinero": 0,
-      "arriendo_apartamento_chapinero": 0,
-      "venta_apartamento_britalia": 0,
-      "arriendo_apartamento_britalia": 0,
-      "venta_apartamento_toberin": 0,
-      "arriendo_apartamento_toberin": 1,
-      "venta_apartamento_usaquen": -2,
-      "arriendo_apartamento_usaquen": -1,
-      "venta_apartamento_niza": 2,
-      "arriendo_apartamento_niza": 0,
-      "venta_apartamento_fontibon": 0,
-      "arriendo_apartamento_fontibon": -1,
-      "venta_apartamento_engativa": 0,
-      "arriendo_apartamento_engativa": 1
-    }
-  },
-  {
     "grupo": "barrios_res",
     "generado": "2026.OCT.14 14:45",
     "iso": "2026-10-14T14:45:09",
@@ -316452,6 +316309,416 @@
         "clave": "fincaraiz_arriendo_apartamento_san-juan-urbano",
         "total": 3,
         "segundos": 7.0
+      }
+    ],
+    "variaciones": {}
+  },
+  {
+    "grupo": "barrios",
+    "generado": "2026.DIC.16 17:51",
+    "iso": "2026-12-16T17:51:58",
+    "total": 200,
+    "segundos_total": 348.6,
+    "datasets": [
+      {
+        "clave": "venta_oficina_campo-verde",
+        "total": 0,
+        "segundos": 5.0
+      },
+      {
+        "clave": "arriendo_oficina_campo-verde",
+        "total": 0,
+        "segundos": 4.8
+      },
+      {
+        "clave": "venta_bodega_campo-verde",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "arriendo_bodega_campo-verde",
+        "total": 0,
+        "segundos": 4.8
+      },
+      {
+        "clave": "venta_edificio_campo-verde",
+        "total": 50,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_edificio_campo-verde",
+        "total": 50,
+        "segundos": 7.0
+      },
+      {
+        "clave": "venta_local_campo-verde",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "arriendo_local_campo-verde",
+        "total": 0,
+        "segundos": 4.4
+      },
+      {
+        "clave": "venta_lote_campo-verde",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "arriendo_lote_campo-verde",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "venta_oficina_chicala",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "arriendo_oficina_chicala",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "venta_bodega_chicala",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "arriendo_bodega_chicala",
+        "total": 0,
+        "segundos": 4.8
+      },
+      {
+        "clave": "venta_edificio_chicala",
+        "total": 50,
+        "segundos": 7.1
+      },
+      {
+        "clave": "arriendo_edificio_chicala",
+        "total": 50,
+        "segundos": 6.8
+      },
+      {
+        "clave": "venta_local_chicala",
+        "total": 0,
+        "segundos": 4.3
+      },
+      {
+        "clave": "arriendo_local_chicala",
+        "total": 0,
+        "segundos": 4.3
+      },
+      {
+        "clave": "venta_lote_chicala",
+        "total": 0,
+        "segundos": 4.8
+      },
+      {
+        "clave": "arriendo_lote_chicala",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "venta_oficina_chico-sur",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "arriendo_oficina_chico-sur",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "venta_bodega_chico-sur",
+        "total": 0,
+        "segundos": 4.8
+      },
+      {
+        "clave": "arriendo_bodega_chico-sur",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "venta_edificio_chico-sur",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_edificio_chico-sur",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_local_chico-sur",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_local_chico-sur",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_lote_chico-sur",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_lote_chico-sur",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_oficina_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_oficina_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_bodega_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_bodega_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_edificio_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_edificio_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_local_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_local_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_lote_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_lote_ciudadela-el-recreo",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_oficina_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_ciudadela-el-recreo-ii",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_oficina_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_class",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_edificio_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_class",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_oficina_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_el-carmelo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_oficina_el-corzo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_el-corzo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_el-corzo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_el-corzo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_el-corzo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_el-corzo",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_el-corzo",
+        "total": 0,
+        "segundos": 4.3
+      },
+      {
+        "clave": "arriendo_local_el-corzo",
+        "total": 0,
+        "segundos": 4.4
+      },
+      {
+        "clave": "venta_lote_el-corzo",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "arriendo_lote_el-corzo",
+        "total": 0,
+        "segundos": 4.6
       }
     ],
     "variaciones": {}
