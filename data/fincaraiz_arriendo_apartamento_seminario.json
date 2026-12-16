@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.10 04:45",
+  "generado": "2026.DIC.16 23:37",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 16000000,
+      "area": 269.0,
+      "precioM2": 59480,
+      "administracion": 3000000.0,
+      "barrio": "SEMINARIO",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 3,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-alto-bogota/193840587",
+      "titulo": "Apartamento en Arriendo en Chicó Alto, Bogotá",
+      "id_domus": "193840587",
+      "fechaPublicacion": "2026-06-04",
+      "lat": 4.669,
+      "lon": -74.041453,
+      "location_type": "exacta",
+      "zonaConsulta": "SEMINARIO",
+      "zonaSlug": "seminario",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-11-10",
       "lat": 4.674226,
       "lon": -74.0424355,
-      "location_type": "exacta",
-      "zonaConsulta": "SEMINARIO",
-      "zonaSlug": "seminario",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 14000000,
-      "area": 242.0,
-      "precioM2": 57851,
-      "administracion": 2500000.0,
-      "barrio": "CHICO NORTE",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 5,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-norte-bogota/193190504",
-      "titulo": "Apartamento en Arriendo en Chico norte, Bogotá",
-      "id_domus": "193190504",
-      "fechaPublicacion": "2025-12-11",
-      "lat": 4.6787625,
-      "lon": -74.0392678,
       "location_type": "exacta",
       "zonaConsulta": "SEMINARIO",
       "zonaSlug": "seminario",
@@ -142,6 +142,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 2734200,
+      "area": 53.0,
+      "precioM2": 51589,
+      "administracion": 365800.0,
+      "barrio": "CHICO NORTE",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-norte-bogota/194723760",
+      "titulo": "Apartamento en Arriendo en Chico norte, Bogotá",
+      "id_domus": "194723760",
+      "fechaPublicacion": "2026-12-09",
+      "lat": 4.6760928,
+      "lon": -74.0409582,
+      "location_type": "exacta",
+      "zonaConsulta": "SEMINARIO",
+      "zonaSlug": "seminario",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 12500000,
       "area": 198.0,
       "precioM2": 63131,
@@ -168,71 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 16000000,
-      "area": 269.0,
-      "precioM2": 59480,
-      "administracion": 3000000.0,
-      "barrio": "SEMINARIO",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-alto-bogota/193840587",
-      "titulo": "Apartamento en Arriendo en Chicó Alto, Bogotá",
-      "id_domus": "193840587",
-      "fechaPublicacion": "2026-06-04",
-      "lat": 4.669,
-      "lon": -74.041453,
-      "location_type": "exacta",
-      "zonaConsulta": "SEMINARIO",
-      "zonaSlug": "seminario",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-7",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 10800000,
-      "area": 279.0,
-      "precioM2": 38710,
-      "administracion": 2263000.0,
-      "barrio": "SEMINARIO",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-alto-bogota/192997596",
-      "titulo": "Apartamento en Arriendo en Chicó Alto, Bogotá",
-      "id_domus": "192997596",
-      "fechaPublicacion": "2025-10-18",
-      "lat": 4.66913,
-      "lon": -74.04178,
-      "location_type": "exacta",
-      "zonaConsulta": "SEMINARIO",
-      "zonaSlug": "seminario",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -488,16 +456,16 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 8500000,
+      "precio": 12000000,
       "area": 350.0,
-      "precioM2": 24286,
-      "administracion": 1600000.0,
+      "precioM2": 34286,
+      "administracion": null,
       "barrio": "CHICO NORTE",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -616,39 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 16300000,
-      "area": 270.0,
-      "precioM2": 60370,
-      "administracion": 3600000.0,
-      "barrio": "EL CHICO",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-chico-bogota/194435947",
-      "titulo": "Apartamento en Arriendo en El chico, Bogotá",
-      "id_domus": "194435947",
-      "fechaPublicacion": "2026-10-21",
-      "lat": 4.673899037146,
-      "lon": -74.042539230568,
-      "location_type": "exacta",
-      "zonaConsulta": "SEMINARIO",
-      "zonaSlug": "seminario",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -674,6 +610,70 @@
       "fechaPublicacion": "2026-09-25",
       "lat": 4.6691783,
       "lon": -74.0418459,
+      "location_type": "exacta",
+      "zonaConsulta": "SEMINARIO",
+      "zonaSlug": "seminario",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 18347200,
+      "area": 350.0,
+      "precioM2": 52421,
+      "administracion": null,
+      "barrio": "EL REFUGIO",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 3,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-bogota/194676877",
+      "titulo": "Apartamento en Arriendo en El refugio, Bogotá",
+      "id_domus": "194676877",
+      "fechaPublicacion": "2026-11-28",
+      "lat": 4.6690500547099,
+      "lon": -74.041822800264,
+      "location_type": "exacta",
+      "zonaConsulta": "SEMINARIO",
+      "zonaSlug": "seminario",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 12700000,
+      "area": 240.0,
+      "precioM2": 52917,
+      "administracion": 2200000.0,
+      "barrio": "EL REFUGIO",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 3,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-bogota/194261704",
+      "titulo": "Apartamento en Arriendo en El refugio, Bogotá",
+      "id_domus": "194261704",
+      "fechaPublicacion": "2026-09-15",
+      "lat": 4.6689999,
+      "lon": -74.041453,
       "location_type": "exacta",
       "zonaConsulta": "SEMINARIO",
       "zonaSlug": "seminario",

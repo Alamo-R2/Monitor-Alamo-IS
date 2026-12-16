@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 23:41",
+  "generado": "2026.DIC.16 23:37",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,26 +14,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 14000000,
-      "area": 177.0,
-      "precioM2": 79096,
-      "administracion": 1450000.0,
-      "barrio": "EL REFUGIO",
+      "precio": 3900000,
+      "area": 50.0,
+      "precioM2": 78000,
+      "administracion": null,
+      "barrio": "CHICO NORTE",
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 2,
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": 1,
       "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-bogota/194714713",
-      "titulo": "Apartamento en Arriendo en El refugio, Bogotá",
-      "id_domus": "194714713",
-      "fechaPublicacion": "2026-12-05",
-      "lat": 4.6697231,
-      "lon": -74.0444144,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-norte-bogota/194515088",
+      "titulo": "Apartamento en Arriendo en Chico norte, Bogotá",
+      "id_domus": "194515088",
+      "fechaPublicacion": "2026-11-06",
+      "lat": 4.6787572,
+      "lon": -74.0573556,
       "location_type": "exacta",
       "zonaConsulta": "EL CHICO",
       "zonaSlug": "el-chico",
@@ -41,6 +41,102 @@
     },
     {
       "id": "MI-2",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 12000000,
+      "area": 150.0,
+      "precioM2": 80000,
+      "administracion": null,
+      "barrio": "EL CHICO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 5,
+      "parqueaderos": 2,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-chico-bogota/194545646",
+      "titulo": "Apartamento en Arriendo en El chico, Bogotá",
+      "id_domus": "194545646",
+      "fechaPublicacion": "2026-11-11",
+      "lat": 4.6742106,
+      "lon": -74.0521733,
+      "location_type": "exacta",
+      "zonaConsulta": "EL CHICO",
+      "zonaSlug": "el-chico",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 35000000,
+      "area": 450.0,
+      "precioM2": 77778,
+      "administracion": null,
+      "barrio": "EL CHICO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 3,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-chico-bogota/194655776",
+      "titulo": "Apartamento en Arriendo en El chico, Bogotá",
+      "id_domus": "194655776",
+      "fechaPublicacion": "2026-11-24",
+      "lat": 4.6708672,
+      "lon": -74.0481986,
+      "location_type": "exacta",
+      "zonaConsulta": "EL CHICO",
+      "zonaSlug": "el-chico",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 13800000,
+      "area": 216.0,
+      "precioM2": 63889,
+      "administracion": 2500000.0,
+      "barrio": "CHICO NORTE",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 4,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-norte-bogota/194353822",
+      "titulo": "Apartamento en Arriendo en Chico norte, Bogotá",
+      "id_domus": "194353822",
+      "fechaPublicacion": "2026-10-03",
+      "lat": 4.6719025,
+      "lon": -74.0464421,
+      "location_type": "exacta",
+      "zonaConsulta": "EL CHICO",
+      "zonaSlug": "el-chico",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -72,39 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 14400000,
-      "area": 226.0,
-      "precioM2": 63717,
-      "administracion": 2600000.0,
-      "barrio": "EL VIRREY",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 5,
-      "parqueaderos": 2,
-      "estrato": 6.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-virrey-bogota/194574112",
-      "titulo": "Apartamento en Arriendo en El Virrey, Bogotá",
-      "id_domus": "194574112",
-      "fechaPublicacion": "2026-11-18",
-      "lat": 4.6748651,
-      "lon": -74.0564281,
-      "location_type": "exacta",
-      "zonaConsulta": "EL CHICO",
-      "zonaSlug": "el-chico",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -136,15 +200,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 6500000,
+      "precio": 6300000,
       "area": 75.0,
-      "precioM2": 86667,
+      "precioM2": 84000,
       "administracion": null,
       "barrio": "LA CABRERA",
       "upl": "Barrios Unidos",
@@ -168,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -328,15 +392,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 5800000,
+      "precio": 5500000,
       "area": 106.0,
-      "precioM2": 54717,
+      "precioM2": 51887,
       "administracion": 950000.0,
       "barrio": "LA CABRERA",
       "upl": "Barrios Unidos",
@@ -360,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -424,39 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 9500000,
-      "area": 140.0,
-      "precioM2": 67857,
-      "administracion": null,
-      "barrio": "EL CHICO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 3,
-      "parqueaderos": 2,
-      "estrato": 6.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-chico-bogota/194237104",
-      "titulo": "Apartamento en Arriendo en El chico, Bogotá",
-      "id_domus": "194237104",
-      "fechaPublicacion": "2026-09-10",
-      "lat": 4.668425,
-      "lon": -74.044815,
-      "location_type": "exacta",
-      "zonaConsulta": "EL CHICO",
-      "zonaSlug": "el-chico",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -616,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
@@ -642,38 +674,6 @@
       "fechaPublicacion": "2026-11-17",
       "lat": 4.6748748,
       "lon": -74.0548729,
-      "location_type": "exacta",
-      "zonaConsulta": "EL CHICO",
-      "zonaSlug": "el-chico",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 5993000,
-      "area": 165.0,
-      "precioM2": 36321,
-      "administracion": 2207000.0,
-      "barrio": "CHICO NORTE",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 1,
-      "estrato": 6.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-norte-bogota/194645722",
-      "titulo": "Apartamento en Arriendo en Chico norte, Bogotá",
-      "id_domus": "194645722",
-      "fechaPublicacion": "2026-11-23",
-      "lat": 4.6775272,
-      "lon": -74.0551595,
       "location_type": "exacta",
       "zonaConsulta": "EL CHICO",
       "zonaSlug": "el-chico",

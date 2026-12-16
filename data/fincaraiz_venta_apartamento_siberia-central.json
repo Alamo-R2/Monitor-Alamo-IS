@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "zona": "SIBERIA CENTRAL",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.10 04:45",
+  "generado": "2026.DIC.16 23:37",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -17,7 +17,7 @@
       "precio": 299000000,
       "area": 32.0,
       "precioM2": 9343750,
-      "administracion": 446000,
+      "administracion": 446000.0,
       "barrio": "PARDO RUBIO",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
@@ -49,7 +49,7 @@
       "precio": 2200000000,
       "area": 192.0,
       "precioM2": 11458333,
-      "administracion": 1120000,
+      "administracion": 1120000.0,
       "barrio": "PARDO RUBIO",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
@@ -78,10 +78,42 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 210000000,
+      "area": 30.0,
+      "precioM2": 7000000,
+      "administracion": null,
+      "barrio": "SIBERIA CENTRAL",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1.0,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194133038",
+      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
+      "id_domus": "194133038",
+      "fechaPublicacion": "2026-08-19",
+      "lat": 4.63084275,
+      "lon": -74.06206798,
+      "location_type": "exacta",
+      "zonaConsulta": "SIBERIA CENTRAL",
+      "zonaSlug": "siberia-central",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 435000000,
       "area": 78.0,
       "precioM2": 5576923,
-      "administracion": 250000,
+      "administracion": 250000.0,
       "barrio": "CHAPINERO NORTE",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -113,7 +145,7 @@
       "precio": 365000000,
       "area": 34.0,
       "precioM2": 10735294,
-      "administracion": 525000,
+      "administracion": 525000.0,
       "barrio": "SIBERIA CENTRAL",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -145,7 +177,7 @@
       "precio": 2200000000,
       "area": 192.0,
       "precioM2": 11458333,
-      "administracion": 1120000,
+      "administracion": 1120000.0,
       "barrio": "SIBERIA CENTRAL",
       "upl": "Chapinero",
       "ciudad": "Bogotá",

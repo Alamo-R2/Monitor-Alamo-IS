@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.10 04:45",
+  "generado": "2026.DIC.16 23:37",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2200000,
+      "area": 29.0,
+      "precioM2": 75862,
+      "administracion": null,
+      "barrio": "LA MACARENA",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-macarena-bogota/194472024",
+      "titulo": "Apartamento en Arriendo en La macarena, Bogotá",
+      "id_domus": "194472024",
+      "fechaPublicacion": "2026-10-28",
+      "lat": 4.6142652,
+      "lon": -74.0652221,
+      "location_type": "exacta",
+      "zonaConsulta": "PARQUE NACIONAL ORIENTAL",
+      "zonaSlug": "parque-nacional-oriental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-10-27",
       "lat": 4.6143334,
       "lon": -74.0650528,
-      "location_type": "exacta",
-      "zonaConsulta": "PARQUE NACIONAL ORIENTAL",
-      "zonaSlug": "parque-nacional-oriental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2200000,
-      "area": 29.0,
-      "precioM2": 75862,
-      "administracion": null,
-      "barrio": "LA MACARENA",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-macarena-bogota/194472024",
-      "titulo": "Apartamento en Arriendo en La macarena, Bogotá",
-      "id_domus": "194472024",
-      "fechaPublicacion": "2026-10-28",
-      "lat": 4.6142652,
-      "lon": -74.0652221,
       "location_type": "exacta",
       "zonaConsulta": "PARQUE NACIONAL ORIENTAL",
       "zonaSlug": "parque-nacional-oriental",
