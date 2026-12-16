@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "zona": "TIBABITA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.15 07:09",
+  "generado": "2026.DIC.16 15:41",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -110,6 +110,70 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1400000,
+      "area": 36.0,
+      "precioM2": 38889,
+      "administracion": null,
+      "barrio": "VERBENAL SAN ANTONIO",
+      "upl": "Toberín",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-verbenal-san-antonio-bogota/194278077",
+      "titulo": "Apartamento en Arriendo en Verbenal san antonio, Bogotá",
+      "id_domus": "194278077",
+      "fechaPublicacion": "2026-09-18",
+      "lat": 4.7629469,
+      "lon": -74.0290672,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBABITA",
+      "zonaSlug": "tibabita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1500000,
+      "area": 50.0,
+      "precioM2": 30000,
+      "administracion": null,
+      "barrio": "TIBABITA",
+      "upl": "Toberín",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-lijaca-bogota/194429387",
+      "titulo": "Apartamento en Arriendo en Lijacá, Bogotá",
+      "id_domus": "194429387",
+      "fechaPublicacion": "2026-10-20",
+      "lat": 4.762829127257,
+      "lon": -74.029140472412,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBABITA",
+      "zonaSlug": "tibabita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 2200000,
       "area": 75.0,
       "precioM2": 29333,
@@ -136,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -200,39 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1850000,
-      "area": 55.0,
-      "precioM2": 33636,
-      "administracion": 400900.0,
-      "barrio": "TIBABITA",
-      "upl": "Toberín",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-lagos-de-torca-bogota/194519601",
-      "titulo": "Apartamento en Arriendo en Lagos de Torca, Bogotá",
-      "id_domus": "194519601",
-      "fechaPublicacion": "2026-11-07",
-      "lat": 4.760354,
-      "lon": -74.0292712,
-      "location_type": "exacta",
-      "zonaConsulta": "TIBABITA",
-      "zonaSlug": "tibabita",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -354,70 +386,6 @@
       "fechaPublicacion": "2026-09-23",
       "lat": 4.7604502,
       "lon": -74.0292925,
-      "location_type": "exacta",
-      "zonaConsulta": "TIBABITA",
-      "zonaSlug": "tibabita",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 36.0,
-      "precioM2": 38889,
-      "administracion": null,
-      "barrio": "VERBENAL SAN ANTONIO",
-      "upl": "Toberín",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-verbenal-san-antonio-bogota/194278077",
-      "titulo": "Apartamento en Arriendo en Verbenal san antonio, Bogotá",
-      "id_domus": "194278077",
-      "fechaPublicacion": "2026-09-18",
-      "lat": 4.7629469,
-      "lon": -74.0290672,
-      "location_type": "exacta",
-      "zonaConsulta": "TIBABITA",
-      "zonaSlug": "tibabita",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-13",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1500000,
-      "area": 50.0,
-      "precioM2": 30000,
-      "administracion": null,
-      "barrio": "TIBABITA",
-      "upl": "Toberín",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-lijaca-bogota/194429387",
-      "titulo": "Apartamento en Arriendo en Lijacá, Bogotá",
-      "id_domus": "194429387",
-      "fechaPublicacion": "2026-10-20",
-      "lat": 4.762829127257,
-      "lon": -74.029140472412,
       "location_type": "exacta",
       "zonaConsulta": "TIBABITA",
       "zonaSlug": "tibabita",

@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "zona": "TORCA II",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.10 20:23",
+  "generado": "2026.DIC.16 15:41",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -201,6 +201,38 @@
     },
     {
       "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1334772,
+      "area": 39.0,
+      "precioM2": 34225,
+      "administracion": 165228.0,
+      "barrio": "GUAYMARAL",
+      "upl": "Cerros Orientales",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-guaymaral-bogota/194744916",
+      "titulo": "Apartamento en Arriendo en Guaymaral, Bogotá",
+      "id_domus": "194744916",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.81106,
+      "lon": -74.0246218,
+      "location_type": "exacta",
+      "zonaConsulta": "TORCA II",
+      "zonaSlug": "torca-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
