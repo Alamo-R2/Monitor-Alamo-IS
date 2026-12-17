@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.15 07:09",
+  "generado": "2026.DIC.17 06:44",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -24,7 +24,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -56,7 +56,7 @@
       "direccion": "",
       "habitaciones": 2,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -88,7 +88,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -120,7 +120,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -152,7 +152,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -174,38 +174,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 650000000,
-      "area": 76.0,
-      "precioM2": 8552632,
-      "administracion": 408000.0,
-      "barrio": "USAQUEN",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usaquen-bogota/194418601",
-      "titulo": "Apartamento en Venta en Usaquen, Bogotá",
-      "id_domus": "194418601",
-      "fechaPublicacion": "2026-10-17",
-      "lat": 4.7321065,
-      "lon": -74.0351678,
-      "location_type": "exacta",
-      "zonaConsulta": "LA LIBERIA",
-      "zonaSlug": "la-liberia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 680000000,
       "area": 95.0,
       "precioM2": 7157895,
@@ -216,7 +184,7 @@
       "direccion": "",
       "habitaciones": 2,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -248,7 +216,7 @@
       "direccion": "",
       "habitaciones": 2,
       "banos": 2,
-      "parqueaderos": 1,
+      "parqueaderos": 1.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -280,7 +248,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -312,7 +280,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 1,
+      "parqueaderos": 1.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -344,7 +312,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 1,
+      "parqueaderos": 1.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -376,7 +344,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -408,7 +376,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -440,7 +408,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 1,
+      "parqueaderos": 1.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -472,7 +440,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -504,7 +472,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -536,7 +504,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 1,
+      "parqueaderos": 1.0,
       "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -568,7 +536,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 1,
+      "parqueaderos": 1.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -600,7 +568,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -616,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -632,7 +600,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -664,7 +632,7 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 3,
-      "parqueaderos": 2,
+      "parqueaderos": 2.0,
       "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
@@ -674,6 +642,38 @@
       "fechaPublicacion": "2026-10-04",
       "lat": 4.733228,
       "lon": -74.0340479,
+      "location_type": "exacta",
+      "zonaConsulta": "LA LIBERIA",
+      "zonaSlug": "la-liberia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 280000000,
+      "area": 30.0,
+      "precioM2": 9333333,
+      "administracion": 290000.0,
+      "barrio": "LA LIBERIA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-villas-del-mediterraneo-bogota/194337687",
+      "titulo": "Apartamento en Venta en Villas del mediterraneo, Bogotá",
+      "id_domus": "194337687",
+      "fechaPublicacion": "2026-09-30",
+      "lat": 4.7352359,
+      "lon": -74.0357321,
       "location_type": "exacta",
       "zonaConsulta": "LA LIBERIA",
       "zonaSlug": "la-liberia",

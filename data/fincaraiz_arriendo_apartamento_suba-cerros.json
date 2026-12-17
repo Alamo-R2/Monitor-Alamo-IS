@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "zona": "SUBA CERROS",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 13:54",
+  "generado": "2026.DIC.17 06:44",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,38 +46,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 7000000,
-      "area": 200.0,
-      "precioM2": 35000,
-      "administracion": 1000000.0,
-      "barrio": "SUBA CERROS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 5.0,
-      "parqueaderos": 3.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-colina-campestre-bogota/194690045",
-      "titulo": "Apartamento en Arriendo en Colina Campestre, Bogotá",
-      "id_domus": "194690045",
-      "fechaPublicacion": "2026-12-01",
-      "lat": 4.7454388,
-      "lon": -74.0718209,
-      "location_type": "exacta",
-      "zonaConsulta": "SUBA CERROS",
-      "zonaSlug": "suba-cerros",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 7800000,
       "area": 340.0,
       "precioM2": 22941,
@@ -98,6 +66,38 @@
       "fechaPublicacion": "2026-11-08",
       "lat": 4.7376311,
       "lon": -74.0765166,
+      "location_type": "exacta",
+      "zonaConsulta": "SUBA CERROS",
+      "zonaSlug": "suba-cerros",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3400000,
+      "area": 116.0,
+      "precioM2": 29310,
+      "administracion": 894000.0,
+      "barrio": "SUBA CERROS",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2.0,
+      "banos": 4.0,
+      "parqueaderos": 1.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bogota/193909078",
+      "titulo": "Apartamento en Arriendo en Bogotá",
+      "id_domus": "193909078",
+      "fechaPublicacion": "2026-06-23",
+      "lat": 4.733374,
+      "lon": -74.077007,
       "location_type": "exacta",
       "zonaConsulta": "SUBA CERROS",
       "zonaSlug": "suba-cerros",
@@ -142,38 +142,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2200000,
-      "area": 82.0,
-      "precioM2": 26829,
-      "administracion": 400000.0,
-      "barrio": "SUBA URBANO",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 2.0,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-suba-urbano-bogota/194704834",
-      "titulo": "Apartamento en Arriendo en Suba urbano, Bogotá",
-      "id_domus": "194704834",
-      "fechaPublicacion": "2026-12-04",
-      "lat": 4.7421359,
-      "lon": -74.0821481,
-      "location_type": "exacta",
-      "zonaConsulta": "SUBA CERROS",
-      "zonaSlug": "suba-cerros",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 3706000,
       "area": 115.0,
       "precioM2": 32226,
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -354,6 +322,70 @@
       "fechaPublicacion": "2026-11-10",
       "lat": 4.7423037,
       "lon": -74.0754752,
+      "location_type": "exacta",
+      "zonaConsulta": "SUBA CERROS",
+      "zonaSlug": "suba-cerros",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2000000,
+      "area": 62.0,
+      "precioM2": 32258,
+      "administracion": 207000.0,
+      "barrio": "TUNA ALTA",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2.0,
+      "banos": 2.0,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tuna-alta-bogota/194743150",
+      "titulo": "Apartamento en Arriendo en Tuna alta, Bogotá",
+      "id_domus": "194743150",
+      "fechaPublicacion": "2026-12-14",
+      "lat": 4.7487417,
+      "lon": -74.0811967,
+      "location_type": "exacta",
+      "zonaConsulta": "SUBA CERROS",
+      "zonaSlug": "suba-cerros",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-12",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1280000,
+      "area": 47.0,
+      "precioM2": 27234,
+      "administracion": null,
+      "barrio": "TUNA ALTA",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2.0,
+      "banos": 1.0,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tuna-alta-bogota/194717962",
+      "titulo": "Apartamento en Arriendo en Tuna alta, Bogotá",
+      "id_domus": "194717962",
+      "fechaPublicacion": "2026-12-07",
+      "lat": 4.7486202,
+      "lon": -74.0811388,
       "location_type": "exacta",
       "zonaConsulta": "SUBA CERROS",
       "zonaSlug": "suba-cerros",

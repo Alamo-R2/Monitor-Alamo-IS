@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "zona": "ALTOS DE CHOZICA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 13:54",
+  "generado": "2026.DIC.17 06:44",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -169,6 +169,38 @@
     },
     {
       "id": "MI-6",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1800000,
+      "area": 70.0,
+      "precioM2": 25714,
+      "administracion": 374000.0,
+      "barrio": "VILLA ELISA",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-elisa-bogota/194751511",
+      "titulo": "Apartamento en Arriendo en Villa elisa, Bogotá",
+      "id_domus": "194751511",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.7362484,
+      "lon": -74.080462,
+      "location_type": "exacta",
+      "zonaConsulta": "ALTOS DE CHOZICA",
+      "zonaSlug": "altos-de-chozica",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],

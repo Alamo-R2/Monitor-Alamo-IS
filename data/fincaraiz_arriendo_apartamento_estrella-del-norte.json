@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.15 07:09",
+  "generado": "2026.DIC.17 06:44",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1900000,
+      "area": 50.0,
+      "precioM2": 38000,
+      "administracion": 277000.0,
+      "barrio": "LAS ORQUIDEAS",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-orquideas-bogota/194742201",
+      "titulo": "Apartamento en Arriendo en Las orquideas, Bogotá",
+      "id_domus": "194742201",
+      "fechaPublicacion": "2026-12-14",
+      "lat": 4.740079611993,
+      "lon": -74.041961684656,
+      "location_type": "exacta",
+      "zonaConsulta": "ESTRELLA DEL NORTE",
+      "zonaSlug": "estrella-del-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-11-23",
       "lat": 4.736969841056,
       "lon": -74.037681330944,
-      "location_type": "exacta",
-      "zonaConsulta": "ESTRELLA DEL NORTE",
-      "zonaSlug": "estrella-del-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1900000,
-      "area": 50.0,
-      "precioM2": 38000,
-      "administracion": 277000.0,
-      "barrio": "LAS MARGARITAS",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-margaritas-bogota/194742201",
-      "titulo": "Apartamento en Arriendo en Las margaritas, Bogotá",
-      "id_domus": "194742201",
-      "fechaPublicacion": "2026-12-14",
-      "lat": 4.7400835,
-      "lon": -74.0420046,
       "location_type": "exacta",
       "zonaConsulta": "ESTRELLA DEL NORTE",
       "zonaSlug": "estrella-del-norte",

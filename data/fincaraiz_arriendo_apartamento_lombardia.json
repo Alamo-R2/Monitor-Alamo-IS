@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.04 18:31",
+  "generado": "2026.DIC.17 06:44",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1300000,
+      "area": 40.0,
+      "precioM2": 32500,
+      "administracion": null,
+      "barrio": "LOMBARDIA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-lombardia-bogota/194687642",
+      "titulo": "Apartamento en Arriendo en Lombardia, Bogotá",
+      "id_domus": "194687642",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.7468103,
+      "lon": -74.1012042,
+      "location_type": "exacta",
+      "zonaConsulta": "LOMBARDIA",
+      "zonaSlug": "lombardia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1308000,
       "area": 58.0,
       "precioM2": 22552,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2026-06-24",
       "lat": 4.7457554,
       "lon": -74.1020688,
-      "location_type": "exacta",
-      "zonaConsulta": "LOMBARDIA",
-      "zonaSlug": "lombardia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1300000,
-      "area": 40.0,
-      "precioM2": 32500,
-      "administracion": null,
-      "barrio": "LOMBARDIA",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-lombardia-bogota/194687642",
-      "titulo": "Apartamento en Arriendo en Lombardia, Bogotá",
-      "id_domus": "194687642",
-      "fechaPublicacion": "2026-12-01",
-      "lat": 4.7468103,
-      "lon": -74.1012042,
       "location_type": "exacta",
       "zonaConsulta": "LOMBARDIA",
       "zonaSlug": "lombardia",
