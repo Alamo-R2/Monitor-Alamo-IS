@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 18,
+  "total": 15,
   "zona": "VEREDA SUBA NARANJOS",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 03:11",
+  "generado": "2026.DIC.17 16:08",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 6370000,
+      "area": 145.0,
+      "precioM2": 43931,
+      "administracion": 1130000.0,
+      "barrio": "VEREDA SUBA NARANJOS",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 4,
+      "parqueaderos": 2.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/194431592",
+      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
+      "id_domus": "194431592",
+      "fechaPublicacion": "2026-10-20",
+      "lat": 4.72668058,
+      "lon": -74.077034,
+      "location_type": "exacta",
+      "zonaConsulta": "VEREDA SUBA NARANJOS",
+      "zonaSlug": "vereda-suba-naranjos",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,15 +72,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2500000,
+      "precio": 2350000,
       "area": 108.0,
-      "precioM2": 23148,
+      "precioM2": 21759,
       "administracion": null,
       "barrio": "VEREDA SUBA NARANJOS",
       "upl": "Niza",
@@ -60,44 +92,12 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/194572527",
-      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-zona-norte-bogota/194572527",
+      "titulo": "Apartamento en Arriendo en Zona norte, Bogotá",
       "id_domus": "194572527",
       "fechaPublicacion": "2026-11-17",
       "lat": 4.7284309,
       "lon": -74.077129,
-      "location_type": "exacta",
-      "zonaConsulta": "VEREDA SUBA NARANJOS",
-      "zonaSlug": "vereda-suba-naranjos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 16000000,
-      "area": 283.0,
-      "precioM2": 56537,
-      "administracion": 2100000.0,
-      "barrio": "VEREDA SUBA NARANJOS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 3.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/194330885",
-      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
-      "id_domus": "194330885",
-      "fechaPublicacion": "2026-09-29",
-      "lat": 4.7245935,
-      "lon": -74.0777563,
       "location_type": "exacta",
       "zonaConsulta": "VEREDA SUBA NARANJOS",
       "zonaSlug": "vereda-suba-naranjos",
@@ -238,38 +238,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 4100000,
-      "area": 98.0,
-      "precioM2": 41837,
-      "administracion": null,
-      "barrio": "VEREDA SUBA NARANJOS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/192648174",
-      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
-      "id_domus": "192648174",
-      "fechaPublicacion": "2025-07-16",
-      "lat": 4.7284746,
-      "lon": -74.0758283,
-      "location_type": "exacta",
-      "zonaConsulta": "VEREDA SUBA NARANJOS",
-      "zonaSlug": "vereda-suba-naranjos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 25000000,
       "area": 420.0,
       "precioM2": 59524,
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -328,39 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2850000,
-      "area": 48.0,
-      "precioM2": 59375,
-      "administracion": null,
-      "barrio": "VEREDA SUBA NARANJOS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-niza-bogota/194526113",
-      "titulo": "Apartamento en Arriendo en Niza, Bogotá",
-      "id_domus": "194526113",
-      "fechaPublicacion": "2026-11-09",
-      "lat": 4.7272889,
-      "lon": -74.076729,
-      "location_type": "exacta",
-      "zonaConsulta": "VEREDA SUBA NARANJOS",
-      "zonaSlug": "vereda-suba-naranjos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -392,39 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 8800000,
-      "area": 221.0,
-      "precioM2": 39819,
-      "administracion": null,
-      "barrio": "VEREDA SUBA NARANJOS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 5,
-      "parqueaderos": 3.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/194180057",
-      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
-      "id_domus": "194180057",
-      "fechaPublicacion": "2026-08-28",
-      "lat": 4.7254934,
-      "lon": -74.0814154,
-      "location_type": "exacta",
-      "zonaConsulta": "VEREDA SUBA NARANJOS",
-      "zonaSlug": "vereda-suba-naranjos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-14",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -456,39 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1450000,
-      "area": 55.0,
-      "precioM2": 26364,
-      "administracion": null,
-      "barrio": "VEREDA SUBA NARANJOS",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/194275065",
-      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
-      "id_domus": "194275065",
-      "fechaPublicacion": "2026-09-17",
-      "lat": 4.7197991,
-      "lon": -74.0854726,
-      "location_type": "exacta",
-      "zonaConsulta": "VEREDA SUBA NARANJOS",
-      "zonaSlug": "vereda-suba-naranjos",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-16",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -578,6 +450,38 @@
       "fechaPublicacion": "2026-11-20",
       "lat": 4.7254934,
       "lon": -74.0814154,
+      "location_type": "exacta",
+      "zonaConsulta": "VEREDA SUBA NARANJOS",
+      "zonaSlug": "vereda-suba-naranjos",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 16000000,
+      "area": 283.0,
+      "precioM2": 56537,
+      "administracion": 2100000.0,
+      "barrio": "VEREDA SUBA NARANJOS",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 3.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/194330885",
+      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
+      "id_domus": "194330885",
+      "fechaPublicacion": "2026-09-29",
+      "lat": 4.7245935,
+      "lon": -74.0777563,
       "location_type": "exacta",
       "zonaConsulta": "VEREDA SUBA NARANJOS",
       "zonaSlug": "vereda-suba-naranjos",

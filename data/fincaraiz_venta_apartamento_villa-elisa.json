@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 20,
+  "total": 21,
   "zona": "VILLA ELISA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 06:44",
+  "generado": "2026.DIC.17 16:08",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -617,6 +617,38 @@
     },
     {
       "id": "MI-20",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 750000000,
+      "area": 120.0,
+      "precioM2": 6250000,
+      "administracion": 675000.0,
+      "barrio": "VILLA ELISA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gratamira-bogota/194756399",
+      "titulo": "Apartamento en Venta en Gratamira, Bogotá",
+      "id_domus": "194756399",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.7363628,
+      "lon": -74.0881226,
+      "location_type": "exacta",
+      "zonaConsulta": "VILLA ELISA",
+      "zonaSlug": "villa-elisa",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],

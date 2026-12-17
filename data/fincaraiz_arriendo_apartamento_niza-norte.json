@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 21,
+  "total": 20,
   "zona": "NIZA NORTE",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 03:11",
+  "generado": "2026.DIC.17 16:08",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,26 +14,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2360000,
-      "area": 38.0,
-      "precioM2": 62105,
+      "precio": 1800000,
+      "area": 55.0,
+      "precioM2": 32727,
       "administracion": null,
       "barrio": "NIZA NORTE",
       "upl": "Niza",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 1,
-      "banos": 1,
+      "banos": 2,
       "parqueaderos": null,
-      "estrato": 4,
+      "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bogota/194514678",
-      "titulo": "Apartamento en Arriendo en Bogotá",
-      "id_domus": "194514678",
-      "fechaPublicacion": "2026-11-06",
-      "lat": 4.7105219,
-      "lon": -74.07168,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-niza-norte-bogota/194740362",
+      "titulo": "Apartamento en Arriendo en Niza norte, Bogotá",
+      "id_domus": "194740362",
+      "fechaPublicacion": "2026-12-13",
+      "lat": 4.7047395,
+      "lon": -74.0748671,
       "location_type": "exacta",
       "zonaConsulta": "NIZA NORTE",
       "zonaSlug": "niza-norte",
@@ -41,102 +41,6 @@
     },
     {
       "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2300000,
-      "area": 34.0,
-      "precioM2": 67647,
-      "administracion": null,
-      "barrio": "NIZA NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-lagos-de-cordoba-bogota/194504519",
-      "titulo": "Apartamento en Arriendo en Lagos de Cordoba, Bogotá",
-      "id_domus": "194504519",
-      "fechaPublicacion": "2026-11-04",
-      "lat": 4.7105219,
-      "lon": -74.07168,
-      "location_type": "exacta",
-      "zonaConsulta": "NIZA NORTE",
-      "zonaSlug": "niza-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 8100000,
-      "area": 178.0,
-      "precioM2": 45506,
-      "administracion": 1846980.0,
-      "barrio": "NIZA NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-niza-bogota/194208898",
-      "titulo": "Apartamento en Arriendo en Cerros de Niza, Bogotá",
-      "id_domus": "194208898",
-      "fechaPublicacion": "2026-09-04",
-      "lat": 4.7099608,
-      "lon": -74.0806895,
-      "location_type": "exacta",
-      "zonaConsulta": "NIZA NORTE",
-      "zonaSlug": "niza-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 8000000,
-      "area": 140.0,
-      "precioM2": 57143,
-      "administracion": null,
-      "barrio": "NIZA NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cerros-de-suba-bogota/194514546",
-      "titulo": "Apartamento en Arriendo en Cerros de Suba, Bogotá",
-      "id_domus": "194514546",
-      "fechaPublicacion": "2026-11-06",
-      "lat": 4.719623,
-      "lon": -74.0754569,
-      "location_type": "exacta",
-      "zonaConsulta": "NIZA NORTE",
-      "zonaSlug": "niza-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +104,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1700000,
+      "area": 56.0,
+      "precioM2": 30357,
+      "administracion": null,
+      "barrio": "NARIÑO SUR",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-narino-sur-bogota/194728933",
+      "titulo": "Apartamento en Arriendo en Nariño Sur, Bogotá",
+      "id_domus": "194728933",
+      "fechaPublicacion": "2026-12-10",
+      "lat": 4.7109886,
+      "lon": -74.072092,
+      "location_type": "exacta",
+      "zonaConsulta": "NIZA NORTE",
+      "zonaSlug": "niza-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +264,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-9",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 4100000,
+      "area": 70.0,
+      "precioM2": 58571,
+      "administracion": null,
+      "barrio": "SUBA URBANO",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-suba-urbano-bogota/194743991",
+      "titulo": "Apartamento en Arriendo en Suba urbano, Bogotá",
+      "id_domus": "194743991",
+      "fechaPublicacion": "2026-12-14",
+      "lat": 4.7207926,
+      "lon": -74.074768,
+      "location_type": "exacta",
+      "zonaConsulta": "NIZA NORTE",
+      "zonaSlug": "niza-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -450,6 +418,38 @@
       "fechaPublicacion": "2026-11-06",
       "lat": 4.7114883,
       "lon": -74.0745141,
+      "location_type": "exacta",
+      "zonaConsulta": "NIZA NORTE",
+      "zonaSlug": "niza-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1800000,
+      "area": 30.0,
+      "precioM2": 60000,
+      "administracion": null,
+      "barrio": "NIZA NORTE",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-niza-bogota/194568976",
+      "titulo": "Apartamento en Arriendo en Niza, Bogotá",
+      "id_domus": "194568976",
+      "fechaPublicacion": "2026-11-17",
+      "lat": 4.7110348,
+      "lon": -74.0756714,
       "location_type": "exacta",
       "zonaConsulta": "NIZA NORTE",
       "zonaSlug": "niza-norte",
@@ -642,38 +642,6 @@
       "fechaPublicacion": "2026-11-03",
       "lat": 4.711851959448,
       "lon": -74.074420134572,
-      "location_type": "exacta",
-      "zonaConsulta": "NIZA NORTE",
-      "zonaSlug": "niza-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3600000,
-      "area": 86.0,
-      "precioM2": 41860,
-      "administracion": null,
-      "barrio": "NIZA NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-niza-norte-bogota/194655357",
-      "titulo": "Apartamento en Arriendo en Niza norte, Bogotá",
-      "id_domus": "194655357",
-      "fechaPublicacion": "2026-11-24",
-      "lat": 4.709027,
-      "lon": -74.10045,
       "location_type": "exacta",
       "zonaConsulta": "NIZA NORTE",
       "zonaSlug": "niza-norte",
