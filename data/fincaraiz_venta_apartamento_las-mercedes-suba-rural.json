@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 10,
+  "total": 11,
   "zona": "LAS MERCEDES SUBA RURAL",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 06:44",
+  "generado": "2026.DIC.17 21:35",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -270,6 +270,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 210000000,
+      "area": 48.0,
+      "precioM2": 4375000,
+      "administracion": 147000.0,
+      "barrio": "LAS MERCEDES SUBA RURAL",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1.0,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-maria-de-suba-bogota/194755527",
+      "titulo": "Apartamento en Venta en Santa Maria de Suba, Bogotá",
+      "id_domus": "194755527",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.7571683,
+      "lon": -74.0787095,
+      "location_type": "exacta",
+      "zonaConsulta": "LAS MERCEDES SUBA RURAL",
+      "zonaSlug": "las-mercedes-suba-rural",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 207000000,
       "area": 49.0,
       "precioM2": 4224490,
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],

@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.05 13:54",
+  "generado": "2026.DIC.17 21:35",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 875000000,
+      "area": 93.0,
+      "precioM2": 9408602,
+      "administracion": null,
+      "barrio": "LA CANDELARIA",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-candelaria-bogota/194465679",
+      "titulo": "Apartamento en Venta en La Candelaria, Bogotá",
+      "id_domus": "194465679",
+      "fechaPublicacion": "2026-10-27",
+      "lat": 4.5926305,
+      "lon": -74.0714208,
+      "location_type": "exacta",
+      "zonaConsulta": "BELEN",
+      "zonaSlug": "belen",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2025-07-15",
       "lat": 4.591379754368,
       "lon": -74.074911315344,
-      "location_type": "exacta",
-      "zonaConsulta": "BELEN",
-      "zonaSlug": "belen",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 320000000,
-      "area": 45.0,
-      "precioM2": 7111111,
-      "administracion": null,
-      "barrio": "LA CANDELARIA",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-candelaria-bogota/192131257",
-      "titulo": "Apartamento en  Venta en La candelaria, Bogotá",
-      "id_domus": "192131257",
-      "fechaPublicacion": "2025-03-12",
-      "lat": 4.5930128,
-      "lon": -74.0745198,
       "location_type": "exacta",
       "zonaConsulta": "BELEN",
       "zonaSlug": "belen",

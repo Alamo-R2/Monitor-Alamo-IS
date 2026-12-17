@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.13 01:38",
+  "generado": "2026.DIC.17 21:35",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -302,9 +302,9 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 348000000,
+      "precio": 378000000,
       "area": 90.0,
-      "precioM2": 3866667,
+      "precioM2": 4200000,
       "administracion": 35000.0,
       "barrio": "COMUNEROS",
       "upl": "Centro Histórico",
@@ -329,38 +329,6 @@
     },
     {
       "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 275000000,
-      "area": 48.0,
-      "precioM2": 5729167,
-      "administracion": 250000.0,
-      "barrio": "COMUNEROS",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-comuneros-bogota/194725134",
-      "titulo": "Apartamento en Venta en Comuneros, Bogotá",
-      "id_domus": "194725134",
-      "fechaPublicacion": "2026-12-09",
-      "lat": 4.605103938191,
-      "lon": -74.100366651127,
-      "location_type": "exacta",
-      "zonaConsulta": "COMUNEROS",
-      "zonaSlug": "comuneros",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -482,6 +450,38 @@
       "fechaPublicacion": "2026-09-27",
       "lat": 4.6067197,
       "lon": -74.1048959,
+      "location_type": "exacta",
+      "zonaConsulta": "COMUNEROS",
+      "zonaSlug": "comuneros",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 480000000,
+      "area": 67.0,
+      "precioM2": 7164179,
+      "administracion": 380000.0,
+      "barrio": "TIBANA",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibana-bogota/194748284",
+      "titulo": "Apartamento en Venta en Tibana, Bogotá",
+      "id_domus": "194748284",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.6063649,
+      "lon": -74.1026725,
       "location_type": "exacta",
       "zonaConsulta": "COMUNEROS",
       "zonaSlug": "comuneros",
