@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 7,
   "zona": "OLAYA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 02:50",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1800000,
+      "area": 96.0,
+      "precioM2": 18750,
+      "administracion": null,
+      "barrio": "LA FRAGUITA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-fraguita-bogota/194748232",
+      "titulo": "Apartamento en Arriendo en La fraguita, Bogotá",
+      "id_domus": "194748232",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.58489987746,
+      "lon": -74.106922931858,
+      "location_type": "exacta",
+      "zonaConsulta": "OLAYA",
+      "zonaSlug": "olaya",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1000000,
+      "area": 45.0,
+      "precioM2": 22222,
+      "administracion": null,
+      "barrio": "OLAYA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-olaya-bogota/194699385",
+      "titulo": "Apartamento en Arriendo en Olaya, Bogotá",
+      "id_domus": "194699385",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.5816025,
+      "lon": -74.1077972,
+      "location_type": "exacta",
+      "zonaConsulta": "OLAYA",
+      "zonaSlug": "olaya",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -130,6 +194,38 @@
       "fechaPublicacion": "2026-11-05",
       "lat": 4.581767,
       "lon": -74.107978,
+      "location_type": "exacta",
+      "zonaConsulta": "OLAYA",
+      "zonaSlug": "olaya",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1288700,
+      "area": 31.0,
+      "precioM2": 41571,
+      "administracion": 161300.0,
+      "barrio": "TINTALA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tintala-bogota/194750929",
+      "titulo": "Apartamento en Arriendo en Tintala, Bogotá",
+      "id_domus": "194750929",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.5830038,
+      "lon": -74.1032254,
       "location_type": "exacta",
       "zonaConsulta": "OLAYA",
       "zonaSlug": "olaya",

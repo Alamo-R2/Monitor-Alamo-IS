@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 9,
+  "total": 13,
   "zona": "TIBANA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 02:50",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1600000.0,
+      "area": 42.0,
+      "precioM2": 38095,
+      "administracion": null,
+      "barrio": "TIBANA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tibana-bogota/194744226",
+      "titulo": "Apartamento en Arriendo en Tibana, Bogotá",
+      "id_domus": "194744226",
+      "fechaPublicacion": "2026-12-14",
+      "lat": 4.6091056,
+      "lon": -74.1079662,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBANA",
+      "zonaSlug": "tibana",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,21 +72,53 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1400000.0,
+      "precio": 1650000.0,
+      "area": 38.0,
+      "precioM2": 43421,
+      "administracion": null,
+      "barrio": "GALAN",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-galan-bogota/194745793",
+      "titulo": "Apartamento en Arriendo en Galan, Bogotá",
+      "id_domus": "194745793",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.6091056,
+      "lon": -74.1079662,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBANA",
+      "zonaSlug": "tibana",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1300000.0,
       "area": 42.0,
-      "precioM2": 33333,
+      "precioM2": 30952,
       "administracion": 200000.0,
       "barrio": "TIBANA",
       "upl": "Puente Aranda",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
+      "habitaciones": 1,
       "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
@@ -72,39 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1500000.0,
-      "area": 42.0,
-      "precioM2": 35714,
-      "administracion": null,
-      "barrio": "TIBANA",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bogota/192948884",
-      "titulo": "Apartamento en Arriendo en Bogotá",
-      "id_domus": "192948884",
-      "fechaPublicacion": "2025-10-04",
-      "lat": 4.6091056,
-      "lon": -74.1079662,
-      "location_type": "exacta",
-      "zonaConsulta": "TIBANA",
-      "zonaSlug": "tibana",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +168,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1690800.0,
+      "area": 33.0,
+      "precioM2": 51236,
+      "administracion": 209200.0,
+      "barrio": "TIBANA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tibana-bogota/194736797",
+      "titulo": "Apartamento en Arriendo en Tibana, Bogotá",
+      "id_domus": "194736797",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.6089549,
+      "lon": -74.1080967,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBANA",
+      "zonaSlug": "tibana",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +232,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1370000.0,
+      "area": 34.0,
+      "precioM2": 40294,
+      "administracion": 180000.0,
+      "barrio": "VERAGUAS",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-veraguas-bogota/194745157",
+      "titulo": "Apartamento en Arriendo en Veraguas, Bogotá",
+      "id_domus": "194745157",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.6091318,
+      "lon": -74.1044284,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBANA",
+      "zonaSlug": "tibana",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +296,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-10",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1800000.0,
+      "area": 43.0,
+      "precioM2": 41860,
+      "administracion": null,
+      "barrio": "TIBANA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tibana-bogota/194723572",
+      "titulo": "Apartamento en Arriendo en Tibana, Bogotá",
+      "id_domus": "194723572",
+      "fechaPublicacion": "2026-12-09",
+      "lat": 4.6091056,
+      "lon": -74.1079662,
+      "location_type": "exacta",
+      "zonaConsulta": "TIBANA",
+      "zonaSlug": "tibana",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],

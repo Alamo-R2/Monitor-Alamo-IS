@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 21:35",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3950000,
+      "area": 90.0,
+      "precioM2": 43889,
+      "administracion": null,
+      "barrio": "SAN BERNARDO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-bernardo-bogota/194659224",
+      "titulo": "Apartamento en Arriendo en San bernardo, Bogotá",
+      "id_domus": "194659224",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.591371,
+      "lon": -74.087404,
+      "location_type": "exacta",
+      "zonaConsulta": "LA HORTUA",
+      "zonaSlug": "la-hortua",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-08-31",
       "lat": 4.5906082,
       "lon": -74.0866504,
-      "location_type": "exacta",
-      "zonaConsulta": "LA HORTUA",
-      "zonaSlug": "la-hortua",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3950000,
-      "area": 90.0,
-      "precioM2": 43889,
-      "administracion": null,
-      "barrio": "SAN BERNARDO",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-bernardo-bogota/194659224",
-      "titulo": "Apartamento en Arriendo en San bernardo, Bogotá",
-      "id_domus": "194659224",
-      "fechaPublicacion": "2026-11-25",
-      "lat": 4.591371,
-      "lon": -74.087404,
       "location_type": "exacta",
       "zonaConsulta": "LA HORTUA",
       "zonaSlug": "la-hortua",

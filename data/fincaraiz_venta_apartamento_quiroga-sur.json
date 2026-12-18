@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 10,
+  "total": 11,
   "zona": "QUIROGA SUR",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 02:50",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 259000000,
+      "area": 57.0,
+      "precioM2": 4543860,
+      "administracion": 230000.0,
+      "barrio": "QUIROGA SUR",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quiroga-sur-bogota/194738794",
+      "titulo": "Apartamento en Venta en Quiroga sur, Bogotá",
+      "id_domus": "194738794",
+      "fechaPublicacion": "2026-12-12",
+      "lat": 4.5755734,
+      "lon": -74.1185363,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIROGA SUR",
+      "zonaSlug": "quiroga-sur",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,71 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 660000000,
+      "area": 123.0,
+      "precioM2": 5365854,
+      "administracion": 322000.0,
+      "barrio": "INGLES",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ingles-bogota/194748717",
+      "titulo": "Apartamento en Venta en Ingles, Bogotá",
+      "id_domus": "194748717",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.580735,
+      "lon": -74.1226536,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIROGA SUR",
+      "zonaSlug": "quiroga-sur",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 345000000,
+      "area": 60.0,
+      "precioM2": 5750000,
+      "administracion": 330000.0,
+      "barrio": "QUIROGA SUR",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quiroga-sur-bogota/194733389",
+      "titulo": "Apartamento en Venta en Quiroga sur, Bogotá",
+      "id_domus": "194733389",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.5757502,
+      "lon": -74.1186826,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIROGA SUR",
+      "zonaSlug": "quiroga-sur",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -104,39 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 218000000,
-      "area": 36.0,
-      "precioM2": 6055556,
-      "administracion": 170000.0,
-      "barrio": "SANTA LUCIA",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-lucia-bogota/194249571",
-      "titulo": "Apartamento en Venta en Santa lucia, Bogotá",
-      "id_domus": "194249571",
-      "fechaPublicacion": "2026-09-12",
-      "lat": 4.5755590503691,
-      "lon": -74.119989720785,
-      "location_type": "exacta",
-      "zonaConsulta": "QUIROGA SUR",
-      "zonaSlug": "quiroga-sur",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -290,38 +354,6 @@
       "fechaPublicacion": "2026-02-09",
       "lat": 4.579454,
       "lon": -74.124467,
-      "location_type": "exacta",
-      "zonaConsulta": "QUIROGA SUR",
-      "zonaSlug": "quiroga-sur",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 349000000,
-      "area": 60.0,
-      "precioM2": 5816667,
-      "administracion": 330000.0,
-      "barrio": "QUIROGA SUR",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quiroga-sur-bogota/194519735",
-      "titulo": "Apartamento en Venta en Quiroga sur, Bogotá",
-      "id_domus": "194519735",
-      "fechaPublicacion": "2026-11-07",
-      "lat": 4.5757502,
-      "lon": -74.1186826,
       "location_type": "exacta",
       "zonaConsulta": "QUIROGA SUR",
       "zonaSlug": "quiroga-sur",

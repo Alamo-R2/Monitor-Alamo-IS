@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "zona": "MARCO FIDEL SUAREZ",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.12 06:49",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -78,6 +78,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 230000000,
+      "area": 50.0,
+      "precioM2": 4600000,
+      "administracion": 168000.0,
+      "barrio": "MARCO FIDEL SUAREZ",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-marco-fidel-suarez-bogota/194738165",
+      "titulo": "Apartamento en Venta en Marco fidel suarez, Bogotá",
+      "id_domus": "194738165",
+      "fechaPublicacion": "2026-12-12",
+      "lat": 4.5653487,
+      "lon": -74.115453,
+      "location_type": "exacta",
+      "zonaConsulta": "MARCO FIDEL SUAREZ",
+      "zonaSlug": "marco-fidel-suarez",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 164000000,
       "area": 48.0,
       "precioM2": 3416667,
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -194,38 +226,6 @@
       "fechaPublicacion": "2025-12-15",
       "lat": 4.538892393251,
       "lon": -74.085084094706,
-      "location_type": "exacta",
-      "zonaConsulta": "MARCO FIDEL SUAREZ",
-      "zonaSlug": "marco-fidel-suarez",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 210000000,
-      "area": 49.0,
-      "precioM2": 4285714,
-      "administracion": 180000.0,
-      "barrio": "ARBOLEDA SUR",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 1.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-arboleda-sur-bogota/193994642",
-      "titulo": "Apartamento en Venta en Arboleda sur, Bogotá",
-      "id_domus": "193994642",
-      "fechaPublicacion": "2026-07-15",
-      "lat": 4.5653631,
-      "lon": -74.1155683,
       "location_type": "exacta",
       "zonaConsulta": "MARCO FIDEL SUAREZ",
       "zonaSlug": "marco-fidel-suarez",
@@ -354,6 +354,38 @@
       "fechaPublicacion": "2026-07-22",
       "lat": 4.5653487,
       "lon": -74.115453,
+      "location_type": "exacta",
+      "zonaConsulta": "MARCO FIDEL SUAREZ",
+      "zonaSlug": "marco-fidel-suarez",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-12",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 255000000,
+      "area": 45.0,
+      "precioM2": 5666667,
+      "administracion": null,
+      "barrio": "SANTA LUCIA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-lucia-bogota/194756532",
+      "titulo": "Apartamento en Venta en Santa lucia, Bogotá",
+      "id_domus": "194756532",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.5685833910624,
+      "lon": -74.125257455106,
       "location_type": "exacta",
       "zonaConsulta": "MARCO FIDEL SUAREZ",
       "zonaSlug": "marco-fidel-suarez",

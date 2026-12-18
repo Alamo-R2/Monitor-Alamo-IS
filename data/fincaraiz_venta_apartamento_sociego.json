@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 16,
+  "total": 15,
   "zona": "SOCIEGO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 14:01",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 330000000,
+      "area": 69.0,
+      "precioM2": 4782609,
+      "administracion": null,
+      "barrio": "CIUDAD JARDIN SUR",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-sur-bogota/193950227",
+      "titulo": "Apartamento en Venta en Ciudad jardin sur, Bogotá",
+      "id_domus": "193950227",
+      "fechaPublicacion": "2026-07-03",
+      "lat": 4.5786096,
+      "lon": -74.0928488,
+      "location_type": "exacta",
+      "zonaConsulta": "SOCIEGO",
+      "zonaSlug": "sociego",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 240000000,
       "area": 56.0,
       "precioM2": 4285714,
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-12-01",
       "lat": 4.5740894,
       "lon": -74.0940867,
-      "location_type": "exacta",
-      "zonaConsulta": "SOCIEGO",
-      "zonaSlug": "sociego",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 170000000,
-      "area": 30.0,
-      "precioM2": 5666667,
-      "administracion": 72000.0,
-      "barrio": "SOCIEGO",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-20-de-julio-bogota/194520419",
-      "titulo": "Apartamento en Venta en 20 de julio, Bogotá",
-      "id_domus": "194520419",
-      "fechaPublicacion": "2026-11-08",
-      "lat": 4.5742217,
-      "lon": -74.0931058,
       "location_type": "exacta",
       "zonaConsulta": "SOCIEGO",
       "zonaSlug": "sociego",
@@ -334,38 +334,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 330000000,
-      "area": 69.0,
-      "precioM2": 4782609,
-      "administracion": null,
-      "barrio": "CIUDAD JARDIN SUR",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-jardin-sur-bogota/193950227",
-      "titulo": "Apartamento en Venta en Ciudad jardin sur, Bogotá",
-      "id_domus": "193950227",
-      "fechaPublicacion": "2026-07-03",
-      "lat": 4.5786096,
-      "lon": -74.0928488,
-      "location_type": "exacta",
-      "zonaConsulta": "SOCIEGO",
-      "zonaSlug": "sociego",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 569810185,
       "area": 36.0,
       "precioM2": 15828061,
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -456,15 +424,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 290000000,
+      "precio": 280000000,
       "area": 49.0,
-      "precioM2": 5918367,
+      "precioM2": 5714286,
       "administracion": 113700.0,
       "barrio": "SOCIEGO",
       "upl": "Restrepo",
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],

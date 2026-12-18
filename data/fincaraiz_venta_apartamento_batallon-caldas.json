@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 8,
+  "total": 11,
   "zona": "BATALLON CALDAS",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 02:50",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 582000000,
-      "area": 87.0,
-      "precioM2": 6689655,
-      "administracion": 695000.0,
-      "barrio": "QUINTA PAREDES",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quinta-paredes-bogota/194520344",
-      "titulo": "Apartamento en Venta en Quinta paredes, Bogotá",
-      "id_domus": "194520344",
-      "fechaPublicacion": "2026-11-08",
-      "lat": 4.6330818,
-      "lon": -74.0979999,
-      "location_type": "exacta",
-      "zonaConsulta": "BATALLON CALDAS",
-      "zonaSlug": "batallon-caldas",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +40,71 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 582000000,
+      "area": 87.0,
+      "precioM2": 6689655,
+      "administracion": 695000.0,
+      "barrio": "QUINTA PAREDES",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quinta-paredes-bogota/194520344",
+      "titulo": "Apartamento en Venta en Quinta paredes, Bogotá",
+      "id_domus": "194520344",
+      "fechaPublicacion": "2026-11-08",
+      "lat": 4.6330818,
+      "lon": -74.0979999,
+      "location_type": "exacta",
+      "zonaConsulta": "BATALLON CALDAS",
+      "zonaSlug": "batallon-caldas",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 295663000,
+      "area": 35.0,
+      "precioM2": 8447514,
+      "administracion": null,
+      "barrio": "PUENTE ARANDA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/la-fontana-apartamento-en-venta-en-puente-aranda-bogota/191972255",
+      "titulo": "La Fontana, Apartamento en Venta en Puente aranda, Bogotá",
+      "id_domus": "191972255",
+      "fechaPublicacion": "2025-02-05",
+      "lat": 4.6291719,
+      "lon": -74.1066758,
+      "location_type": "exacta",
+      "zonaConsulta": "BATALLON CALDAS",
+      "zonaSlug": "batallon-caldas",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 550000000,
+      "area": 76.0,
+      "precioM2": 7236842,
+      "administracion": 600000.0,
+      "barrio": "QUINTA PAREDES",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quinta-paredes-bogota/194757280",
+      "titulo": "Apartamento en Venta en Quinta paredes, Bogotá",
+      "id_domus": "194757280",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.6328572,
+      "lon": -74.097499,
+      "location_type": "exacta",
+      "zonaConsulta": "BATALLON CALDAS",
+      "zonaSlug": "batallon-caldas",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +264,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-9",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 650000000,
+      "area": 118.0,
+      "precioM2": 5508475,
+      "administracion": null,
+      "barrio": "QUINTA PAREDES",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 3,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-quinta-paredes-bogota/194408847",
+      "titulo": "Apartamento en Venta en Quinta paredes, Bogotá",
+      "id_domus": "194408847",
+      "fechaPublicacion": "2026-10-15",
+      "lat": 4.63312026,
+      "lon": -74.0977031,
+      "location_type": "exacta",
+      "zonaConsulta": "BATALLON CALDAS",
+      "zonaSlug": "batallon-caldas",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],

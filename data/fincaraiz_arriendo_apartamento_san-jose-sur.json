@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "SAN JOSE SUR",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 02:50",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 950000,
+      "area": 45.0,
+      "precioM2": 21111,
+      "administracion": null,
+      "barrio": "CIUDAD JARDIN SUR",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-sur-bogota/192473953",
+      "titulo": "Apartamento en Arriendo en Ciudad jardin sur, Bogotá",
+      "id_domus": "192473953",
+      "fechaPublicacion": "2025-05-30",
+      "lat": 4.5783657,
+      "lon": -74.0987723,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE SUR",
+      "zonaSlug": "san-jose-sur",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1600000,
       "area": 55.0,
       "precioM2": 29091,
@@ -60,8 +92,8 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-country-sur-bogota/193762868",
-      "titulo": "Apartamento en Arriendo en Country Sur, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-jose-bogota/193762868",
+      "titulo": "Apartamento en Arriendo en San jose, Bogotá",
       "id_domus": "193762868",
       "fechaPublicacion": "2026-05-18",
       "lat": 4.5746629,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],

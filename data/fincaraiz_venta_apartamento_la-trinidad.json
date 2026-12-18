@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "zona": "LA TRINIDAD",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.06 02:50",
+  "generado": "2026.DIC.18 10:52",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,11 +14,11 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 292000000,
+      "precio": 291650000,
       "area": 68.0,
-      "precioM2": 4294118,
+      "precioM2": 4288971,
       "administracion": 218000.0,
-      "barrio": "LA TRINIDAD",
+      "barrio": "PUENTE ARANDA",
       "upl": "Puente Aranda",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -28,12 +28,12 @@
       "estrato": 3.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-trinidad-bogota/194032634",
-      "titulo": "Apartamento en Venta en La trinidad, Bogotá",
-      "id_domus": "194032634",
-      "fechaPublicacion": "2026-07-24",
-      "lat": 4.6214420099397,
-      "lon": -74.120961489935,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puente-aranda-bogota/194759514",
+      "titulo": "Apartamento en Venta en Puente aranda, Bogotá",
+      "id_domus": "194759514",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.6214039,
+      "lon": -74.1208647,
       "location_type": "exacta",
       "zonaConsulta": "LA TRINIDAD",
       "zonaSlug": "la-trinidad",
@@ -142,6 +142,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 199800000,
+      "area": 41.0,
+      "precioM2": 4873171,
+      "administracion": 131485.0,
+      "barrio": "GALAN",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-galan-bogota/194720836",
+      "titulo": "Apartamento en Venta en Galan, Bogotá",
+      "id_domus": "194720836",
+      "fechaPublicacion": "2026-12-08",
+      "lat": 4.6215259,
+      "lon": -74.121099,
+      "location_type": "exacta",
+      "zonaConsulta": "LA TRINIDAD",
+      "zonaSlug": "la-trinidad",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 370000000,
       "area": 63.0,
       "precioM2": 5873016,
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
