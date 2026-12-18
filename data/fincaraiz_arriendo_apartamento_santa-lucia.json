@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.12 06:49",
+  "generado": "2026.DIC.18 18:29",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1100000,
+      "area": 45.0,
+      "precioM2": 24444,
+      "administracion": 200000.0,
+      "barrio": "SANTA LUCIA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-tunal-bogota/192461636",
+      "titulo": "Apartamento en Arriendo en El Tunal, Bogotá",
+      "id_domus": "192461636",
+      "fechaPublicacion": "2025-05-28",
+      "lat": 4.5686372,
+      "lon": -74.1260386,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA LUCIA",
+      "zonaSlug": "santa-lucia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,38 +104,6 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 950000,
-      "area": 42.0,
-      "precioM2": 22619,
-      "administracion": null,
-      "barrio": "SANTA LUCIA",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-tunal-bogota/194624434",
-      "titulo": "Apartamento en Arriendo en El Tunal, Bogotá",
-      "id_domus": "194624434",
-      "fechaPublicacion": "2026-11-18",
-      "lat": 4.5733235,
-      "lon": -74.1253837,
-      "location_type": "exacta",
-      "zonaConsulta": "SANTA LUCIA",
-      "zonaSlug": "santa-lucia",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-4",
       "operacion": [
         "Arriendo"
@@ -114,7 +114,7 @@
       "area": 39.0,
       "precioM2": 21795,
       "administracion": 150000.0,
-      "barrio": "CLARET",
+      "barrio": "SANTA LUCIA",
       "upl": "Restrepo",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -124,12 +124,12 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-claret-bogota/194685742",
-      "titulo": "Apartamento en Arriendo en Claret, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-lucia-bogota/194685742",
+      "titulo": "Apartamento en Arriendo en Santa lucia, Bogotá",
       "id_domus": "194685742",
       "fechaPublicacion": "2026-12-01",
-      "lat": 4.5807108,
-      "lon": -74.1242691,
+      "lat": 4.5762538217483,
+      "lon": -74.124755859375,
       "location_type": "exacta",
       "zonaConsulta": "SANTA LUCIA",
       "zonaSlug": "santa-lucia",
@@ -160,8 +160,8 @@
       "titulo": "Apartamento en Arriendo en El Tunal, Bogotá",
       "id_domus": "194733586",
       "fechaPublicacion": "2026-12-11",
-      "lat": 4.5736769,
-      "lon": -74.1260331,
+      "lat": 4.5691436818388,
+      "lon": -74.125668319574,
       "location_type": "exacta",
       "zonaConsulta": "SANTA LUCIA",
       "zonaSlug": "santa-lucia",

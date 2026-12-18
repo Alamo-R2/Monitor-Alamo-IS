@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.12 06:49",
+  "generado": "2026.DIC.18 18:29",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1400000,
+      "area": 28.0,
+      "precioM2": 50000,
+      "administracion": 285000.0,
+      "barrio": "SAN LUIS",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194735629",
+      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
+      "id_domus": "194735629",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.645939,
+      "lon": -74.0731059,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN LUIS",
+      "zonaSlug": "san-luis",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1480000,
       "area": 25.0,
       "precioM2": 59200,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2026-11-06",
       "lat": 4.645282381515,
       "lon": -74.071961303275,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN LUIS",
-      "zonaSlug": "san-luis",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1550000,
-      "area": 21.0,
-      "precioM2": 73810,
-      "administracion": null,
-      "barrio": "SAN LUIS",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/193862661",
-      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
-      "id_domus": "193862661",
-      "fechaPublicacion": "2026-06-10",
-      "lat": 4.6461578,
-      "lon": -74.0675248,
       "location_type": "exacta",
       "zonaConsulta": "SAN LUIS",
       "zonaSlug": "san-luis",
@@ -206,38 +206,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1150000,
-      "area": 43.0,
-      "precioM2": 26744,
-      "administracion": null,
-      "barrio": "SAN LUIS",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194681122",
-      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
-      "id_domus": "194681122",
-      "fechaPublicacion": "2026-11-30",
-      "lat": 4.646364608083,
-      "lon": -74.073363542722,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN LUIS",
-      "zonaSlug": "san-luis",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 1500000,
       "area": 45.0,
       "precioM2": 33333,
@@ -264,39 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2800000,
-      "area": 69.0,
-      "precioM2": 40580,
-      "administracion": null,
-      "barrio": "SAN LUIS",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194562978",
-      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
-      "id_domus": "194562978",
-      "fechaPublicacion": "2026-11-15",
-      "lat": 4.6423789,
-      "lon": -74.072242,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN LUIS",
-      "zonaSlug": "san-luis",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -360,71 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1250000,
-      "area": 21.0,
-      "precioM2": 59524,
-      "administracion": 317000.0,
-      "barrio": "SAN LUIS",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/194694822",
-      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
-      "id_domus": "194694822",
-      "fechaPublicacion": "2026-12-02",
-      "lat": 4.6462936,
-      "lon": -74.0674716,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN LUIS",
-      "zonaSlug": "san-luis",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-13",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 28.0,
-      "precioM2": 50000,
-      "administracion": 285000.0,
-      "barrio": "SAN LUIS",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194735629",
-      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
-      "id_domus": "194735629",
-      "fechaPublicacion": "2026-12-11",
-      "lat": 4.6457563,
-      "lon": -74.0730196,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN LUIS",
-      "zonaSlug": "san-luis",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-14",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -488,39 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3050000,
-      "area": 85.0,
-      "precioM2": 35882,
-      "administracion": null,
-      "barrio": "SAN LUIS",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/194557225",
-      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
-      "id_domus": "194557225",
-      "fechaPublicacion": "2026-11-13",
-      "lat": 4.6507819,
-      "lon": -74.0675942,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN LUIS",
-      "zonaSlug": "san-luis",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-17",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -616,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -648,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -674,6 +514,166 @@
       "fechaPublicacion": "2026-12-04",
       "lat": 4.6488216,
       "lon": -74.0714198,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN LUIS",
+      "zonaSlug": "san-luis",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-17",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1300000,
+      "area": 30.0,
+      "precioM2": 43333,
+      "administracion": null,
+      "barrio": "SAN LUIS",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194137927",
+      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
+      "id_domus": "194137927",
+      "fechaPublicacion": "2026-08-20",
+      "lat": 4.6424885,
+      "lon": -74.0709033,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN LUIS",
+      "zonaSlug": "san-luis",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-18",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2271500,
+      "area": 60.0,
+      "precioM2": 37858,
+      "administracion": 528500.0,
+      "barrio": "SAN LUIS",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194336481",
+      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
+      "id_domus": "194336481",
+      "fechaPublicacion": "2026-09-30",
+      "lat": 4.647555965244,
+      "lon": -74.072221835424,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN LUIS",
+      "zonaSlug": "san-luis",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2000000,
+      "area": 23.0,
+      "precioM2": 86957,
+      "administracion": 150000.0,
+      "barrio": "SAN LUIS",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194647904",
+      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
+      "id_domus": "194647904",
+      "fechaPublicacion": "2026-11-23",
+      "lat": 4.6443309,
+      "lon": -74.0719477,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN LUIS",
+      "zonaSlug": "san-luis",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1400000,
+      "area": 51.0,
+      "precioM2": 27451,
+      "administracion": null,
+      "barrio": "SAN LUIS",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis-bogota/194734649",
+      "titulo": "Apartamento en Arriendo en San luis, Bogotá",
+      "id_domus": "194734649",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.566354106444,
+      "lon": -74.106134909255,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN LUIS",
+      "zonaSlug": "san-luis",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 4900000,
+      "area": 127.0,
+      "precioM2": 38583,
+      "administracion": null,
+      "barrio": "SAN LUIS",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-luis/194684446",
+      "titulo": "Apartamento en Arriendo en San luis",
+      "id_domus": "194684446",
+      "fechaPublicacion": "2026-11-30",
+      "lat": 4.6464896,
+      "lon": -74.0734555,
       "location_type": "exacta",
       "zonaConsulta": "SAN LUIS",
       "zonaSlug": "san-luis",
