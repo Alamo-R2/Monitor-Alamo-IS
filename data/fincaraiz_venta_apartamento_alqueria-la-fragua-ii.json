@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "zona": "ALQUERIA LA FRAGUA II",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 00:25",
+  "generado": "2026.DIC.18 01:03",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -25,15 +25,15 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": null,
-      "estrato": null,
+      "estrato": 3.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/maui-68-apartamento-en-venta-en-venecia-bogota/10471289",
-      "titulo": "MAUI 68, Apartamento en Venta en Venecia, Bogotá",
-      "id_domus": "10471289",
+      "sourceLink": "https://www.fincaraiz.com.co/proyectos-vivienda/maui-68-apartamentos-en-venta-en-venecia-bogota/10471287",
+      "titulo": "MAUI 68, Apartamentos en Venta en Venecia, Bogotá",
+      "id_domus": "10471287",
       "fechaPublicacion": "2024-01-19",
-      "lat": 4.59620363999903,
-      "lon": -74.137790491632,
+      "lat": "4.59620363999903000000",
+      "lon": "-74.13779049163200000000",
       "location_type": "exacta",
       "zonaConsulta": "ALQUERIA LA FRAGUA II",
       "zonaSlug": "alqueria-la-fragua-ii",
@@ -41,6 +41,38 @@
     },
     {
       "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 350000000,
+      "area": 100.0,
+      "precioM2": 3500000,
+      "administracion": null,
+      "barrio": "ALQUERIA LA FRAGUA II",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-alqueria-la-fragua-ii-bogota/191338676",
+      "titulo": "Apartamento en  Venta en Alqueria la fragua ii, Bogotá",
+      "id_domus": "191338676",
+      "fechaPublicacion": "2024-09-06",
+      "lat": 4.604082,
+      "lon": -74.1390866,
+      "location_type": "exacta",
+      "zonaConsulta": "ALQUERIA LA FRAGUA II",
+      "zonaSlug": "alqueria-la-fragua-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -130,70 +162,6 @@
       "fechaPublicacion": "2026-10-17",
       "lat": 4.6000872,
       "lon": -74.1374258,
-      "location_type": "exacta",
-      "zonaConsulta": "ALQUERIA LA FRAGUA II",
-      "zonaSlug": "alqueria-la-fragua-ii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 258000000,
-      "area": 40.0,
-      "precioM2": 6450000,
-      "administracion": 130000.0,
-      "barrio": "LAS DELICIAS",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-las-delicias-bogota/193831521",
-      "titulo": "Apartamento en Venta en Las delicias, Bogotá",
-      "id_domus": "193831521",
-      "fechaPublicacion": "2026-06-02",
-      "lat": 4.5980608,
-      "lon": -74.141209,
-      "location_type": "exacta",
-      "zonaConsulta": "ALQUERIA LA FRAGUA II",
-      "zonaSlug": "alqueria-la-fragua-ii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 350000000,
-      "area": 100.0,
-      "precioM2": 3500000,
-      "administracion": null,
-      "barrio": "ALQUERIA LA FRAGUA II",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-alqueria-la-fragua-ii-bogota/191338676",
-      "titulo": "Apartamento en  Venta en Alqueria la fragua ii, Bogotá",
-      "id_domus": "191338676",
-      "fechaPublicacion": "2024-09-06",
-      "lat": 4.604082,
-      "lon": -74.1390866,
       "location_type": "exacta",
       "zonaConsulta": "ALQUERIA LA FRAGUA II",
       "zonaSlug": "alqueria-la-fragua-ii",

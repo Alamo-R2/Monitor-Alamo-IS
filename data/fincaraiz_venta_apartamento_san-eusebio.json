@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 12:06",
+  "generado": "2026.DIC.18 01:03",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 390000000,
+      "area": 88.0,
+      "precioM2": 4431818,
+      "administracion": null,
+      "barrio": "SAN EUSEBIO",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-montes-bogota/193885333",
+      "titulo": "Apartamento en Venta en Ciudad Montes, Bogotá",
+      "id_domus": "193885333",
+      "fechaPublicacion": "2026-06-17",
+      "lat": 4.6057405873496,
+      "lon": -74.12340968539,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN EUSEBIO",
+      "zonaSlug": "san-eusebio",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-11-29",
       "lat": 4.606586,
       "lon": -74.118424,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN EUSEBIO",
-      "zonaSlug": "san-eusebio",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 390000000,
-      "area": 88.0,
-      "precioM2": 4431818,
-      "administracion": null,
-      "barrio": "SAN EUSEBIO",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-montes-bogota/193885333",
-      "titulo": "Apartamento en Venta en Ciudad Montes, Bogotá",
-      "id_domus": "193885333",
-      "fechaPublicacion": "2026-06-17",
-      "lat": 4.6057405873496,
-      "lon": -74.12340968539,
       "location_type": "exacta",
       "zonaConsulta": "SAN EUSEBIO",
       "zonaSlug": "san-eusebio",
@@ -160,8 +160,8 @@
       "titulo": "Apartamento en Venta en Ciudad Montes, Bogotá",
       "id_domus": "193364892",
       "fechaPublicacion": "2026-02-05",
-      "lat": 4.604192322401,
-      "lon": -74.121045141537,
+      "lat": 4.60419232,
+      "lon": -74.12104514,
       "location_type": "exacta",
       "zonaConsulta": "SAN EUSEBIO",
       "zonaSlug": "san-eusebio",

@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.10 20:23",
+  "generado": "2026.DIC.18 01:03",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 699000000,
+      "area": 56.0,
+      "precioM2": 12482143,
+      "administracion": 600000.0,
+      "barrio": "BOSQUE IZQUIERDO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-izquierdo-bogota/194279931",
+      "titulo": "Apartamento en Venta en Bosque izquierdo, Bogotá",
+      "id_domus": "194279931",
+      "fechaPublicacion": "2026-09-18",
+      "lat": 4.61054,
+      "lon": -74.066057,
+      "location_type": "exacta",
+      "zonaConsulta": "BOSQUE IZQUIERDO",
+      "zonaSlug": "bosque-izquierdo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-01-28",
       "lat": 4.6124199010108,
       "lon": -74.066968021952,
-      "location_type": "exacta",
-      "zonaConsulta": "BOSQUE IZQUIERDO",
-      "zonaSlug": "bosque-izquierdo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 325000000,
-      "area": 32.0,
-      "precioM2": 10156250,
-      "administracion": 342000.0,
-      "barrio": "BOSQUE IZQUIERDO",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-izquierdo-bogota/194289755",
-      "titulo": "Apartamento en Venta en Bosque izquierdo, Bogotá",
-      "id_domus": "194289755",
-      "fechaPublicacion": "2026-09-21",
-      "lat": 4.608178797461,
-      "lon": -74.06902017727,
       "location_type": "exacta",
       "zonaConsulta": "BOSQUE IZQUIERDO",
       "zonaSlug": "bosque-izquierdo",
@@ -142,38 +142,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 699000000,
-      "area": 56.0,
-      "precioM2": 12482143,
-      "administracion": 600000.0,
-      "barrio": "BOSQUE IZQUIERDO",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-izquierdo-bogota/194279931",
-      "titulo": "Apartamento en Venta en Bosque izquierdo, Bogotá",
-      "id_domus": "194279931",
-      "fechaPublicacion": "2026-09-18",
-      "lat": 4.61054,
-      "lon": -74.066057,
-      "location_type": "exacta",
-      "zonaConsulta": "BOSQUE IZQUIERDO",
-      "zonaSlug": "bosque-izquierdo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 290000000,
       "area": 33.0,
       "precioM2": 8787879,
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +642,38 @@
       "fechaPublicacion": "2026-09-24",
       "lat": 4.610526,
       "lon": -74.065822,
+      "location_type": "exacta",
+      "zonaConsulta": "BOSQUE IZQUIERDO",
+      "zonaSlug": "bosque-izquierdo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 900000000,
+      "area": 142.0,
+      "precioM2": 6338028,
+      "administracion": 924000.0,
+      "barrio": "LA MACARENA",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-macarena-bogota/194729301",
+      "titulo": "Apartamento en Venta en La macarena, Bogotá",
+      "id_domus": "194729301",
+      "fechaPublicacion": "2026-12-10",
+      "lat": 4.612251,
+      "lon": -74.067558,
       "location_type": "exacta",
       "zonaConsulta": "BOSQUE IZQUIERDO",
       "zonaSlug": "bosque-izquierdo",
