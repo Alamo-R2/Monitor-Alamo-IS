@@ -1,10 +1,43 @@
 {
   "ok": true,
-  "total": 0,
+  "total": 1,
   "zona": "CASA BLANCA SUR",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 00:25",
-  "inmuebles": []
+  "generado": "2026.DIC.19 20:39",
+  "inmuebles": [
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 60.0,
+      "precioM2": 20000,
+      "administracion": null,
+      "barrio": "BRITALIA",
+      "upl": "Bosa",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-britalia-bogota/194498519",
+      "titulo": "Apartamento en Arriendo en Britalia, Bogotá",
+      "id_domus": "194498519",
+      "fechaPublicacion": "2026-11-03",
+      "lat": 4.6221311,
+      "lon": -74.1691518,
+      "location_type": "exacta",
+      "zonaConsulta": "CASA BLANCA SUR",
+      "zonaSlug": "casa-blanca-sur",
+      "origenZona": "barrio"
+    }
+  ]
 }

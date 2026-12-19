@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 15,
+  "total": 16,
   "zona": "LA PAZ BOSA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 00:25",
+  "generado": "2026.DIC.19 20:39",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -457,6 +457,38 @@
     },
     {
       "id": "MI-15",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 230000000,
+      "area": 53.0,
+      "precioM2": 4339623,
+      "administracion": 206000.0,
+      "barrio": "BOSA",
+      "upl": "Bosa",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2.0,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosa-bogota/194742353",
+      "titulo": "Apartamento en Venta en Bosa, Bogotá",
+      "id_domus": "194742353",
+      "fechaPublicacion": "2026-12-14",
+      "lat": 4.6171198,
+      "lon": -74.1867195,
+      "location_type": "exacta",
+      "zonaConsulta": "LA PAZ BOSA",
+      "zonaSlug": "la-paz-bosa",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
