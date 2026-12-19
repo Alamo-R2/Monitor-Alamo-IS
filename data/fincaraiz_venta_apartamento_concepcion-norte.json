@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "zona": "CONCEPCION NORTE",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.16 23:37",
+  "generado": "2026.DIC.19 00:56",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 900000000,
+      "area": 139.0,
+      "precioM2": 6474820,
+      "administracion": null,
+      "barrio": "SAN FELIPE",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 4,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-felipe-bogota/194763147",
+      "titulo": "Apartamento en Venta en San Felipe, Bogotá",
+      "id_domus": "194763147",
+      "fechaPublicacion": "2026-12-18",
+      "lat": 4.6606747,
+      "lon": -74.0633631,
+      "location_type": "exacta",
+      "zonaConsulta": "CONCEPCION NORTE",
+      "zonaSlug": "concepcion-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,71 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 540000000,
-      "area": 38.0,
-      "precioM2": 14210526,
-      "administracion": 478300.0,
-      "barrio": "CONCEPCION NORTE",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194194133",
-      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
-      "id_domus": "194194133",
-      "fechaPublicacion": "2026-09-01",
-      "lat": 4.6582819,
-      "lon": -74.0617987,
-      "location_type": "exacta",
-      "zonaConsulta": "CONCEPCION NORTE",
-      "zonaSlug": "concepcion-norte",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2300000000,
-      "area": 305.0,
-      "precioM2": 7540984,
-      "administracion": 2325000.0,
-      "barrio": "CONCEPCION NORTE",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 5,
-      "parqueaderos": 6.0,
-      "estrato": 6.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/191733209",
-      "titulo": "Apartamento en  Venta en Chapinero, Bogotá",
-      "id_domus": "191733209",
-      "fechaPublicacion": "2024-11-27",
-      "lat": 4.658818109259,
-      "lon": -74.065230540269,
-      "location_type": "exacta",
-      "zonaConsulta": "CONCEPCION NORTE",
-      "zonaSlug": "concepcion-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +296,71 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-10",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 540000000,
+      "area": 38.0,
+      "precioM2": 14210526,
+      "administracion": 478300.0,
+      "barrio": "CONCEPCION NORTE",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194194133",
+      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
+      "id_domus": "194194133",
+      "fechaPublicacion": "2026-09-01",
+      "lat": 4.6582819,
+      "lon": -74.0617987,
+      "location_type": "exacta",
+      "zonaConsulta": "CONCEPCION NORTE",
+      "zonaSlug": "concepcion-norte",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-11",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2300000000,
+      "area": 305.0,
+      "precioM2": 7540984,
+      "administracion": 2325000.0,
+      "barrio": "CONCEPCION NORTE",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 5,
+      "parqueaderos": 6.0,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/191733209",
+      "titulo": "Apartamento en  Venta en Chapinero, Bogotá",
+      "id_domus": "191733209",
+      "fechaPublicacion": "2024-11-27",
+      "lat": 4.658818109259,
+      "lon": -74.065230540269,
+      "location_type": "exacta",
+      "zonaConsulta": "CONCEPCION NORTE",
+      "zonaSlug": "concepcion-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],

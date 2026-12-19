@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.19 00:56",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1450000,
+      "area": 50.0,
+      "precioM2": 29000,
+      "administracion": null,
+      "barrio": "LA ESTRADITA",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194739036",
+      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
+      "id_domus": "194739036",
+      "fechaPublicacion": "2026-12-12",
+      "lat": 4.6749194,
+      "lon": -74.0915062,
+      "location_type": "exacta",
+      "zonaConsulta": "LA ESTRADITA",
+      "zonaSlug": "la-estradita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-11-25",
       "lat": 4.673622,
       "lon": -74.092622,
-      "location_type": "exacta",
-      "zonaConsulta": "LA ESTRADITA",
-      "zonaSlug": "la-estradita",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2200000,
-      "area": 80.0,
-      "precioM2": 27500,
-      "administracion": null,
-      "barrio": "LA ESTRADITA",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-estradita-bogota/194646017",
-      "titulo": "Apartamento en Arriendo en La Estradita, Bogotá",
-      "id_domus": "194646017",
-      "fechaPublicacion": "2026-11-23",
-      "lat": 4.674447674618,
-      "lon": -74.095285289965,
       "location_type": "exacta",
       "zonaConsulta": "LA ESTRADITA",
       "zonaSlug": "la-estradita",
