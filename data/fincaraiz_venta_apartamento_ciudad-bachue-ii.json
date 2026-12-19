@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "CIUDAD BACHUE II",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.19 05:49",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 213000000,
+      "area": 54.0,
+      "precioM2": 3944444,
+      "administracion": 12000.0,
+      "barrio": "CIUDAD BACHUE II",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194724524",
+      "titulo": "Apartamento en Venta en Engativá, Bogotá",
+      "id_domus": "194724524",
+      "fechaPublicacion": "2026-12-09",
+      "lat": 4.7158088,
+      "lon": -74.1018079,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD BACHUE II",
+      "zonaSlug": "ciudad-bachue-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],

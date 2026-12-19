@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 12,
+  "total": 16,
   "zona": "SANTA HELENITA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.19 05:49",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -110,26 +110,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1000000,
-      "area": 40.0,
-      "precioM2": 25000,
-      "administracion": 20000.0,
-      "barrio": "TABORA",
+      "precio": 1500000,
+      "area": 55.0,
+      "precioM2": 27273,
+      "administracion": null,
+      "barrio": "SANTA HELENITA",
       "upl": "Tabora",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1,
+      "habitaciones": 3,
       "banos": 1.0,
       "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tabora-bogota/194464992",
-      "titulo": "Apartamento en Arriendo en Tabora, Bogotá",
-      "id_domus": "194464992",
-      "fechaPublicacion": "2026-10-27",
-      "lat": 4.6926769,
-      "lon": -74.1012516,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-marcos-bogota/194727616",
+      "titulo": "Apartamento en Arriendo en San Marcos, Bogotá",
+      "id_domus": "194727616",
+      "fechaPublicacion": "2026-12-10",
+      "lat": 4.686947,
+      "lon": -74.103332,
       "location_type": "exacta",
       "zonaConsulta": "SANTA HELENITA",
       "zonaSlug": "santa-helenita",
@@ -137,6 +137,38 @@
     },
     {
       "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2100000,
+      "area": 66.0,
+      "precioM2": 31818,
+      "administracion": null,
+      "barrio": "VILLA LUZ",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2.0,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-luz-bogota/194751768",
+      "titulo": "Apartamento en Arriendo en Villa luz, Bogotá",
+      "id_domus": "194751768",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.6850695,
+      "lon": -74.1052535,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA HELENITA",
+      "zonaSlug": "santa-helenita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -264,15 +296,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 900000,
-      "area": 26.0,
-      "precioM2": 34615,
+      "precio": 1400000,
+      "area": 50.0,
+      "precioM2": 28000,
       "administracion": null,
       "barrio": "SANTA HELENITA",
       "upl": "Tabora",
@@ -284,19 +316,19 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-helenita-bogota/194244396",
-      "titulo": "Apartamento en Arriendo en Santa helenita, Bogotá",
-      "id_domus": "194244396",
-      "fechaPublicacion": "2026-09-11",
-      "lat": 4.6891707,
-      "lon": -74.1042989,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-marcos-bogota/194727598",
+      "titulo": "Apartamento en Arriendo en San Marcos, Bogotá",
+      "id_domus": "194727598",
+      "fechaPublicacion": "2026-12-09",
+      "lat": 4.6868788,
+      "lon": -74.1033381,
       "location_type": "exacta",
       "zonaConsulta": "SANTA HELENITA",
       "zonaSlug": "santa-helenita",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +392,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 50.0,
+      "precioM2": 24000,
+      "administracion": null,
+      "barrio": "SANTA HELENITA",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1.0,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-clarita-bogota/194747935",
+      "titulo": "Apartamento en Arriendo en La Clarita, Bogotá",
+      "id_domus": "194747935",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.69259,
+      "lon": -74.105306,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA HELENITA",
+      "zonaSlug": "santa-helenita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -384,6 +448,70 @@
       "titulo": "Apartamento en Arriendo en Tabora, Bogotá",
       "id_domus": "192724283",
       "fechaPublicacion": "2025-08-06",
+      "lat": 4.6926769,
+      "lon": -74.1012516,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA HELENITA",
+      "zonaSlug": "santa-helenita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1100000,
+      "area": 55.0,
+      "precioM2": 20000,
+      "administracion": null,
+      "barrio": "SANTA HELENITA",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1.0,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-marcos-bogota/194718008",
+      "titulo": "Apartamento en Arriendo en San Marcos, Bogotá",
+      "id_domus": "194718008",
+      "fechaPublicacion": "2026-12-07",
+      "lat": 4.6849622,
+      "lon": -74.1040901,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA HELENITA",
+      "zonaSlug": "santa-helenita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1000000,
+      "area": 40.0,
+      "precioM2": 25000,
+      "administracion": 20000.0,
+      "barrio": "TABORA",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1.0,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tabora-bogota/194464992",
+      "titulo": "Apartamento en Arriendo en Tabora, Bogotá",
+      "id_domus": "194464992",
+      "fechaPublicacion": "2026-10-27",
       "lat": 4.6926769,
       "lon": -74.1012516,
       "location_type": "exacta",

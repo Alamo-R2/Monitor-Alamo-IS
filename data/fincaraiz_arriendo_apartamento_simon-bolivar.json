@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.19 05:49",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,26 +14,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1300000,
-      "area": 55.0,
-      "precioM2": 23636,
+      "precio": 2200000,
+      "area": 52.0,
+      "precioM2": 42308,
       "administracion": null,
-      "barrio": "SIMON BOLIVAR",
+      "barrio": "METROPOLIS",
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1,
+      "habitaciones": 3,
       "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-barrios-unidos-bogota/193968754",
-      "titulo": "Apartamento en Arriendo en Barrios Unidos, Bogotá",
-      "id_domus": "193968754",
-      "fechaPublicacion": "2026-07-08",
-      "lat": 4.6804342,
-      "lon": -74.0783215,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-metropolis-bogota/194660226",
+      "titulo": "Apartamento en Arriendo en Metropolis, Bogotá",
+      "id_domus": "194660226",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.677734889406,
+      "lon": -74.083105965556,
       "location_type": "exacta",
       "zonaConsulta": "SIMON BOLIVAR",
       "zonaSlug": "simon-bolivar",
@@ -41,70 +41,6 @@
     },
     {
       "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2200000,
-      "area": 40.0,
-      "precioM2": 55000,
-      "administracion": null,
-      "barrio": "METROPOLIS",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-metropolis-bogota/194663208",
-      "titulo": "Apartamento en Arriendo en Metropolis, Bogotá",
-      "id_domus": "194663208",
-      "fechaPublicacion": "2026-11-25",
-      "lat": 4.6807584,
-      "lon": -74.0785239,
-      "location_type": "exacta",
-      "zonaConsulta": "SIMON BOLIVAR",
-      "zonaSlug": "simon-bolivar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2200000,
-      "area": 40.0,
-      "precioM2": 55000,
-      "administracion": null,
-      "barrio": "METROPOLIS",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-metropolis-bogota/194628290",
-      "titulo": "Apartamento en Arriendo en Metropolis, Bogotá",
-      "id_domus": "194628290",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6807584,
-      "lon": -74.0785239,
-      "location_type": "exacta",
-      "zonaConsulta": "SIMON BOLIVAR",
-      "zonaSlug": "simon-bolivar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +72,103 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2600000,
+      "area": 80.0,
+      "precioM2": 32500,
+      "administracion": null,
+      "barrio": "METROPOLIS",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-metropolis-bogota/194736821",
+      "titulo": "Apartamento en Arriendo en Metropolis, Bogotá",
+      "id_domus": "194736821",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.6790114,
+      "lon": -74.0777899,
+      "location_type": "exacta",
+      "zonaConsulta": "SIMON BOLIVAR",
+      "zonaSlug": "simon-bolivar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1800000,
+      "area": 70.0,
+      "precioM2": 25714,
+      "administracion": null,
+      "barrio": "SIMON BOLIVAR",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-simon-bolivar-bogota/194728994",
+      "titulo": "Apartamento en Arriendo en Simon bolivar, Bogotá",
+      "id_domus": "194728994",
+      "fechaPublicacion": "2026-12-10",
+      "lat": 4.6804808,
+      "lon": -74.0783338,
+      "location_type": "exacta",
+      "zonaConsulta": "SIMON BOLIVAR",
+      "zonaSlug": "simon-bolivar",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1500000,
+      "area": 64.0,
+      "precioM2": 23438,
+      "administracion": null,
+      "barrio": "SIMON BOLIVAR",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-simon-bolivar-bogota/194729296",
+      "titulo": "Apartamento en Arriendo en Simon bolivar, Bogotá",
+      "id_domus": "194729296",
+      "fechaPublicacion": "2026-12-10",
+      "lat": 4.6804808,
+      "lon": -74.0783338,
+      "location_type": "exacta",
+      "zonaConsulta": "SIMON BOLIVAR",
+      "zonaSlug": "simon-bolivar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -162,38 +194,6 @@
       "fechaPublicacion": "2026-11-19",
       "lat": 4.6807584,
       "lon": -74.0785239,
-      "location_type": "exacta",
-      "zonaConsulta": "SIMON BOLIVAR",
-      "zonaSlug": "simon-bolivar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1500000,
-      "area": 70.0,
-      "precioM2": 21429,
-      "administracion": null,
-      "barrio": "SIMON BOLIVAR",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-simon-bolivar-bogota/194713695",
-      "titulo": "Apartamento en Arriendo en Simon bolivar, Bogotá",
-      "id_domus": "194713695",
-      "fechaPublicacion": "2026-12-05",
-      "lat": 4.6794269,
-      "lon": -74.0782119,
       "location_type": "exacta",
       "zonaConsulta": "SIMON BOLIVAR",
       "zonaSlug": "simon-bolivar",
@@ -303,38 +303,6 @@
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
       "precio": 2200000,
-      "area": 52.0,
-      "precioM2": 42308,
-      "administracion": null,
-      "barrio": "METROPOLIS",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-metropolis-bogota/194660226",
-      "titulo": "Apartamento en Arriendo en Metropolis, Bogotá",
-      "id_domus": "194660226",
-      "fechaPublicacion": "2026-11-25",
-      "lat": 4.677734889406,
-      "lon": -74.083105965556,
-      "location_type": "exacta",
-      "zonaConsulta": "SIMON BOLIVAR",
-      "zonaSlug": "simon-bolivar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2200000,
       "area": 40.0,
       "precioM2": 55000,
       "administracion": null,
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -578,6 +546,38 @@
       "fechaPublicacion": "2026-11-19",
       "lat": 4.6807584,
       "lon": -74.0785239,
+      "location_type": "exacta",
+      "zonaConsulta": "SIMON BOLIVAR",
+      "zonaSlug": "simon-bolivar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-18",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2600000,
+      "area": 88.0,
+      "precioM2": 29545,
+      "administracion": 547000.0,
+      "barrio": "SIMON BOLIVAR",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 3,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-barrios-unidos-bogota/194751733",
+      "titulo": "Apartamento en Arriendo en Barrios Unidos, Bogotá",
+      "id_domus": "194751733",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.678384,
+      "lon": -74.0837555,
       "location_type": "exacta",
       "zonaConsulta": "SIMON BOLIVAR",
       "zonaSlug": "simon-bolivar",

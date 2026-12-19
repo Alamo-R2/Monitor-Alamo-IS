@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.19 05:49",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -22,7 +22,7 @@
       "upl": "Tabora",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
+      "habitaciones": 3,
       "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
@@ -41,38 +41,6 @@
     },
     {
       "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 900000,
-      "area": 25.0,
-      "precioM2": 36000,
-      "administracion": null,
-      "barrio": "EL LAUREL",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194632815",
-      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
-      "id_domus": "194632815",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6786983,
-      "lon": -74.0974416,
-      "location_type": "exacta",
-      "zonaConsulta": "EL LAUREL",
-      "zonaSlug": "el-laurel",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -136,6 +104,38 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1800000,
+      "area": 110.0,
+      "precioM2": 16364,
+      "administracion": null,
+      "barrio": "LA ESTRADA",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-estrada-bogota/194757919",
+      "titulo": "Apartamento en Arriendo en La Estrada, Bogotá",
+      "id_domus": "194757919",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.6796593,
+      "lon": -74.0980263,
+      "location_type": "exacta",
+      "zonaConsulta": "EL LAUREL",
+      "zonaSlug": "el-laurel",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-5",
       "operacion": [
         "Arriendo"
@@ -156,10 +156,10 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-estrada-bogota/194507836",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-estrada-bogota/194756187",
       "titulo": "Apartamento en Arriendo en La Estrada, Bogotá",
-      "id_domus": "194507836",
-      "fechaPublicacion": "2026-11-05",
+      "id_domus": "194756187",
+      "fechaPublicacion": "2026-12-17",
       "lat": 4.678245389219,
       "lon": -74.09470224478,
       "location_type": "exacta",

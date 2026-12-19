@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "zona": "PARIS GAITAN",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.19 05:49",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 289000000,
+      "area": 54.0,
+      "precioM2": 5351852,
+      "administracion": 273000.0,
+      "barrio": "PARIS GAITAN",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-paris-gaitan-bogota/194425833",
+      "titulo": "Apartamento en Venta en Paris gaitan, Bogotá",
+      "id_domus": "194425833",
+      "fechaPublicacion": "2026-10-19",
+      "lat": 4.7073657,
+      "lon": -74.0969502,
+      "location_type": "exacta",
+      "zonaConsulta": "PARIS GAITAN",
+      "zonaSlug": "paris-gaitan",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-02-09",
       "lat": 4.7060694,
       "lon": -74.0930461,
-      "location_type": "exacta",
-      "zonaConsulta": "PARIS GAITAN",
-      "zonaSlug": "paris-gaitan",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 350000000,
-      "area": 67.0,
-      "precioM2": 5223881,
-      "administracion": 150000.0,
-      "barrio": "PARIS GAITAN",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-paris-gaitan-bogota/194406408",
-      "titulo": "Apartamento en Venta en Paris gaitan, Bogotá",
-      "id_domus": "194406408",
-      "fechaPublicacion": "2026-10-15",
-      "lat": 4.7073902,
-      "lon": -74.0944256,
       "location_type": "exacta",
       "zonaConsulta": "PARIS GAITAN",
       "zonaSlug": "paris-gaitan",
@@ -156,38 +156,6 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-los-cerezos-bogota/194344067",
-      "titulo": "Apartamento en Venta en Los cerezos, Bogotá",
-      "id_domus": "194344067",
-      "fechaPublicacion": "2026-10-01",
-      "lat": 4.7088152,
-      "lon": -74.0969369,
-      "location_type": "exacta",
-      "zonaConsulta": "PARIS GAITAN",
-      "zonaSlug": "paris-gaitan",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 360000000,
-      "area": 67.0,
-      "precioM2": 5373134,
-      "administracion": null,
-      "barrio": "LOS CEREZOS",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-los-cerezos-bogota/193440353",
       "titulo": "Apartamento en Venta en Los cerezos, Bogotá",
       "id_domus": "193440353",
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -264,39 +232,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 290000000,
-      "area": 54.0,
-      "precioM2": 5370370,
-      "administracion": 273000.0,
+      "precio": 330000000,
+      "area": 65.0,
+      "precioM2": 5076923,
+      "administracion": null,
       "barrio": "PARIS GAITAN",
       "upl": "Tabora",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
       "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 3,
+      "parqueaderos": null,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-paris-gaitan-bogota/194425833",
-      "titulo": "Apartamento en Venta en Paris gaitan, Bogotá",
-      "id_domus": "194425833",
-      "fechaPublicacion": "2026-10-19",
-      "lat": 4.7073657,
-      "lon": -74.0969502,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-minuto-de-dios-bogota/194735668",
+      "titulo": "Apartamento en Venta en Minuto de dios, Bogotá",
+      "id_domus": "194735668",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.7042167,
+      "lon": -74.0918851,
       "location_type": "exacta",
       "zonaConsulta": "PARIS GAITAN",
       "zonaSlug": "paris-gaitan",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -328,39 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 310000000,
-      "area": 68.0,
-      "precioM2": 4558824,
-      "administracion": 380000.0,
-      "barrio": "PARIS GAITAN",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-morisco-bogota/10055488",
-      "titulo": "Apartamento en venta en El morisco, Bogotá",
-      "id_domus": "10055488",
-      "fechaPublicacion": "2023-04-04",
-      "lat": 4.70556375800004,
-      "lon": -74.0926032259999,
-      "location_type": "exacta",
-      "zonaConsulta": "PARIS GAITAN",
-      "zonaSlug": "paris-gaitan",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -386,6 +322,38 @@
       "fechaPublicacion": "2026-07-27",
       "lat": 4.708521,
       "lon": -74.096282,
+      "location_type": "exacta",
+      "zonaConsulta": "PARIS GAITAN",
+      "zonaSlug": "paris-gaitan",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 360000000,
+      "area": 67.0,
+      "precioM2": 5373134,
+      "administracion": null,
+      "barrio": "LOS CEREZOS",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-los-cerezos-bogota/194344067",
+      "titulo": "Apartamento en Venta en Los cerezos, Bogotá",
+      "id_domus": "194344067",
+      "fechaPublicacion": "2026-10-01",
+      "lat": 4.7088152,
+      "lon": -74.0969369,
       "location_type": "exacta",
       "zonaConsulta": "PARIS GAITAN",
       "zonaSlug": "paris-gaitan",

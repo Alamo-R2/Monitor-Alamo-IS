@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "zona": "SAN FERNANDO OCCIDENTAL",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.07 09:08",
+  "generado": "2026.DIC.19 05:49",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -78,38 +78,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 350000000,
-      "area": 48.0,
-      "precioM2": 7291667,
-      "administracion": 210000.0,
-      "barrio": "SAN FERNANDO OCCIDENTAL",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-barrios-unidos-bogota/194633192",
-      "titulo": "Apartamento en Venta en Barrios Unidos, Bogotá",
-      "id_domus": "194633192",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6734294,
-      "lon": -74.0788698,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN FERNANDO OCCIDENTAL",
-      "zonaSlug": "san-fernando-occidental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 426880000,
       "area": 75.0,
       "precioM2": 5691733,
@@ -136,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -232,39 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 426900000,
-      "area": 75.0,
-      "precioM2": 5692000,
-      "administracion": 185000.0,
-      "barrio": "SAN FERNANDO OCCIDENTAL",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-12-de-octubre-bogota/194232832",
-      "titulo": "Apartamento en Venta en 12 de Octubre, Bogotá",
-      "id_domus": "194232832",
-      "fechaPublicacion": "2026-09-09",
-      "lat": 4.6736311,
-      "lon": -74.0795893,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN FERNANDO OCCIDENTAL",
-      "zonaSlug": "san-fernando-occidental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -386,6 +322,38 @@
       "fechaPublicacion": "2026-04-23",
       "lat": 4.6747479,
       "lon": -74.0766837,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN FERNANDO OCCIDENTAL",
+      "zonaSlug": "san-fernando-occidental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 350000000,
+      "area": 48.0,
+      "precioM2": 7291667,
+      "administracion": 210000.0,
+      "barrio": "SAN FERNANDO OCCIDENTAL",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-barrios-unidos-bogota/194633192",
+      "titulo": "Apartamento en Venta en Barrios Unidos, Bogotá",
+      "id_domus": "194633192",
+      "fechaPublicacion": "2026-11-19",
+      "lat": 4.6734294,
+      "lon": -74.0788698,
       "location_type": "exacta",
       "zonaConsulta": "SAN FERNANDO OCCIDENTAL",
       "zonaSlug": "san-fernando-occidental",
