@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.19 00:56",
+  "generado": "2026.DIC.19 15:14",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 4200000,
+      "area": 68.0,
+      "precioM2": 61765,
+      "administracion": null,
+      "barrio": "CHAPINERO NORTE",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-norte-bogota/194764544",
+      "titulo": "Apartamento en Arriendo en Chapinero norte, Bogotá",
+      "id_domus": "194764544",
+      "fechaPublicacion": "2026-12-18",
+      "lat": 4.6501361,
+      "lon": -74.0590054,
+      "location_type": "exacta",
+      "zonaConsulta": "CHAPINERO NORTE",
+      "zonaSlug": "chapinero-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -162,38 +194,6 @@
       "fechaPublicacion": "2026-11-21",
       "lat": 4.650543,
       "lon": -74.059793,
-      "location_type": "exacta",
-      "zonaConsulta": "CHAPINERO NORTE",
-      "zonaSlug": "chapinero-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 5800000,
-      "area": 132.0,
-      "precioM2": 43939,
-      "administracion": null,
-      "barrio": "CHAPINERO NORTE",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 1.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chapinero-bogota/194633578",
-      "titulo": "Apartamento en Arriendo en Chapinero, Bogotá",
-      "id_domus": "194633578",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6532155,
-      "lon": -74.0629938,
       "location_type": "exacta",
       "zonaConsulta": "CHAPINERO NORTE",
       "zonaSlug": "chapinero-norte",

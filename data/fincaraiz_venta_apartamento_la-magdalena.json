@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 21:35",
+  "generado": "2026.DIC.19 15:14",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,43 +14,11 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 590000000,
-      "area": 117.0,
-      "precioM2": 5042735,
-      "administracion": 150000.0,
-      "barrio": "TEUSAQUILLO",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2.0,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194719257",
-      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
-      "id_domus": "194719257",
-      "fechaPublicacion": "2026-12-07",
-      "lat": 4.6252828,
-      "lon": -74.0711028,
-      "location_type": "exacta",
-      "zonaConsulta": "LA MAGDALENA",
-      "zonaSlug": "la-magdalena",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 295000000,
-      "area": 23.0,
-      "precioM2": 12826087,
-      "administracion": 122000.0,
-      "barrio": "SAGRADO CORAZON",
+      "precio": 290000000,
+      "area": 46.0,
+      "precioM2": 6304348,
+      "administracion": 377000.0,
+      "barrio": "LA MAGDALENA",
       "upl": "Centro Histórico",
       "ciudad": "Bogotá",
       "direccion": "",
@@ -60,19 +28,19 @@
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-sagrado-corazon-bogota/194471541",
-      "titulo": "Apartamento en Venta en Sagrado corazon, Bogotá",
-      "id_domus": "194471541",
-      "fechaPublicacion": "2026-10-28",
-      "lat": 4.6269084,
-      "lon": -74.0684572,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-centro-internacional-bogota/194285863",
+      "titulo": "Apartamento en Venta en Centro Internacional, Bogotá",
+      "id_domus": "194285863",
+      "fechaPublicacion": "2026-09-20",
+      "lat": 4.6270209,
+      "lon": -74.0680711,
       "location_type": "exacta",
       "zonaConsulta": "LA MAGDALENA",
       "zonaSlug": "la-magdalena",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -98,6 +66,38 @@
       "fechaPublicacion": "2025-05-14",
       "lat": 4.6253546,
       "lon": -74.071063,
+      "location_type": "exacta",
+      "zonaConsulta": "LA MAGDALENA",
+      "zonaSlug": "la-magdalena",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 295000000,
+      "area": 23.0,
+      "precioM2": 12826087,
+      "administracion": 122000.0,
+      "barrio": "SAGRADO CORAZON",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1.0,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-sagrado-corazon-bogota/194471541",
+      "titulo": "Apartamento en Venta en Sagrado corazon, Bogotá",
+      "id_domus": "194471541",
+      "fechaPublicacion": "2026-10-28",
+      "lat": 4.6269084,
+      "lon": -74.0684572,
       "location_type": "exacta",
       "zonaConsulta": "LA MAGDALENA",
       "zonaSlug": "la-magdalena",
@@ -174,6 +174,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 590000000,
+      "area": 117.0,
+      "precioM2": 5042735,
+      "administracion": 150000.0,
+      "barrio": "TEUSAQUILLO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2.0,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194719257",
+      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
+      "id_domus": "194719257",
+      "fechaPublicacion": "2026-12-07",
+      "lat": 4.6252828,
+      "lon": -74.0711028,
+      "location_type": "exacta",
+      "zonaConsulta": "LA MAGDALENA",
+      "zonaSlug": "la-magdalena",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1100000000,
       "area": 200.0,
       "precioM2": 5500000,
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -482,38 +514,6 @@
       "fechaPublicacion": "2026-10-22",
       "lat": 4.63071136,
       "lon": -74.07306503,
-      "location_type": "exacta",
-      "zonaConsulta": "LA MAGDALENA",
-      "zonaSlug": "la-magdalena",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-16",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 290000000,
-      "area": 46.0,
-      "precioM2": 6304348,
-      "administracion": 377000.0,
-      "barrio": "LA MAGDALENA",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1.0,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-centro-internacional-bogota/194285863",
-      "titulo": "Apartamento en Venta en Centro Internacional, Bogotá",
-      "id_domus": "194285863",
-      "fechaPublicacion": "2026-09-20",
-      "lat": 4.6270209,
-      "lon": -74.0680711,
       "location_type": "exacta",
       "zonaConsulta": "LA MAGDALENA",
       "zonaSlug": "la-magdalena",

@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 21:35",
+  "generado": "2026.DIC.19 15:14",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -508,8 +508,8 @@
       "estrato": 4.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chapinero-bogota/194748968",
-      "titulo": "Apartamento en Venta en Chapinero, Bogotá",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-palermo-bogota/194748968",
+      "titulo": "Apartamento en Venta en Palermo, Bogotá",
       "id_domus": "194748968",
       "fechaPublicacion": "2026-12-15",
       "lat": 4.6349736,
@@ -558,6 +558,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 350000000,
+      "area": 47.0,
+      "precioM2": 7446809,
+      "administracion": 473000.0,
+      "barrio": "TEUSAQUILLO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194748126",
+      "titulo": "Apartamento en Venta en Teusaquillo, Bogotá",
+      "id_domus": "194748126",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.6360825,
+      "lon": -74.0720437,
+      "location_type": "exacta",
+      "zonaConsulta": "PALERMO",
+      "zonaSlug": "palermo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1300000000,
       "area": 176.0,
       "precioM2": 7386364,
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],
@@ -642,38 +674,6 @@
       "fechaPublicacion": "2026-12-14",
       "lat": 4.6349902,
       "lon": -74.0717582,
-      "location_type": "exacta",
-      "zonaConsulta": "PALERMO",
-      "zonaSlug": "palermo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 760000000,
-      "area": 70.0,
-      "precioM2": 10857143,
-      "administracion": 273241.0,
-      "barrio": "GALERIAS",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-galerias-bogota/194511354",
-      "titulo": "Apartamento en Venta en Galerias, Bogotá",
-      "id_domus": "194511354",
-      "fechaPublicacion": "2026-11-05",
-      "lat": 4.637524058388,
-      "lon": -74.075873234535,
       "location_type": "exacta",
       "zonaConsulta": "PALERMO",
       "zonaSlug": "palermo",
