@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.10 16:23",
+  "generado": "2026.DIC.20 15:57",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -173,6 +173,38 @@
         "Venta"
       ],
       "tipo": "apartamento",
+      "tipoPortal": "Casa",
+      "precio": 260000000,
+      "area": 98.26,
+      "precioM2": 2646041,
+      "administracion": null,
+      "barrio": "ESCUELA MILITAR",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 2,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-otros-bogota-3980118",
+      "titulo": "Casa en Otros",
+      "id_domus": "3980118",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ESCUELA MILITAR",
+      "zonaSlug": "escuela-militar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
       "tipoPortal": "Apartamento",
       "precio": 430000000,
       "area": 91.0,
@@ -200,61 +232,29 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 800000000,
-      "area": 281.0,
-      "precioM2": 2846975,
-      "administracion": null,
-      "barrio": "QUINTA MUTIS",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-quinta-mutis-bogota-3873646",
-      "titulo": "Casa en Quinta Mutis",
-      "id_domus": "3873646",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ESCUELA MILITAR",
-      "zonaSlug": "escuela-militar",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-8",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 650000000,
-      "area": 78.0,
-      "precioM2": 8333333,
+      "tipoPortal": "Consultorio",
+      "precio": 255000000,
+      "area": 24.8,
+      "precioM2": 10282258,
       "administracion": null,
-      "barrio": "BENJAMIN HERRERA",
+      "barrio": "LA CASTELLANA",
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
+      "habitaciones": 0,
+      "banos": 1,
       "parqueaderos": 1,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-benjamin-herrera-bogota-3751958",
-      "titulo": "Apartamento en Benjamin Herrera",
-      "id_domus": "3751958",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/consultorio-en-venta-en-la-castellana-bogota-3920495",
+      "titulo": "Consultorio en La Castellana",
+      "id_domus": "3920495",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -265,38 +265,6 @@
     },
     {
       "id": "MI-9",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Oficina",
-      "precio": 849000000,
-      "area": 83.07,
-      "precioM2": 10220296,
-      "administracion": null,
-      "barrio": "SIMÓN BOLÍVAR",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 0,
-      "banos": 1,
-      "parqueaderos": 2,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/oficina-en-venta-en-simon-bolivar-bogota-3182442",
-      "titulo": "Oficina en Simón Bolívar",
-      "id_domus": "3182442",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ESCUELA MILITAR",
-      "zonaSlug": "escuela-militar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -328,29 +296,29 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 299000000,
-      "area": 30.0,
-      "precioM2": 9966667,
+      "precio": 270000000,
+      "area": 61.4,
+      "precioM2": 4397394,
       "administracion": null,
-      "barrio": "PARQUE POPULAR SALITRE",
+      "barrio": "ESCUELA MILITAR",
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1,
+      "habitaciones": 3,
       "banos": 1,
       "parqueaderos": 0,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-parque-popular-salitre-bogota-3953075",
-      "titulo": "Apartamento en Parque Popular Salitre",
-      "id_domus": "3953075",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-12-de-octubre-bogota-3980720",
+      "titulo": "Apartamento en 12 De Octubre",
+      "id_domus": "3980720",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -383,6 +351,38 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/lote-en-venta-en-colombia-bogota-3425806",
       "titulo": "Lote en Colombia",
       "id_domus": "3425806",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ESCUELA MILITAR",
+      "zonaSlug": "escuela-militar",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-12",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 560000000,
+      "area": 108.94,
+      "precioM2": 5140444,
+      "administracion": null,
+      "barrio": "POLO CLUB",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-polo-club-bogota-3976576",
+      "titulo": "Apartamento en Polo Club",
+      "id_domus": "3976576",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -653,38 +653,6 @@
         "Venta"
       ],
       "tipo": "apartamento",
-      "tipoPortal": "Apartaestudio",
-      "precio": 320000000,
-      "area": 29.0,
-      "precioM2": 11034483,
-      "administracion": null,
-      "barrio": "EL ROSARIO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartaestudio-en-venta-en-el-rosario-bogota-3948445",
-      "titulo": "Apartaestudio en El Rosario",
-      "id_domus": "3948445",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ESCUELA MILITAR",
-      "zonaSlug": "escuela-militar",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-22",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
       "tipoPortal": "Apartamento",
       "precio": 450000000,
       "area": 178.0,
@@ -712,7 +680,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-23",
+      "id": "MI-22",
       "operacion": [
         "Venta"
       ],
@@ -744,7 +712,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-24",
+      "id": "MI-23",
       "operacion": [
         "Venta"
       ],
@@ -776,7 +744,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-25",
+      "id": "MI-24",
       "operacion": [
         "Venta"
       ],
@@ -808,7 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-26",
+      "id": "MI-25",
       "operacion": [
         "Venta"
       ],
@@ -840,7 +808,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-27",
+      "id": "MI-26",
       "operacion": [
         "Venta"
       ],
@@ -872,29 +840,61 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-27",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Casa",
+      "precio": 1200000000,
+      "area": 237.0,
+      "precioM2": 5063291,
+      "administracion": null,
+      "barrio": "SAN FERNANDO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 8,
+      "banos": 4,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-san-fernando-bogota-3980778",
+      "titulo": "Casa en San Fernando",
+      "id_domus": "3980778",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ESCUELA MILITAR",
+      "zonaSlug": "escuela-militar",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-28",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Casa",
-      "precio": 640000000,
-      "area": 227.0,
-      "precioM2": 2819383,
+      "precio": 570000000,
+      "area": 101.75,
+      "precioM2": 5601966,
       "administracion": null,
-      "barrio": "ALCÁZARES NORTE",
+      "barrio": "SAN FERNANDO OCCIDENTAL",
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 7,
-      "banos": 5,
-      "parqueaderos": 1,
+      "habitaciones": 5,
+      "banos": 2,
+      "parqueaderos": 0,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-alcazares-norte-bogota-3711909",
-      "titulo": "Casa en Alcázares Norte",
-      "id_domus": "3711909",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-san-fernando-occidental-bogota-3871538",
+      "titulo": "Casa en San Fernando Occidental",
+      "id_domus": "3871538",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
