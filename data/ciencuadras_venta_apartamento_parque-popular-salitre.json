@@ -5,74 +5,10 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 01:57",
+  "generado": "2026.DIC.20 22:07",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 980000000,
-      "area": 184.0,
-      "precioM2": 5326087,
-      "administracion": null,
-      "barrio": "LA PATRIA",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-la-patria-bogota-3890085",
-      "titulo": "Casa en La Patria",
-      "id_domus": "3890085",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PARQUE POPULAR SALITRE",
-      "zonaSlug": "parque-popular-salitre",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 1350000000,
-      "area": 261.0,
-      "precioM2": 5172414,
-      "administracion": null,
-      "barrio": "SAN FELIPE",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 6,
-      "banos": 4,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-san-felipe-bogota-3818038",
-      "titulo": "Casa en San Felipe",
-      "id_domus": "3818038",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PARQUE POPULAR SALITRE",
-      "zonaSlug": "parque-popular-salitre",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -255,6 +191,70 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-otros-bogota-3980118",
       "titulo": "Casa en Otros",
       "id_domus": "3980118",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PARQUE POPULAR SALITRE",
+      "zonaSlug": "parque-popular-salitre",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 430000000,
+      "area": 91.0,
+      "precioM2": 4725275,
+      "administracion": null,
+      "barrio": "POLO CLUB",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-polo-club-bogota-3920501",
+      "titulo": "Apartamento en Polo Club",
+      "id_domus": "3920501",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PARQUE POPULAR SALITRE",
+      "zonaSlug": "parque-popular-salitre",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Consultorio",
+      "precio": 255000000,
+      "area": 24.8,
+      "precioM2": 10282258,
+      "administracion": null,
+      "barrio": "LA CASTELLANA",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 0,
+      "banos": 1,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/consultorio-en-venta-en-la-castellana-bogota-3920495",
+      "titulo": "Consultorio en La Castellana",
+      "id_domus": "3920495",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -653,38 +653,6 @@
         "Venta"
       ],
       "tipo": "apartamento",
-      "tipoPortal": "Apartaestudio",
-      "precio": 320000000,
-      "area": 29.0,
-      "precioM2": 11034483,
-      "administracion": null,
-      "barrio": "EL ROSARIO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartaestudio-en-venta-en-el-rosario-bogota-3948445",
-      "titulo": "Apartaestudio en El Rosario",
-      "id_domus": "3948445",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "PARQUE POPULAR SALITRE",
-      "zonaSlug": "parque-popular-salitre",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-22",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
       "tipoPortal": "Apartamento",
       "precio": 450000000,
       "area": 178.0,
@@ -712,7 +680,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-23",
+      "id": "MI-22",
       "operacion": [
         "Venta"
       ],
@@ -744,7 +712,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-24",
+      "id": "MI-23",
       "operacion": [
         "Venta"
       ],
@@ -776,7 +744,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-25",
+      "id": "MI-24",
       "operacion": [
         "Venta"
       ],
@@ -808,7 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-26",
+      "id": "MI-25",
       "operacion": [
         "Venta"
       ],
@@ -840,7 +808,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-27",
+      "id": "MI-26",
       "operacion": [
         "Venta"
       ],
@@ -872,7 +840,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-28",
+      "id": "MI-27",
       "operacion": [
         "Venta"
       ],
@@ -895,6 +863,38 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-san-fernando-bogota-3980778",
       "titulo": "Casa en San Fernando",
       "id_domus": "3980778",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "PARQUE POPULAR SALITRE",
+      "zonaSlug": "parque-popular-salitre",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-28",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Casa",
+      "precio": 570000000,
+      "area": 101.75,
+      "precioM2": 5601966,
+      "administracion": null,
+      "barrio": "SAN FERNANDO OCCIDENTAL",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 5,
+      "banos": 2,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-san-fernando-occidental-bogota-3871538",
+      "titulo": "Casa en San Fernando Occidental",
+      "id_domus": "3871538",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
