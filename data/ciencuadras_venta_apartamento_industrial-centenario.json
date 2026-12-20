@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.09 07:28",
+  "generado": "2026.DIC.20 01:41",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 265000000,
+      "area": 31.0,
+      "precioM2": 8548387,
+      "administracion": null,
+      "barrio": "INDUSTRIAL CENTENARIO",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-industrial-centenario-bogota-3558138",
+      "titulo": "Apartamento en Industrial Centenario",
+      "id_domus": "3558138",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "INDUSTRIAL CENTENARIO",
+      "zonaSlug": "industrial-centenario",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -63,38 +95,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-industrial-centenario-bogota-3727450",
       "titulo": "Apartamento en Industrial Centenario",
       "id_domus": "3727450",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "INDUSTRIAL CENTENARIO",
-      "zonaSlug": "industrial-centenario",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 265000000,
-      "area": 31.0,
-      "precioM2": 8548387,
-      "administracion": null,
-      "barrio": "INDUSTRIAL CENTENARIO",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-industrial-centenario-bogota-3558138",
-      "titulo": "Apartamento en Industrial Centenario",
-      "id_domus": "3558138",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
