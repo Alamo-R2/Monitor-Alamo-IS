@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.19 20:39",
+  "generado": "2026.DIC.20 00:13",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1187600,
+      "area": 40.0,
+      "precioM2": 29690,
+      "administracion": 162400.0,
+      "barrio": "BOSA",
+      "upl": "Arborizadora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosa-bogota/194737150",
+      "titulo": "Apartamento en Arriendo en Bosa, Bogotá",
+      "id_domus": "194737150",
+      "fechaPublicacion": "2026-12-12",
+      "lat": 4.5970746,
+      "lon": -74.1608839,
+      "location_type": "exacta",
+      "zonaConsulta": "VILLA DEL RIO",
+      "zonaSlug": "villa-del-rio",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2026-12-10",
       "lat": 4.5971952,
       "lon": -74.1613237,
-      "location_type": "exacta",
-      "zonaConsulta": "VILLA DEL RIO",
-      "zonaSlug": "villa-del-rio",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1187600,
-      "area": 40.0,
-      "precioM2": 29690,
-      "administracion": 162400.0,
-      "barrio": "BOSA",
-      "upl": "Arborizadora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosa-bogota/194737150",
-      "titulo": "Apartamento en Arriendo en Bosa, Bogotá",
-      "id_domus": "194737150",
-      "fechaPublicacion": "2026-12-12",
-      "lat": 4.5970746,
-      "lon": -74.1608839,
       "location_type": "exacta",
       "zonaConsulta": "VILLA DEL RIO",
       "zonaSlug": "villa-del-rio",

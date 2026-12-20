@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 20,
+  "total": 18,
   "zona": "PARCELA EL PORVENIR",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.10 04:45",
+  "generado": "2026.DIC.20 00:13",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,70 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 180000000,
+      "area": 50.0,
+      "precioM2": 3600000,
+      "administracion": 95000.0,
+      "barrio": "PARCELA EL PORVENIR",
+      "upl": "Edén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-porvenir-bogota/194751020",
+      "titulo": "Apartamento en Venta en El porvenir, Bogotá",
+      "id_domus": "194751020",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.6349714,
+      "lon": -74.1896048,
+      "location_type": "exacta",
+      "zonaConsulta": "PARCELA EL PORVENIR",
+      "zonaSlug": "parcela-el-porvenir",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 154000000,
+      "area": 36.0,
+      "precioM2": 4277778,
+      "administracion": 61951.0,
+      "barrio": "PARCELA EL PORVENIR",
+      "upl": "Edén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-porvenir-bogota/194754999",
+      "titulo": "Apartamento en Venta en El porvenir, Bogotá",
+      "id_domus": "194754999",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.6385208,
+      "lon": -74.1857272,
+      "location_type": "exacta",
+      "zonaConsulta": "PARCELA EL PORVENIR",
+      "zonaSlug": "parcela-el-porvenir",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 147000000,
       "area": 37.0,
       "precioM2": 3972973,
@@ -72,39 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 160000000,
-      "area": 39.0,
-      "precioM2": 4102564,
-      "administracion": 95000.0,
-      "barrio": "PARCELA EL PORVENIR",
-      "upl": "Edén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosa-porvenir-bogota/194319393",
-      "titulo": "Apartamento en Venta en Bosa Porvenir, Bogotá",
-      "id_domus": "194319393",
-      "fechaPublicacion": "2026-09-25",
-      "lat": 4.6353589,
-      "lon": -74.1885055,
-      "location_type": "exacta",
-      "zonaConsulta": "PARCELA EL PORVENIR",
-      "zonaSlug": "parcela-el-porvenir",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -322,38 +354,6 @@
       "fechaPublicacion": "2026-10-22",
       "lat": 4.634901,
       "lon": -74.187906,
-      "location_type": "exacta",
-      "zonaConsulta": "PARCELA EL PORVENIR",
-      "zonaSlug": "parcela-el-porvenir",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 150000000,
-      "area": 40.0,
-      "precioM2": 3750000,
-      "administracion": 85000.0,
-      "barrio": "PARCELA EL PORVENIR",
-      "upl": "Edén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosa-porvenir-bogota/194422907",
-      "titulo": "Apartamento en Venta en Bosa Porvenir, Bogotá",
-      "id_domus": "194422907",
-      "fechaPublicacion": "2026-10-19",
-      "lat": 4.6381826,
-      "lon": -74.1863352,
       "location_type": "exacta",
       "zonaConsulta": "PARCELA EL PORVENIR",
       "zonaSlug": "parcela-el-porvenir",
@@ -558,38 +558,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 195000000,
-      "area": 51.0,
-      "precioM2": 3823529,
-      "administracion": 80000.0,
-      "barrio": "PARCELA EL PORVENIR",
-      "upl": "Edén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-parcela-el-porvenir-bogota/193919120",
-      "titulo": "Apartamento en Venta en Parcela el porvenir, Bogotá",
-      "id_domus": "193919120",
-      "fechaPublicacion": "2026-06-25",
-      "lat": 4.6362474,
-      "lon": -74.1895017,
-      "location_type": "exacta",
-      "zonaConsulta": "PARCELA EL PORVENIR",
-      "zonaSlug": "parcela-el-porvenir",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-19",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 160000000,
       "area": 42.0,
       "precioM2": 3809524,
@@ -610,38 +578,6 @@
       "fechaPublicacion": "2024-05-06",
       "lat": 4.6437383,
       "lon": -74.1881009,
-      "location_type": "exacta",
-      "zonaConsulta": "PARCELA EL PORVENIR",
-      "zonaSlug": "parcela-el-porvenir",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 160000000,
-      "area": 39.0,
-      "precioM2": 4102564,
-      "administracion": 98000.0,
-      "barrio": "PARCELA EL PORVENIR",
-      "upl": "Edén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bogota/194630214",
-      "titulo": "Apartamento en Venta en Bogotá",
-      "id_domus": "194630214",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6403949,
-      "lon": -74.1874187,
       "location_type": "exacta",
       "zonaConsulta": "PARCELA EL PORVENIR",
       "zonaSlug": "parcela-el-porvenir",

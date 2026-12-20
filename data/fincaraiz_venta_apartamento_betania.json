@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "zona": "BETANIA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.16 15:41",
+  "generado": "2026.DIC.20 00:13",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -137,6 +137,38 @@
     },
     {
       "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 185000000,
+      "area": 47.0,
+      "precioM2": 3936170,
+      "administracion": 127000.0,
+      "barrio": "BETANIA",
+      "upl": "Edén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-betania-bogota/194760246",
+      "titulo": "Apartamento en Venta en Betania, Bogotá",
+      "id_domus": "194760246",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.6246966,
+      "lon": -74.1779906,
+      "location_type": "exacta",
+      "zonaConsulta": "BETANIA",
+      "zonaSlug": "betania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
