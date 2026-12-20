@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.16 23:37",
+  "generado": "2026.DIC.20 20:50",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -14,26 +14,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 6470000,
-      "area": 82.0,
-      "precioM2": 78902,
-      "administracion": null,
-      "barrio": "EL REFUGIO",
+      "precio": 20000000,
+      "area": 364.0,
+      "precioM2": 54945,
+      "administracion": 4200000.0,
+      "barrio": "LOS ROSALES",
       "upl": "Chapinero",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": 5,
+      "habitaciones": 4,
+      "banos": 4,
+      "parqueaderos": 5,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-bogota/194754166",
-      "titulo": "Apartamento en Arriendo en El refugio, Bogotá",
-      "id_domus": "194754166",
-      "fechaPublicacion": "2026-12-16",
-      "lat": 4.6666494709329,
-      "lon": -74.043319377308,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/194566683",
+      "titulo": "Apartamento en Arriendo en Los rosales, Bogotá",
+      "id_domus": "194566683",
+      "fechaPublicacion": "2026-11-16",
+      "lat": 4.6578163,
+      "lon": -74.0473738,
       "location_type": "exacta",
       "zonaConsulta": "EL BAGAZAL",
       "zonaSlug": "el-bagazal",
@@ -41,38 +41,6 @@
     },
     {
       "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 11000000,
-      "area": 142.0,
-      "precioM2": 77465,
-      "administracion": null,
-      "barrio": "BELLAVISTA",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 3,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bellavista-bogota/194102000",
-      "titulo": "Apartamento en Arriendo en Bellavista, Bogotá",
-      "id_domus": "194102000",
-      "fechaPublicacion": "2026-08-11",
-      "lat": 4.6508418871592,
-      "lon": -74.048363901766,
-      "location_type": "exacta",
-      "zonaConsulta": "EL BAGAZAL",
-      "zonaSlug": "el-bagazal",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -258,6 +226,38 @@
       "fechaPublicacion": "2026-08-26",
       "lat": 4.6666747848475,
       "lon": -74.043299433609,
+      "location_type": "exacta",
+      "zonaConsulta": "EL BAGAZAL",
+      "zonaSlug": "el-bagazal",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 6470000,
+      "area": 82.0,
+      "precioM2": 78902,
+      "administracion": null,
+      "barrio": "EL REFUGIO",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-bogota/194754166",
+      "titulo": "Apartamento en Arriendo en El refugio, Bogotá",
+      "id_domus": "194754166",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.6666494709329,
+      "lon": -74.043319377308,
       "location_type": "exacta",
       "zonaConsulta": "EL BAGAZAL",
       "zonaSlug": "el-bagazal",
@@ -526,6 +526,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 11000000,
+      "area": 142.0,
+      "precioM2": 77465,
+      "administracion": null,
+      "barrio": "BELLAVISTA",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 3,
+      "parqueaderos": 2,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bellavista-bogota/194102000",
+      "titulo": "Apartamento en Arriendo en Bellavista, Bogotá",
+      "id_domus": "194102000",
+      "fechaPublicacion": "2026-08-11",
+      "lat": 4.6508418871592,
+      "lon": -74.048363901766,
+      "location_type": "exacta",
+      "zonaConsulta": "EL BAGAZAL",
+      "zonaSlug": "el-bagazal",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-18",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 9500000,
       "area": 142.0,
       "precioM2": 66901,
@@ -552,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -616,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
@@ -642,38 +674,6 @@
       "fechaPublicacion": "2026-01-28",
       "lat": 4.6554965,
       "lon": -74.0483466,
-      "location_type": "exacta",
-      "zonaConsulta": "EL BAGAZAL",
-      "zonaSlug": "el-bagazal",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 8950000,
-      "area": 178.0,
-      "precioM2": 50281,
-      "administracion": 1662000.0,
-      "barrio": "LOS ROSALES",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-rosales-bogota/10954599",
-      "titulo": "Apartamento en arriendo en Los rosales, Bogotá",
-      "id_domus": "10954599",
-      "fechaPublicacion": "2024-06-05",
-      "lat": 4.6567402,
-      "lon": -74.0474699,
       "location_type": "exacta",
       "zonaConsulta": "EL BAGAZAL",
       "zonaSlug": "el-bagazal",

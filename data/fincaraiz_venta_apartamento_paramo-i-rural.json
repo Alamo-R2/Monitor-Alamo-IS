@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.16 23:37",
+  "generado": "2026.DIC.20 20:50",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 7500000000,
+      "area": 500.0,
+      "precioM2": 15000000,
+      "administracion": 5364000.0,
+      "barrio": "PARAMO I RURAL",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 5,
+      "parqueaderos": 4.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chico-alto-bogota/194138745",
+      "titulo": "Apartamento en Venta en Chicó Alto, Bogotá",
+      "id_domus": "194138745",
+      "fechaPublicacion": "2026-08-20",
+      "lat": 4.6704871,
+      "lon": -74.039804,
+      "location_type": "exacta",
+      "zonaConsulta": "PARAMO I RURAL",
+      "zonaSlug": "paramo-i-rural",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2026-10-30",
       "lat": 4.670819986924,
       "lon": -74.039809999075,
-      "location_type": "exacta",
-      "zonaConsulta": "PARAMO I RURAL",
-      "zonaSlug": "paramo-i-rural",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 7500000000,
-      "area": 500.0,
-      "precioM2": 15000000,
-      "administracion": 5364000.0,
-      "barrio": "EL CHICO",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 4.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-chico-bogota/194059163",
-      "titulo": "Apartamento en Venta en El chico, Bogotá",
-      "id_domus": "194059163",
-      "fechaPublicacion": "2026-07-31",
-      "lat": 4.670456341091,
-      "lon": -74.039845358567,
       "location_type": "exacta",
       "zonaConsulta": "PARAMO I RURAL",
       "zonaSlug": "paramo-i-rural",
@@ -430,38 +430,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 7500000000,
-      "area": 500.0,
-      "precioM2": 15000000,
-      "administracion": 5364000.0,
-      "barrio": "PARAMO I RURAL",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 5,
-      "parqueaderos": 4.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chico-alto-bogota/194138745",
-      "titulo": "Apartamento en Venta en Chicó Alto, Bogotá",
-      "id_domus": "194138745",
-      "fechaPublicacion": "2026-08-20",
-      "lat": 4.6704871,
-      "lon": -74.039804,
-      "location_type": "exacta",
-      "zonaConsulta": "PARAMO I RURAL",
-      "zonaSlug": "paramo-i-rural",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-15",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 1680000000,
       "area": 254.0,
       "precioM2": 6614173,
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +642,38 @@
       "fechaPublicacion": "2024-09-26",
       "lat": 4.670819986924,
       "lon": -74.039809999075,
+      "location_type": "exacta",
+      "zonaConsulta": "PARAMO I RURAL",
+      "zonaSlug": "paramo-i-rural",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 7500000000,
+      "area": 500.0,
+      "precioM2": 15000000,
+      "administracion": null,
+      "barrio": "PARAMO I RURAL",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 4.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chico-bogota/194573928",
+      "titulo": "Apartamento en Venta en Chico, Bogotá",
+      "id_domus": "194573928",
+      "fechaPublicacion": "2026-11-18",
+      "lat": 4.670456341091,
+      "lon": -74.039845358567,
       "location_type": "exacta",
       "zonaConsulta": "PARAMO I RURAL",
       "zonaSlug": "paramo-i-rural",

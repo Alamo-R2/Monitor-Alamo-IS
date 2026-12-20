@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.16 23:37",
+  "generado": "2026.DIC.20 20:50",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1900000000,
+      "area": 271.0,
+      "precioM2": 7011070,
+      "administracion": 1610100,
+      "barrio": "LOS ROSALES",
+      "upl": "Chapinero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-los-rosales-bogota/6266832",
+      "titulo": "Apartamento en venta en Los rosales, Bogotá",
+      "id_domus": "6266832",
+      "fechaPublicacion": "2021-04-17",
+      "lat": 4.64979696273804,
+      "lon": -74.0485153198242,
+      "location_type": "exacta",
+      "zonaConsulta": "INGEMAR ORIENTAL RURAL",
+      "zonaSlug": "ingemar-oriental-rural",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-05-07",
       "lat": 4.624335,
       "lon": -74.038226716823,
-      "location_type": "exacta",
-      "zonaConsulta": "INGEMAR ORIENTAL RURAL",
-      "zonaSlug": "ingemar-oriental-rural",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1900000000,
-      "area": 271.0,
-      "precioM2": 7011070,
-      "administracion": 1610100,
-      "barrio": "LOS ROSALES",
-      "upl": "Chapinero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-los-rosales-bogota/6266832",
-      "titulo": "Apartamento en venta en Los rosales, Bogotá",
-      "id_domus": "6266832",
-      "fechaPublicacion": "2021-04-17",
-      "lat": 4.64979696273804,
-      "lon": -74.0485153198242,
       "location_type": "exacta",
       "zonaConsulta": "INGEMAR ORIENTAL RURAL",
       "zonaSlug": "ingemar-oriental-rural",
