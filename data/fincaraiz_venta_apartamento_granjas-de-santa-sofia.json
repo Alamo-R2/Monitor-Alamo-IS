@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 10:52",
+  "generado": "2026.DIC.21 19:35",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,38 +46,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 200000000,
-      "area": 50.0,
-      "precioM2": 4000000,
-      "administracion": null,
-      "barrio": "GRANJAS DE SANTA SOFIA",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-granjas-de-santa-sofia-bogota/193542943",
-      "titulo": "Apartamento en Venta en Granjas de santa sofia, Bogotá",
-      "id_domus": "193542943",
-      "fechaPublicacion": "2026-03-19",
-      "lat": 4.570011340347,
-      "lon": -74.112633231148,
-      "location_type": "exacta",
-      "zonaConsulta": "GRANJAS DE SANTA SOFIA",
-      "zonaSlug": "granjas-de-santa-sofia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 215000000,
       "area": 50.0,
       "precioM2": 4300000,
@@ -104,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -162,6 +130,38 @@
       "fechaPublicacion": "2026-03-02",
       "lat": 4.5708011,
       "lon": -74.1125186,
+      "location_type": "exacta",
+      "zonaConsulta": "GRANJAS DE SANTA SOFIA",
+      "zonaSlug": "granjas-de-santa-sofia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 200000000,
+      "area": 50.0,
+      "precioM2": 4000000,
+      "administracion": null,
+      "barrio": "GRANJAS DE SANTA SOFIA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-granjas-de-santa-sofia-bogota/193542943",
+      "titulo": "Apartamento en Venta en Granjas de santa sofia, Bogotá",
+      "id_domus": "193542943",
+      "fechaPublicacion": "2026-03-19",
+      "lat": 4.570011340347,
+      "lon": -74.112633231148,
       "location_type": "exacta",
       "zonaConsulta": "GRANJAS DE SANTA SOFIA",
       "zonaSlug": "granjas-de-santa-sofia",

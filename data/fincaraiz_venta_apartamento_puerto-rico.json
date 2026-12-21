@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "zona": "PUERTO RICO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.12 06:49",
+  "generado": "2026.DIC.21 19:35",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 295000000,
+      "area": 68.0,
+      "precioM2": 4338235,
+      "administracion": null,
+      "barrio": "PUERTO RICO",
+      "upl": "Rafael Uribe",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerto-rico-bogota/194240867",
+      "titulo": "Apartamento en Venta en Puerto rico, Bogotá",
+      "id_domus": "194240867",
+      "fechaPublicacion": "2026-09-11",
+      "lat": 4.558559500527,
+      "lon": -74.111022369279,
+      "location_type": "exacta",
+      "zonaConsulta": "PUERTO RICO",
+      "zonaSlug": "puerto-rico",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -162,70 +194,6 @@
       "fechaPublicacion": "2026-01-20",
       "lat": 4.5591662733997,
       "lon": -74.109700058347,
-      "location_type": "exacta",
-      "zonaConsulta": "PUERTO RICO",
-      "zonaSlug": "puerto-rico",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 170000000,
-      "area": 57.0,
-      "precioM2": 2982456,
-      "administracion": null,
-      "barrio": "PUERTO RICO",
-      "upl": "Rafael Uribe",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-providencia-bogota/194633421",
-      "titulo": "Apartamento en Venta en La providencia, Bogotá",
-      "id_domus": "194633421",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.5611389,
-      "lon": -74.111317,
-      "location_type": "exacta",
-      "zonaConsulta": "PUERTO RICO",
-      "zonaSlug": "puerto-rico",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 295000000,
-      "area": 68.0,
-      "precioM2": 4338235,
-      "administracion": null,
-      "barrio": "PUERTO RICO",
-      "upl": "Rafael Uribe",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerto-rico-bogota/194240867",
-      "titulo": "Apartamento en Venta en Puerto rico, Bogotá",
-      "id_domus": "194240867",
-      "fechaPublicacion": "2026-09-11",
-      "lat": 4.558559500527,
-      "lon": -74.111022369279,
       "location_type": "exacta",
       "zonaConsulta": "PUERTO RICO",
       "zonaSlug": "puerto-rico",
