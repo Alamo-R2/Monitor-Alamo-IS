@@ -5,10 +5,106 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.14 09:44",
+  "generado": "2026.DIC.22 20:04",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 460000000,
+      "area": 100.0,
+      "precioM2": 4600000,
+      "administracion": 100000.0,
+      "barrio": "MODELIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 3,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194752588",
+      "titulo": "Apartamento en Venta en Modelia, Bogotá",
+      "id_domus": "194752588",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.6696008731633,
+      "lon": -74.128049202866,
+      "location_type": "exacta",
+      "zonaConsulta": "CAPELLANIA",
+      "zonaSlug": "capellania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 560000000,
+      "area": 130.0,
+      "precioM2": 4307692,
+      "administracion": 100000.0,
+      "barrio": "MODELIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194752057",
+      "titulo": "Apartamento en Venta en Modelia, Bogotá",
+      "id_domus": "194752057",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.6693576022739,
+      "lon": -74.128245004124,
+      "location_type": "exacta",
+      "zonaConsulta": "CAPELLANIA",
+      "zonaSlug": "capellania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1100000000,
+      "area": 126.0,
+      "precioM2": 8730159,
+      "administracion": null,
+      "barrio": "CAPELLANIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194663102",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194663102",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6595391,
+      "lon": -74.1226348,
+      "location_type": "exacta",
+      "zonaConsulta": "CAPELLANIA",
+      "zonaSlug": "capellania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +136,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 665000000,
+      "area": 72.0,
+      "precioM2": 9236111,
+      "administracion": 350000.0,
+      "barrio": "CAPELLANIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-felicidad-bogota/194663069",
+      "titulo": "Apartamento en Venta en La felicidad, Bogotá",
+      "id_domus": "194663069",
+      "fechaPublicacion": "2026-11-25",
+      "lat": 4.6594368,
+      "lon": -74.1223373,
+      "location_type": "exacta",
+      "zonaConsulta": "CAPELLANIA",
+      "zonaSlug": "capellania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -232,47 +360,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 850000000,
-      "area": 88.0,
-      "precioM2": 9659091,
-      "administracion": null,
-      "barrio": "CAPELLANIA",
-      "upl": "Salitre",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 1.0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194533432",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194533432",
-      "fechaPublicacion": "2026-11-10",
-      "lat": 4.6595098,
-      "lon": -74.1226707,
-      "location_type": "exacta",
-      "zonaConsulta": "CAPELLANIA",
-      "zonaSlug": "capellania",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 457000000,
+      "precio": 458000000,
       "area": 72.0,
-      "precioM2": 6347222,
+      "precioM2": 6361111,
       "administracion": 332400.0,
       "barrio": "MODELIA",
       "upl": "Salitre",
@@ -296,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -328,16 +424,16 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 620000000,
+      "precio": 460000000,
       "area": 68.0,
-      "precioM2": 9117647,
-      "administracion": 340000.0,
+      "precioM2": 6764706,
+      "administracion": 431000.0,
       "barrio": "CAPELLANIA",
       "upl": "Salitre",
       "ciudad": "Bogotá",
@@ -348,51 +444,19 @@
       "estrato": 4.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-felicidad-bogota/194631505",
-      "titulo": "Apartamento en Venta en La felicidad, Bogotá",
-      "id_domus": "194631505",
-      "fechaPublicacion": "2026-11-19",
-      "lat": 4.6595098,
-      "lon": -74.1226707,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194710963",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194710963",
+      "fechaPublicacion": "2026-12-04",
+      "lat": 4.67112,
+      "lon": -74.133559,
       "location_type": "exacta",
       "zonaConsulta": "CAPELLANIA",
       "zonaSlug": "capellania",
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 765000000,
-      "area": 100.0,
-      "precioM2": 7650000,
-      "administracion": null,
-      "barrio": "CAPELLANIA",
-      "upl": "Salitre",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-felicidad-bogota/194729128",
-      "titulo": "Apartamento en Venta en La felicidad, Bogotá",
-      "id_domus": "194729128",
-      "fechaPublicacion": "2026-12-10",
-      "lat": 4.6582073,
-      "lon": -74.121289,
-      "location_type": "exacta",
-      "zonaConsulta": "CAPELLANIA",
-      "zonaSlug": "capellania",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -456,39 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 515000000,
-      "area": 77.0,
-      "precioM2": 6688312,
-      "administracion": 362000.0,
-      "barrio": "MODELIA",
-      "upl": "Salitre",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194360329",
-      "titulo": "Apartamento en Venta en Modelia, Bogotá",
-      "id_domus": "194360329",
-      "fechaPublicacion": "2026-10-05",
-      "lat": 4.6710621,
-      "lon": -74.1269187,
-      "location_type": "exacta",
-      "zonaConsulta": "CAPELLANIA",
-      "zonaSlug": "capellania",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +584,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 550000000,
+      "area": 70.0,
+      "precioM2": 7857143,
+      "administracion": 220000.0,
+      "barrio": "CAPELLANIA",
+      "upl": "Salitre",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194055041",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194055041",
+      "fechaPublicacion": "2026-07-30",
+      "lat": 4.6640693,
+      "lon": -74.1235511,
+      "location_type": "exacta",
+      "zonaConsulta": "CAPELLANIA",
+      "zonaSlug": "capellania",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],
@@ -610,70 +674,6 @@
       "fechaPublicacion": "2026-11-29",
       "lat": 4.6682601,
       "lon": -74.1339058,
-      "location_type": "exacta",
-      "zonaConsulta": "CAPELLANIA",
-      "zonaSlug": "capellania",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 540000000,
-      "area": 86.0,
-      "precioM2": 6279070,
-      "administracion": 440000.0,
-      "barrio": "MODELIA",
-      "upl": "Salitre",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194416219",
-      "titulo": "Apartamento en Venta en Modelia, Bogotá",
-      "id_domus": "194416219",
-      "fechaPublicacion": "2026-10-16",
-      "lat": 4.672424,
-      "lon": -74.1283176,
-      "location_type": "exacta",
-      "zonaConsulta": "CAPELLANIA",
-      "zonaSlug": "capellania",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-21",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 300000000,
-      "area": 50.0,
-      "precioM2": 6000000,
-      "administracion": 180000.0,
-      "barrio": "LA ESPERANZA",
-      "upl": "Salitre",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-esperanza-bogota/194197710",
-      "titulo": "Apartamento en Venta en La esperanza, Bogotá",
-      "id_domus": "194197710",
-      "fechaPublicacion": "2026-09-02",
-      "lat": 4.6607269,
-      "lon": -74.1231585,
       "location_type": "exacta",
       "zonaConsulta": "CAPELLANIA",
       "zonaSlug": "capellania",

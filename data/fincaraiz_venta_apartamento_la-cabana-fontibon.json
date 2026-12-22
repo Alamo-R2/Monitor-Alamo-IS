@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 7,
+  "total": 9,
   "zona": "LA CABANA FONTIBON",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.14 09:44",
+  "generado": "2026.DIC.22 20:04",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -110,6 +110,70 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 205000000,
+      "area": 56.0,
+      "precioM2": 3660714,
+      "administracion": 350000.0,
+      "barrio": "LA CABANA FONTIBON",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-valle-del-lili-bogota/194749100",
+      "titulo": "Apartamento en Venta en Valle del Lili, Bogotá",
+      "id_domus": "194749100",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.6824348,
+      "lon": -74.1358551,
+      "location_type": "exacta",
+      "zonaConsulta": "LA CABANA FONTIBON",
+      "zonaSlug": "la-cabana-fontibon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 464000000,
+      "area": 62.0,
+      "precioM2": 7483871,
+      "administracion": 295000.0,
+      "barrio": "LA CABANA FONTIBON",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-hayuelos-bogota/194764077",
+      "titulo": "Apartamento en Venta en Hayuelos, Bogotá",
+      "id_domus": "194764077",
+      "fechaPublicacion": "2026-12-18",
+      "lat": 4.6800274,
+      "lon": -74.1400331,
+      "location_type": "exacta",
+      "zonaConsulta": "LA CABANA FONTIBON",
+      "zonaSlug": "la-cabana-fontibon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 320000000,
       "area": 74.0,
       "precioM2": 4324324,
@@ -136,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],

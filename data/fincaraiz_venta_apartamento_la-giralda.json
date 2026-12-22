@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 17,
+  "total": 18,
   "zona": "LA GIRALDA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.14 09:44",
+  "generado": "2026.DIC.22 20:04",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -430,6 +430,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 464000000,
+      "area": 62.0,
+      "precioM2": 7483871,
+      "administracion": 295000.0,
+      "barrio": "LA GIRALDA",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-hayuelos-bogota/194764077",
+      "titulo": "Apartamento en Venta en Hayuelos, Bogotá",
+      "id_domus": "194764077",
+      "fechaPublicacion": "2026-12-18",
+      "lat": 4.6800274,
+      "lon": -74.1400331,
+      "location_type": "exacta",
+      "zonaConsulta": "LA GIRALDA",
+      "zonaSlug": "la-giralda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 320000000,
       "area": 74.0,
       "precioM2": 4324324,
@@ -456,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
