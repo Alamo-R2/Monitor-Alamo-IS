@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.21 00:49",
+  "generado": "2026.DIC.22 12:14",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 132000000,
+      "area": 42.0,
+      "precioM2": 3142857,
+      "administracion": 156771.0,
+      "barrio": "GRAN YOMASA",
+      "upl": "Cerros Orientales",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gran-yomasa-bogota/194704488",
+      "titulo": "Apartamento en Venta en Gran yomasa, Bogotá",
+      "id_domus": "194704488",
+      "fechaPublicacion": "2026-12-03",
+      "lat": 4.4989549,
+      "lon": -74.090853,
+      "location_type": "exacta",
+      "zonaConsulta": "VILLA DIANA",
+      "zonaSlug": "villa-diana",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-01-20",
       "lat": 4.4996511,
       "lon": -74.0898432,
-      "location_type": "exacta",
-      "zonaConsulta": "VILLA DIANA",
-      "zonaSlug": "villa-diana",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 132000000,
-      "area": 42.0,
-      "precioM2": 3142857,
-      "administracion": 156771.0,
-      "barrio": "GRAN YOMASA",
-      "upl": "Cerros Orientales",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gran-yomasa-bogota/194704488",
-      "titulo": "Apartamento en Venta en Gran yomasa, Bogotá",
-      "id_domus": "194704488",
-      "fechaPublicacion": "2026-12-03",
-      "lat": 4.4989549,
-      "lon": -74.090853,
       "location_type": "exacta",
       "zonaConsulta": "VILLA DIANA",
       "zonaSlug": "villa-diana",
