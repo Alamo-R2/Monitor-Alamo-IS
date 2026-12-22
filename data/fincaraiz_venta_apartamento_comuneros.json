@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 15,
+  "total": 16,
   "zona": "COMUNEROS",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 01:03",
+  "generado": "2026.DIC.22 02:55",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -366,6 +366,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 220000000,
+      "area": 27.0,
+      "precioM2": 8148148,
+      "administracion": 165800.0,
+      "barrio": "COMUNEROS",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-comuneros-bogota/194528818",
+      "titulo": "Apartamento en Venta en Comuneros, Bogotá",
+      "id_domus": "194528818",
+      "fechaPublicacion": "2026-11-10",
+      "lat": 4.6090448,
+      "lon": -74.1045122,
+      "location_type": "exacta",
+      "zonaConsulta": "COMUNEROS",
+      "zonaSlug": "comuneros",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-13",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 400000000,
       "area": 108.0,
       "precioM2": 3703704,
@@ -392,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
