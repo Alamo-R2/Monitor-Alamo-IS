@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.21 00:49",
+  "generado": "2026.DIC.23 01:51",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 270000000,
+      "area": 50.0,
+      "precioM2": 5400000,
+      "administracion": null,
+      "barrio": "USAQUEN",
+      "upl": "Cerros Orientales",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usaquen-bogota/194689575",
+      "titulo": "Apartamento en Venta en Usaquen, Bogotá",
+      "id_domus": "194689575",
+      "fechaPublicacion": "2026-12-01",
+      "lat": 4.761669,
+      "lon": -74.0263329,
+      "location_type": "exacta",
+      "zonaConsulta": "HORIZONTES NORTE",
+      "zonaSlug": "horizontes-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -34,38 +66,6 @@
       "fechaPublicacion": "2026-06-26",
       "lat": 4.763900518773,
       "lon": -74.025279886101,
-      "location_type": "exacta",
-      "zonaConsulta": "HORIZONTES NORTE",
-      "zonaSlug": "horizontes-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 240000000,
-      "area": 50.0,
-      "precioM2": 4800000,
-      "administracion": 149000.0,
-      "barrio": "HORIZONTES NORTE",
-      "upl": "Cerros Orientales",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-horizontes-norte-bogota/193358023",
-      "titulo": "Apartamento en Venta en Horizontes norte, Bogotá",
-      "id_domus": "193358023",
-      "fechaPublicacion": "2026-02-04",
-      "lat": 4.7624333,
-      "lon": -74.025347,
       "location_type": "exacta",
       "zonaConsulta": "HORIZONTES NORTE",
       "zonaSlug": "horizontes-norte",
@@ -142,38 +142,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 270000000,
-      "area": 50.0,
-      "precioM2": 5400000,
-      "administracion": null,
-      "barrio": "USAQUEN",
-      "upl": "Cerros Orientales",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-usaquen-bogota/194689575",
-      "titulo": "Apartamento en Venta en Usaquen, Bogotá",
-      "id_domus": "194689575",
-      "fechaPublicacion": "2026-12-01",
-      "lat": 4.761669,
-      "lon": -74.0263329,
-      "location_type": "exacta",
-      "zonaConsulta": "HORIZONTES NORTE",
-      "zonaSlug": "horizontes-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 169000000,
       "area": 19.0,
       "precioM2": 8894737,
@@ -200,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -514,6 +482,38 @@
       "fechaPublicacion": "2026-10-13",
       "lat": 4.7619365,
       "lon": -74.027374,
+      "location_type": "exacta",
+      "zonaConsulta": "HORIZONTES NORTE",
+      "zonaSlug": "horizontes-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 240000000,
+      "area": 50.0,
+      "precioM2": 4800000,
+      "administracion": 149000.0,
+      "barrio": "HORIZONTES NORTE",
+      "upl": "Cerros Orientales",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-horizontes-norte-bogota/193358023",
+      "titulo": "Apartamento en Venta en Horizontes norte, Bogotá",
+      "id_domus": "193358023",
+      "fechaPublicacion": "2026-02-04",
+      "lat": 4.7624333,
+      "lon": -74.025347,
       "location_type": "exacta",
       "zonaConsulta": "HORIZONTES NORTE",
       "zonaSlug": "horizontes-norte",

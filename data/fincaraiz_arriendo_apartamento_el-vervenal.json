@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 18,
+  "total": 19,
   "zona": "EL VERVENAL",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 21:35",
+  "generado": "2026.DIC.23 01:51",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,26 +46,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1800000,
-      "area": 40.0,
-      "precioM2": 45000,
+      "precio": 1400000,
+      "area": 34.0,
+      "precioM2": 41176,
       "administracion": null,
-      "barrio": "SAN JOSE DE BAVARIA",
+      "barrio": "USAQUEN",
       "upl": "Britalia",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 2,
       "banos": 1,
       "parqueaderos": null,
-      "estrato": 4,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-jose-de-bavaria-bogota/194718787",
-      "titulo": "Apartamento en Arriendo en San jose de bavaria, Bogotá",
-      "id_domus": "194718787",
-      "fechaPublicacion": "2026-12-07",
-      "lat": 4.760249253303,
-      "lon": -74.038098650215,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-usaquen-bogota/194761558",
+      "titulo": "Apartamento en Arriendo en Usaquen, Bogotá",
+      "id_domus": "194761558",
+      "fechaPublicacion": "2026-12-18",
+      "lat": 4.7595304,
+      "lon": -74.039617,
       "location_type": "exacta",
       "zonaConsulta": "EL VERVENAL",
       "zonaSlug": "el-vervenal",
@@ -174,70 +174,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 55.0,
-      "precioM2": 25455,
-      "administracion": null,
-      "barrio": "VERBENAL SAN ANTONIO",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-verbenal-san-antonio-bogota/194696901",
-      "titulo": "Apartamento en Arriendo en Verbenal san antonio, Bogotá",
-      "id_domus": "194696901",
-      "fechaPublicacion": "2026-12-02",
-      "lat": 4.761286077444,
-      "lon": -74.033150577002,
-      "location_type": "exacta",
-      "zonaConsulta": "EL VERVENAL",
-      "zonaSlug": "el-vervenal",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2200000,
-      "area": 75.0,
-      "precioM2": 29333,
-      "administracion": null,
-      "barrio": "TIBABITA",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tibabita-bogota/194648720",
-      "titulo": "Apartamento en Arriendo en Tibabita, Bogotá",
-      "id_domus": "194648720",
-      "fechaPublicacion": "2026-11-23",
-      "lat": 4.7682208,
-      "lon": -74.0331803,
-      "location_type": "exacta",
-      "zonaConsulta": "EL VERVENAL",
-      "zonaSlug": "el-vervenal",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 1500000,
       "area": 37.0,
       "precioM2": 40541,
@@ -264,7 +200,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2100000,
+      "area": 67.0,
+      "precioM2": 31343,
+      "administracion": null,
+      "barrio": "TIBABITA",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tibabita-bogota/194768733",
+      "titulo": "Apartamento en Arriendo en Tibabita, Bogotá",
+      "id_domus": "194768733",
+      "fechaPublicacion": "2026-12-21",
+      "lat": 4.7680921184765,
+      "lon": -74.032485195909,
+      "location_type": "exacta",
+      "zonaConsulta": "EL VERVENAL",
+      "zonaSlug": "el-vervenal",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -296,39 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1200000,
-      "area": 41.0,
-      "precioM2": 29268,
-      "administracion": null,
-      "barrio": "USAQUEN",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-usaquen-bogota/194706640",
-      "titulo": "Apartamento en Arriendo en Usaquen, Bogotá",
-      "id_domus": "194706640",
-      "fechaPublicacion": "2026-12-04",
-      "lat": 4.7640658,
-      "lon": -74.0380135,
-      "location_type": "exacta",
-      "zonaConsulta": "EL VERVENAL",
-      "zonaSlug": "el-vervenal",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +456,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-15",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1650000,
+      "area": 60.0,
+      "precioM2": 27500,
+      "administracion": null,
+      "barrio": "VERBENAL SAN ANTONIO",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-verbenal-san-antonio-bogota/194766589",
+      "titulo": "Apartamento en Arriendo en Verbenal san antonio, Bogotá",
+      "id_domus": "194766589",
+      "fechaPublicacion": "2026-12-19",
+      "lat": 4.7642325,
+      "lon": -74.0355781,
+      "location_type": "exacta",
+      "zonaConsulta": "EL VERVENAL",
+      "zonaSlug": "el-vervenal",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -578,6 +546,70 @@
       "fechaPublicacion": "2026-11-20",
       "lat": 4.7641797,
       "lon": -74.0338882,
+      "location_type": "exacta",
+      "zonaConsulta": "EL VERVENAL",
+      "zonaSlug": "el-vervenal",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-18",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1400000,
+      "area": 55.0,
+      "precioM2": 25455,
+      "administracion": null,
+      "barrio": "VERBENAL SAN ANTONIO",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-verbenal-san-antonio-bogota/194696901",
+      "titulo": "Apartamento en Arriendo en Verbenal san antonio, Bogotá",
+      "id_domus": "194696901",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.761286077444,
+      "lon": -74.033150577002,
+      "location_type": "exacta",
+      "zonaConsulta": "EL VERVENAL",
+      "zonaSlug": "el-vervenal",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1396400,
+      "area": 37.0,
+      "precioM2": 37741,
+      "administracion": 203600.0,
+      "barrio": "USAQUEN",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-usaquen-bogota/194761798",
+      "titulo": "Apartamento en Arriendo en Usaquen, Bogotá",
+      "id_domus": "194761798",
+      "fechaPublicacion": "2026-12-18",
+      "lat": 4.7639842,
+      "lon": -74.0322676,
       "location_type": "exacta",
       "zonaConsulta": "EL VERVENAL",
       "zonaSlug": "el-vervenal",

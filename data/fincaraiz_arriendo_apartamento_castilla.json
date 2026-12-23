@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 20,
+  "total": 21,
   "zona": "CASTILLA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.15 07:09",
+  "generado": "2026.DIC.23 01:51",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 36.0,
-      "precioM2": 38889,
-      "administracion": null,
-      "barrio": "CASTILLA",
-      "upl": "Tintal",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194743954",
-      "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
-      "id_domus": "194743954",
-      "fechaPublicacion": "2026-12-14",
-      "lat": 4.6451858,
-      "lon": -74.1403707,
-      "location_type": "exacta",
-      "zonaConsulta": "CASTILLA",
-      "zonaSlug": "castilla",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -72,6 +40,38 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-2",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1150000,
+      "area": 50.0,
+      "precioM2": 23000,
+      "administracion": 200000.0,
+      "barrio": "CASTILLA",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194551722",
+      "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
+      "id_domus": "194551722",
+      "fechaPublicacion": "2026-11-12",
+      "lat": 4.641208,
+      "lon": -74.1525536,
+      "location_type": "exacta",
+      "zonaConsulta": "CASTILLA",
+      "zonaSlug": "castilla",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-3",
       "operacion": [
         "Arriendo"
@@ -86,7 +86,7 @@
       "upl": "Tintal",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
+      "habitaciones": 1,
       "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
@@ -264,71 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1600000,
-      "area": 68.0,
-      "precioM2": 23529,
-      "administracion": null,
-      "barrio": "CASTILLA",
-      "upl": "Tintal",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-plaza-de-las-americas-bogota/194436707",
-      "titulo": "Apartamento en Arriendo en Plaza de las Américas, Bogotá",
-      "id_domus": "194436707",
-      "fechaPublicacion": "2026-10-21",
-      "lat": 4.642857,
-      "lon": -74.1476402,
-      "location_type": "exacta",
-      "zonaConsulta": "CASTILLA",
-      "zonaSlug": "castilla",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2800000,
-      "area": 145.0,
-      "precioM2": 19310,
-      "administracion": null,
-      "barrio": "CASTILLA",
-      "upl": "Tintal",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194672928",
-      "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
-      "id_domus": "194672928",
-      "fechaPublicacion": "2026-11-27",
-      "lat": 4.6377848,
-      "lon": -74.1368961,
-      "location_type": "exacta",
-      "zonaConsulta": "CASTILLA",
-      "zonaSlug": "castilla",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +424,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-14",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1750000,
+      "area": 62.0,
+      "precioM2": 28226,
+      "administracion": null,
+      "barrio": "CASTILLA",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-kennedy-bogota/194763764",
+      "titulo": "Apartamento en Arriendo en Kennedy, Bogotá",
+      "id_domus": "194763764",
+      "fechaPublicacion": "2026-12-18",
+      "lat": 4.6422763,
+      "lon": -74.1535294,
+      "location_type": "exacta",
+      "zonaConsulta": "CASTILLA",
+      "zonaSlug": "castilla",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -616,32 +584,96 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2100000,
-      "area": 50.0,
-      "precioM2": 42000,
+      "precio": 1850000,
+      "area": 37.0,
+      "precioM2": 50000,
       "administracion": null,
       "barrio": "CASTILLA",
       "upl": "Tintal",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 2,
-      "banos": 2,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194707613",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194271817",
       "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
-      "id_domus": "194707613",
-      "fechaPublicacion": "2026-12-04",
-      "lat": 4.641712,
-      "lon": -74.153576,
+      "id_domus": "194271817",
+      "fechaPublicacion": "2026-09-17",
+      "lat": 4.6412907,
+      "lon": -74.1403074,
+      "location_type": "exacta",
+      "zonaConsulta": "CASTILLA",
+      "zonaSlug": "castilla",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 39.0,
+      "precioM2": 30769,
+      "administracion": null,
+      "barrio": "CASTILLA",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194747676",
+      "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
+      "id_domus": "194747676",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.6459076,
+      "lon": -74.1406952,
+      "location_type": "exacta",
+      "zonaConsulta": "CASTILLA",
+      "zonaSlug": "castilla",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2160000,
+      "area": 67.0,
+      "precioM2": 32239,
+      "administracion": 310000.0,
+      "barrio": "CASTILLA",
+      "upl": "Tintal",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194753744",
+      "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
+      "id_domus": "194753744",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.643061680087,
+      "lon": -74.144081293672,
       "location_type": "exacta",
       "zonaConsulta": "CASTILLA",
       "zonaSlug": "castilla",
