@@ -5,106 +5,10 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.16 20:09",
+  "generado": "2026.DIC.23 03:06",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Local",
-      "precio": 1500000,
-      "area": 30.0,
-      "precioM2": 50000,
-      "administracion": null,
-      "barrio": "ARABIA",
-      "upl": "Cuenca del Tunjuelo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 0,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/local-en-arriendo-en-versalles-bogota-3950550",
-      "titulo": "Local en Versalles",
-      "id_domus": "3950550",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ARABIA",
-      "zonaSlug": "arabia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 2200000,
-      "area": 216.0,
-      "precioM2": 10185,
-      "administracion": null,
-      "barrio": "SAN PEDRO",
-      "upl": "Cuenca del Tunjuelo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 6,
-      "banos": 3,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-arriendo-en-san-pedro-bogota-3213015",
-      "titulo": "Casa en San Pedro",
-      "id_domus": "3213015",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ARABIA",
-      "zonaSlug": "arabia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1330000,
-      "area": 48.0,
-      "precioM2": 27708,
-      "administracion": null,
-      "barrio": "ARABIA",
-      "upl": "Cuenca del Tunjuelo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-alameda-bogota-3845787",
-      "titulo": "Apartamento en Alameda",
-      "id_domus": "3845787",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ARABIA",
-      "zonaSlug": "arabia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -136,29 +40,125 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-2",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 48.0,
+      "precioM2": 25000,
+      "administracion": null,
+      "barrio": "BELEN",
+      "upl": "Cuenca del Tunjuelo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-belen-bogota-3944550",
+      "titulo": "Apartamento en Belen",
+      "id_domus": "3944550",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ARABIA",
+      "zonaSlug": "arabia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Local",
+      "precio": 1500000,
+      "area": 30.0,
+      "precioM2": 50000,
+      "administracion": null,
+      "barrio": "ARABIA",
+      "upl": "Cuenca del Tunjuelo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 0,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/local-en-arriendo-en-versalles-bogota-3950550",
+      "titulo": "Local en Versalles",
+      "id_domus": "3950550",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ARABIA",
+      "zonaSlug": "arabia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Casa",
+      "precio": 2200000,
+      "area": 216.0,
+      "precioM2": 10185,
+      "administracion": null,
+      "barrio": "SAN PEDRO",
+      "upl": "Cuenca del Tunjuelo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 6,
+      "banos": 3,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-arriendo-en-san-pedro-bogota-3213015",
+      "titulo": "Casa en San Pedro",
+      "id_domus": "3213015",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ARABIA",
+      "zonaSlug": "arabia",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1000000,
-      "area": 50.0,
-      "precioM2": 20000,
+      "precio": 1330000,
+      "area": 48.0,
+      "precioM2": 27708,
       "administracion": null,
-      "barrio": "EL REFUGIO",
+      "barrio": "ARABIA",
       "upl": "Cuenca del Tunjuelo",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2,
+      "habitaciones": 3,
       "banos": 1,
       "parqueaderos": 0,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-refugio-bogota-3915287",
-      "titulo": "Apartamento en El Refugio",
-      "id_domus": "3915287",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-alameda-bogota-3845787",
+      "titulo": "Apartamento en Alameda",
+      "id_domus": "3845787",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -169,6 +169,38 @@
     },
     {
       "id": "MI-6",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1480000,
+      "area": 48.0,
+      "precioM2": 30833,
+      "administracion": null,
+      "barrio": "EL RINCON",
+      "upl": "Cuenca del Tunjuelo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-rincon-bogota-3954475",
+      "titulo": "Apartamento en El Rincon",
+      "id_domus": "3954475",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ARABIA",
+      "zonaSlug": "arabia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -232,79 +264,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2380000,
-      "area": 43.0,
-      "precioM2": 55349,
-      "administracion": null,
-      "barrio": "ARABIA",
-      "upl": "Cuenca del Tunjuelo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-carlos-lleras-restrepo-manzana-d-bogota-3581786",
-      "titulo": "Apartamento en Carlos Lleras Restrepo Manzana D",
-      "id_domus": "3581786",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ARABIA",
-      "zonaSlug": "arabia",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1759000,
-      "area": 39.0,
-      "precioM2": 45103,
-      "administracion": null,
-      "barrio": "ARABIA",
-      "upl": "Cuenca del Tunjuelo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-cr-guacari-bogota-3964849",
-      "titulo": "Apartamento en Cr. Guacari",
-      "id_domus": "3964849",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ARABIA",
-      "zonaSlug": "arabia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
       "tipoPortal": "Casa",
-      "precio": 5700000,
-      "area": 275.0,
-      "precioM2": 20727,
+      "precio": 7500000,
+      "area": 260.0,
+      "precioM2": 28846,
       "administracion": null,
       "barrio": "MODELIA",
       "upl": "Cuenca del Tunjuelo",
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -351,6 +319,38 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-montevideo-bogota-3938870",
       "titulo": "Apartamento en Montevideo",
       "id_domus": "3938870",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ARABIA",
+      "zonaSlug": "arabia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3500000,
+      "area": 60.0,
+      "precioM2": 58333,
+      "administracion": null,
+      "barrio": "MONTEVIDEO",
+      "upl": "Cuenca del Tunjuelo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-montevideo-bogota-3985330",
+      "titulo": "Apartamento en Montevideo",
+      "id_domus": "3985330",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -397,6 +397,38 @@
         "Arriendo"
       ],
       "tipo": "apartamento",
+      "tipoPortal": "Apartaestudio",
+      "precio": 1600000,
+      "area": 30.0,
+      "precioM2": 53333,
+      "administracion": null,
+      "barrio": "MODELIA",
+      "upl": "Cuenca del Tunjuelo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartaestudio-en-arriendo-en-modelia-bogota-3981909",
+      "titulo": "Apartaestudio en Modelia",
+      "id_domus": "3981909",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "ARABIA",
+      "zonaSlug": "arabia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
       "tipoPortal": "Edificio",
       "precio": 142000000,
       "area": null,
@@ -424,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -616,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
@@ -648,15 +680,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-22",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2100000,
+      "precio": 1900000,
       "area": 45.0,
-      "precioM2": 46667,
+      "precioM2": 42222,
       "administracion": null,
       "barrio": "ARABIA",
       "upl": "Cuenca del Tunjuelo",
@@ -680,7 +712,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-22",
+      "id": "MI-23",
       "operacion": [
         "Arriendo"
       ],
@@ -712,15 +744,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-23",
+      "id": "MI-24",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1500000,
+      "precio": 1400000,
       "area": 45.23,
-      "precioM2": 33164,
+      "precioM2": 30953,
       "administracion": null,
       "barrio": "ARABIA",
       "upl": "Cuenca del Tunjuelo",
@@ -744,7 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-24",
+      "id": "MI-25",
       "operacion": [
         "Arriendo"
       ],
@@ -776,7 +808,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-25",
+      "id": "MI-26",
       "operacion": [
         "Arriendo"
       ],
@@ -808,7 +840,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-26",
+      "id": "MI-27",
       "operacion": [
         "Arriendo"
       ],
@@ -840,7 +872,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-27",
+      "id": "MI-28",
       "operacion": [
         "Arriendo"
       ],
@@ -863,38 +895,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/bodega-en-arriendo-en-puente-grande-bogota-3882177",
       "titulo": "Bodega en Puente Grande",
       "id_domus": "3882177",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "ARABIA",
-      "zonaSlug": "arabia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-28",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2200000,
-      "area": 55.0,
-      "precioM2": 40000,
-      "administracion": null,
-      "barrio": "ARABIA",
-      "upl": "Cuenca del Tunjuelo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-ferrocaja-bogota-3663258",
-      "titulo": "Apartamento en Ferrocaja",
-      "id_domus": "3663258",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
