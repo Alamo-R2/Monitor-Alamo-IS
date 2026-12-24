@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.20 20:50",
+  "generado": "2026.DIC.24 02:00",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3799000000,
+      "area": 420.0,
+      "precioM2": 9045238,
+      "administracion": 2900000.0,
+      "barrio": "BOSQUE MEDINA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 4,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bosque-medina-bogota/191850044",
+      "titulo": "Apartamento en  Venta en Bosque Medina, Bogotá",
+      "id_domus": "191850044",
+      "fechaPublicacion": "2025-01-07",
+      "lat": 4.7097962,
+      "lon": -74.0258396,
+      "location_type": "exacta",
+      "zonaConsulta": "PARAMO",
+      "zonaSlug": "paramo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2964000000,
+      "area": 257.0,
+      "precioM2": 11533074,
+      "administracion": null,
+      "barrio": "GINEBRA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 2,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ginebra-bogota/194748480",
+      "titulo": "Apartamento en Venta en Ginebra, Bogotá",
+      "id_domus": "194748480",
+      "fechaPublicacion": "2026-12-15",
+      "lat": 4.710903,
+      "lon": -74.024851,
+      "location_type": "exacta",
+      "zonaConsulta": "PARAMO",
+      "zonaSlug": "paramo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -456,39 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1100000000,
-      "area": 137.0,
-      "precioM2": 8029197,
-      "administracion": 1700000.0,
-      "barrio": "CHICO NORTE",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-chico-norte-bogota/193809215",
-      "titulo": "Apartamento en Venta en Chico norte, Bogotá",
-      "id_domus": "193809215",
-      "fechaPublicacion": "2026-05-27",
-      "lat": 4.6944938086117,
-      "lon": -74.02238187842,
-      "location_type": "exacta",
-      "zonaConsulta": "PARAMO",
-      "zonaSlug": "paramo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -616,64 +648,32 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 335000000,
-      "area": 60.0,
-      "precioM2": 5583333,
-      "administracion": 450000.0,
-      "barrio": "BELLA SUIZA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bella-suiza-bogota/193740852",
-      "titulo": "Apartamento en Venta en Bella suiza, Bogotá",
-      "id_domus": "193740852",
-      "fechaPublicacion": "2026-05-12",
-      "lat": 4.70570638995,
-      "lon": -74.026198375051,
-      "location_type": "exacta",
-      "zonaConsulta": "PARAMO",
-      "zonaSlug": "paramo",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-21",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2200000000,
-      "area": 235.0,
-      "precioM2": 9361702,
-      "administracion": 1763000.0,
+      "precio": 835000000,
+      "area": 119.0,
+      "precioM2": 7016807,
+      "administracion": 657589.0,
       "barrio": "PARAMO",
       "upl": "Usaquén",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
-      "banos": 5,
+      "banos": 2,
       "parqueaderos": 2,
       "estrato": 5,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-iraka-bogota/193842965",
-      "titulo": "Apartamento en Venta en Iraka, Bogotá",
-      "id_domus": "193842965",
-      "fechaPublicacion": "2026-06-04",
-      "lat": 4.708922484288,
-      "lon": -74.028296784511,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-altos-de-bella-suiza-bogota/194774355",
+      "titulo": "Apartamento en Venta en Altos de Bella Suiza, Bogotá",
+      "id_domus": "194774355",
+      "fechaPublicacion": "2026-12-22",
+      "lat": 4.706257,
+      "lon": -74.02912,
       "location_type": "exacta",
       "zonaConsulta": "PARAMO",
       "zonaSlug": "paramo",

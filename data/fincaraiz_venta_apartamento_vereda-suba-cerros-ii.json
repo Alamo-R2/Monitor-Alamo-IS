@@ -1,14 +1,110 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "zona": "VEREDA SUBA CERROS II",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 21:35",
+  "generado": "2026.DIC.24 02:00",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1171800000,
+      "area": 108.0,
+      "precioM2": 10850000,
+      "administracion": null,
+      "barrio": "VEREDA SUBA CERROS II",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": null,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/nuvo-club-residencial-apartamento-en-venta-en-prados-de-la-sabana-bogota/193167261",
+      "titulo": "Nuvó club residencial, Apartamento en Venta en Prados de la Sabana, Bogotá",
+      "id_domus": "193167261",
+      "fechaPublicacion": "2025-12-04",
+      "lat": 4.7588372600471,
+      "lon": -74.066886471794,
+      "location_type": "exacta",
+      "zonaConsulta": "VEREDA SUBA CERROS II",
+      "zonaSlug": "vereda-suba-cerros-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 761000000,
+      "area": 87.0,
+      "precioM2": 8747126,
+      "administracion": 438228.0,
+      "barrio": "VEREDA SUBA CERROS II",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-casa-blanca-suba-bogota/194498725",
+      "titulo": "Apartamento en Venta en Casa blanca suba, Bogotá",
+      "id_domus": "194498725",
+      "fechaPublicacion": "2026-11-03",
+      "lat": 4.751088925473,
+      "lon": -74.070214983081,
+      "location_type": "exacta",
+      "zonaConsulta": "VEREDA SUBA CERROS II",
+      "zonaSlug": "vereda-suba-cerros-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000000,
+      "area": 144.0,
+      "precioM2": 8333333,
+      "administracion": 990000.0,
+      "barrio": "VEREDA SUBA CERROS II",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 2.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-altos-de-la-colina-bogota/194521112",
+      "titulo": "Apartamento en Venta en Altos de la Colina, Bogotá",
+      "id_domus": "194521112",
+      "fechaPublicacion": "2026-11-08",
+      "lat": 4.7572304939814,
+      "lon": -74.067833684144,
+      "location_type": "exacta",
+      "zonaConsulta": "VEREDA SUBA CERROS II",
+      "zonaSlug": "vereda-suba-cerros-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -40,71 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 823700000,
-      "area": 77.0,
-      "precioM2": 10697403,
-      "administracion": null,
-      "barrio": "VEREDA SUBA CERROS II",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/nuvo-club-residencial-apartamento-en-venta-en-prados-de-la-sabana-bogota/193167254",
-      "titulo": "Nuvó club residencial, Apartamento en Venta en Prados de la Sabana, Bogotá",
-      "id_domus": "193167254",
-      "fechaPublicacion": "2025-12-04",
-      "lat": 4.7588372600471,
-      "lon": -74.066886471794,
-      "location_type": "exacta",
-      "zonaConsulta": "VEREDA SUBA CERROS II",
-      "zonaSlug": "vereda-suba-cerros-ii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 794750000,
-      "area": 87.0,
-      "precioM2": 9135057,
-      "administracion": 438228.0,
-      "barrio": "VEREDA SUBA CERROS II",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-casa-blanca-suba-bogota/194498725",
-      "titulo": "Apartamento en Venta en Casa blanca suba, Bogotá",
-      "id_domus": "194498725",
-      "fechaPublicacion": "2026-11-03",
-      "lat": 4.751088925473,
-      "lon": -74.070214983081,
-      "location_type": "exacta",
-      "zonaConsulta": "VEREDA SUBA CERROS II",
-      "zonaSlug": "vereda-suba-cerros-ii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
