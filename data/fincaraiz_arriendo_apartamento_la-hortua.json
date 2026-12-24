@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "zona": "LA HORTUA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 18:29",
+  "generado": "2026.DIC.24 19:42",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1850000,
+      "area": 90.0,
+      "precioM2": 20556,
+      "administracion": null,
+      "barrio": "LA HORTUA",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-plaza-de-las-americas-bogota/194782237",
+      "titulo": "Apartamento en Arriendo en Plaza de las Américas, Bogotá",
+      "id_domus": "194782237",
+      "fechaPublicacion": "2026-12-24",
+      "lat": 4.5889672,
+      "lon": -74.0843809,
+      "location_type": "exacta",
+      "zonaConsulta": "LA HORTUA",
+      "zonaSlug": "la-hortua",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1483200,
       "area": 36.0,
       "precioM2": 41200,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],

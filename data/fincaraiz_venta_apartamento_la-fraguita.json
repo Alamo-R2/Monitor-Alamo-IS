@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 15,
+  "total": 16,
   "zona": "LA FRAGUITA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 10:52",
+  "generado": "2026.DIC.24 19:42",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -398,6 +398,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 199800000,
+      "area": 52.0,
+      "precioM2": 3842308,
+      "administracion": 135000.0,
+      "barrio": "SAN ANTONIO",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-antonio-bogota/194780125",
+      "titulo": "Apartamento en Venta en San antonio, Bogotá",
+      "id_domus": "194780125",
+      "fechaPublicacion": "2026-12-23",
+      "lat": 4.5926951,
+      "lon": -74.0968573,
+      "location_type": "exacta",
+      "zonaConsulta": "LA FRAGUITA",
+      "zonaSlug": "la-fraguita",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 355000000,
       "area": 87.0,
       "precioM2": 4080460,
@@ -424,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
