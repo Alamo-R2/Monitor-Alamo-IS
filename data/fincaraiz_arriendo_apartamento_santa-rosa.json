@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "SANTA ROSA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.19 05:49",
+  "generado": "2026.DIC.24 12:00",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -25,7 +25,7 @@
       "habitaciones": 3,
       "banos": 2,
       "parqueaderos": 1,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pontevedra-bogota/194462557",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 3400000,
+      "area": 85.0,
+      "precioM2": 40000,
+      "administracion": null,
+      "barrio": "SANTA ROSA",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-rio-alto-bogota/194510696",
+      "titulo": "Apartamento en Arriendo en Rio Alto, Bogotá",
+      "id_domus": "194510696",
+      "fechaPublicacion": "2026-11-05",
+      "lat": 4.6945095908363,
+      "lon": -74.077483912137,
+      "location_type": "exacta",
+      "zonaConsulta": "SANTA ROSA",
+      "zonaSlug": "santa-rosa",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 4400000,
       "area": 100.0,
       "precioM2": 44000,
@@ -57,7 +89,7 @@
       "habitaciones": 4,
       "banos": 3,
       "parqueaderos": 2,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pontevedra-bogota/191501197",
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -89,7 +121,7 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": 1,
-      "estrato": null,
+      "estrato": 6,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-patricio-bogota/194741789",
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -121,7 +153,7 @@
       "habitaciones": 2,
       "banos": 2,
       "parqueaderos": 1,
-      "estrato": 4.0,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pontevedra-bogota/194709849",

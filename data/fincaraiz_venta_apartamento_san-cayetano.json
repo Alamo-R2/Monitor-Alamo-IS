@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.17 16:08",
+  "generado": "2026.DIC.24 12:00",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 850000000,
+      "area": 92.0,
+      "precioM2": 9239130,
+      "administracion": 680000,
+      "barrio": "LA CALLEJA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-calleja-bogota/193729102",
+      "titulo": "Apartamento en Venta en La Calleja, Bogotá",
+      "id_domus": "193729102",
+      "fechaPublicacion": "2026-05-09",
+      "lat": 4.7261644,
+      "lon": -74.098884,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN CAYETANO",
+      "zonaSlug": "san-cayetano",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-11-20",
       "lat": 4.7264333178498,
       "lon": -74.094758033752,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN CAYETANO",
-      "zonaSlug": "san-cayetano",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 850000000,
-      "area": 92.0,
-      "precioM2": 9239130,
-      "administracion": 680000,
-      "barrio": "LA CALLEJA",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-calleja-bogota/193729102",
-      "titulo": "Apartamento en Venta en La Calleja, Bogotá",
-      "id_domus": "193729102",
-      "fechaPublicacion": "2026-05-09",
-      "lat": 4.7261644,
-      "lon": -74.098884,
       "location_type": "exacta",
       "zonaConsulta": "SAN CAYETANO",
       "zonaSlug": "san-cayetano",
