@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-25T14:38:20",
-  "generado_humano": "2026.DIC.25 14:38",
-  "grupo_actual": "barrios",
+  "generado": "2026-12-25T16:04:41",
+  "generado_humano": "2026.DIC.25 16:04",
+  "grupo_actual": "diario",
   "ciudad": "bogota",
   "datasets": [
     {
@@ -32,7 +32,7 @@
       "zona": "Centro Historico",
       "slug": "centro-historico",
       "origen": "upl",
-      "segundos": 8.1
+      "segundos": 6.8
     },
     {
       "clave": "arriendo_apartamento_centro-historico",
@@ -44,7 +44,7 @@
       "zona": "Centro Historico",
       "slug": "centro-historico",
       "origen": "upl",
-      "segundos": 4.3
+      "segundos": 4.2
     },
     {
       "clave": "venta_apartamento_teusaquillo",
@@ -56,7 +56,7 @@
       "zona": "Teusaquillo",
       "slug": "teusaquillo",
       "origen": "upl",
-      "segundos": 6.9
+      "segundos": 6.8
     },
     {
       "clave": "arriendo_apartamento_teusaquillo",
@@ -68,7 +68,7 @@
       "zona": "Teusaquillo",
       "slug": "teusaquillo",
       "origen": "upl",
-      "segundos": 6.8
+      "segundos": 6.9
     },
     {
       "clave": "venta_apartamento_puente-aranda",
@@ -80,7 +80,7 @@
       "zona": "Puente Aranda",
       "slug": "puente-aranda",
       "origen": "upl",
-      "segundos": 6.7
+      "segundos": 6.9
     },
     {
       "clave": "arriendo_apartamento_puente-aranda",
@@ -92,7 +92,7 @@
       "zona": "Puente Aranda",
       "slug": "puente-aranda",
       "origen": "upl",
-      "segundos": 6.7
+      "segundos": 6.8
     },
     {
       "clave": "venta_apartamento_barrios-unidos",
@@ -104,7 +104,7 @@
       "zona": "Barrios Unidos",
       "slug": "barrios-unidos",
       "origen": "upl",
-      "segundos": 6.7
+      "segundos": 7.0
     },
     {
       "clave": "arriendo_apartamento_barrios-unidos",
@@ -122,19 +122,19 @@
       "clave": "venta_apartamento_chapinero",
       "etiqueta": "Venta - Apartamento - Chapinero",
       "archivo": "venta_apartamento_chapinero.json",
-      "total": 56,
+      "total": 55,
       "operacion": "venta",
       "tipo": "apartamento",
       "zona": "Chapinero",
       "slug": "chapinero",
       "origen": "upl",
-      "segundos": 6.8
+      "segundos": 6.7
     },
     {
       "clave": "arriendo_apartamento_chapinero",
       "etiqueta": "Arriendo - Apartamento - Chapinero",
       "archivo": "arriendo_apartamento_chapinero.json",
-      "total": 62,
+      "total": 59,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Chapinero",
@@ -158,7 +158,7 @@
       "clave": "arriendo_apartamento_britalia",
       "etiqueta": "Arriendo - Apartamento - Britalia",
       "archivo": "arriendo_apartamento_britalia.json",
-      "total": 8,
+      "total": 7,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Britalia",
@@ -170,7 +170,7 @@
       "clave": "venta_apartamento_toberin",
       "etiqueta": "Venta - Apartamento - Toberin",
       "archivo": "venta_apartamento_toberin.json",
-      "total": 46,
+      "total": 47,
       "operacion": "venta",
       "tipo": "apartamento",
       "zona": "Toberin",
@@ -206,13 +206,13 @@
       "clave": "arriendo_apartamento_usaquen",
       "etiqueta": "Arriendo - Apartamento - Usaquen",
       "archivo": "arriendo_apartamento_usaquen.json",
-      "total": 59,
+      "total": 57,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Usaquen",
       "slug": "usaquen",
       "origen": "upl",
-      "segundos": 6.7
+      "segundos": 6.8
     },
     {
       "clave": "venta_apartamento_niza",
@@ -230,13 +230,13 @@
       "clave": "arriendo_apartamento_niza",
       "etiqueta": "Arriendo - Apartamento - Niza",
       "archivo": "arriendo_apartamento_niza.json",
-      "total": 48,
+      "total": 49,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Niza",
       "slug": "niza",
       "origen": "upl",
-      "segundos": 6.7
+      "segundos": 6.9
     },
     {
       "clave": "venta_apartamento_fontibon",
@@ -248,19 +248,19 @@
       "zona": "Fontibon",
       "slug": "fontibon",
       "origen": "upl",
-      "segundos": 6.8
+      "segundos": 6.7
     },
     {
       "clave": "arriendo_apartamento_fontibon",
       "etiqueta": "Arriendo - Apartamento - Fontibon",
       "archivo": "arriendo_apartamento_fontibon.json",
-      "total": 55,
+      "total": 56,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Fontibon",
       "slug": "fontibon",
       "origen": "upl",
-      "segundos": 6.7
+      "segundos": 6.9
     },
     {
       "clave": "venta_apartamento_engativa",
@@ -278,13 +278,13 @@
       "clave": "arriendo_apartamento_engativa",
       "etiqueta": "Arriendo - Apartamento - Engativa",
       "archivo": "arriendo_apartamento_engativa.json",
-      "total": 50,
+      "total": 49,
       "operacion": "arriendo",
       "tipo": "apartamento",
       "zona": "Engativa",
       "slug": "engativa",
       "origen": "upl",
-      "segundos": 6.8
+      "segundos": 6.9
     },
     {
       "clave": "venta_apartamento_soacha",
@@ -155959,5 +155959,8 @@
   },
   "tipos": "tipos.json",
   "historial": "historial.json",
-  "noticias": null
+  "noticias": {
+    "archivo": "noticias.json",
+    "total": 18
+  }
 }
