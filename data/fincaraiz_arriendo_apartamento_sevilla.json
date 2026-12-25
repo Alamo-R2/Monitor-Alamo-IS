@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 10:52",
+  "generado": "2026.DIC.25 11:51",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1050000,
+      "area": 35.0,
+      "precioM2": 30000,
+      "administracion": null,
+      "barrio": "SAN ANTONIO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-antonio-bogota/194678017",
+      "titulo": "Apartamento en Arriendo en San antonio, Bogotá",
+      "id_domus": "194678017",
+      "fechaPublicacion": "2026-11-28",
+      "lat": 4.5892031238502,
+      "lon": -74.091183731025,
+      "location_type": "exacta",
+      "zonaConsulta": "SEVILLA",
+      "zonaSlug": "sevilla",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-10-05",
       "lat": 4.5885661,
       "lon": -74.0927972,
-      "location_type": "exacta",
-      "zonaConsulta": "SEVILLA",
-      "zonaSlug": "sevilla",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1050000,
-      "area": 35.0,
-      "precioM2": 30000,
-      "administracion": null,
-      "barrio": "SAN ANTONIO",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-antonio-bogota/194678017",
-      "titulo": "Apartamento en Arriendo en San antonio, Bogotá",
-      "id_domus": "194678017",
-      "fechaPublicacion": "2026-11-28",
-      "lat": 4.5892031238502,
-      "lon": -74.091183731025,
       "location_type": "exacta",
       "zonaConsulta": "SEVILLA",
       "zonaSlug": "sevilla",

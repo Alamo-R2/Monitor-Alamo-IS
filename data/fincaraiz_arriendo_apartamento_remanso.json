@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "zona": "REMANSO",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 10:52",
+  "generado": "2026.DIC.25 11:51",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,70 +46,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 800000,
-      "area": 52.0,
-      "precioM2": 15385,
-      "administracion": null,
-      "barrio": "REMANSO",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bogota/194715666",
-      "titulo": "Apartamento en Arriendo en Bogotá",
-      "id_domus": "194715666",
-      "fechaPublicacion": "2026-12-06",
-      "lat": 4.6007694,
-      "lon": -74.1082932,
-      "location_type": "exacta",
-      "zonaConsulta": "REMANSO",
-      "zonaSlug": "remanso",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1349000,
-      "area": 35.0,
-      "precioM2": 38543,
-      "administracion": 151000.0,
-      "barrio": "CASTILLA",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194438131",
-      "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
-      "id_domus": "194438131",
-      "fechaPublicacion": "2026-10-21",
-      "lat": 4.6012595,
-      "lon": -74.1122635,
-      "location_type": "exacta",
-      "zonaConsulta": "REMANSO",
-      "zonaSlug": "remanso",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 1800000,
       "area": 26.0,
       "precioM2": 69231,
@@ -136,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -194,6 +130,38 @@
       "fechaPublicacion": "2026-10-01",
       "lat": 4.6004946,
       "lon": -74.1107503,
+      "location_type": "exacta",
+      "zonaConsulta": "REMANSO",
+      "zonaSlug": "remanso",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1349000,
+      "area": 35.0,
+      "precioM2": 38543,
+      "administracion": 151000.0,
+      "barrio": "CASTILLA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-castilla-bogota/194438131",
+      "titulo": "Apartamento en Arriendo en Castilla, Bogotá",
+      "id_domus": "194438131",
+      "fechaPublicacion": "2026-10-21",
+      "lat": 4.6012595,
+      "lon": -74.1122635,
       "location_type": "exacta",
       "zonaConsulta": "REMANSO",
       "zonaSlug": "remanso",

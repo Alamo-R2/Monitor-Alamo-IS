@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.19 15:14",
+  "generado": "2026.DIC.25 11:51",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 338000000,
+      "area": 46.0,
+      "precioM2": 7347826,
+      "administracion": 245000.0,
+      "barrio": "PUENTE ARANDA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puente-aranda-bogota/194732471",
+      "titulo": "Apartamento en Venta en Puente aranda, Bogotá",
+      "id_domus": "194732471",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.6207681,
+      "lon": -74.0975716,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE ARANDA",
+      "zonaSlug": "puente-aranda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,167 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 277000000,
-      "area": 35.0,
-      "precioM2": 7914286,
-      "administracion": 211300.0,
-      "barrio": "RICAURTE",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ricaurte-bogota/192857888",
-      "titulo": "Apartamento en Venta en Ricaurte, Bogotá",
-      "id_domus": "192857888",
-      "fechaPublicacion": "2025-09-10",
-      "lat": 4.6115549,
-      "lon": -74.0929184,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE ARANDA",
-      "zonaSlug": "puente-aranda",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 253000000,
-      "area": 40.0,
-      "precioM2": 6325000,
-      "administracion": 212000.0,
-      "barrio": "PUENTE ARANDA",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puente-aranda-bogota/194089806",
-      "titulo": "Apartamento en Venta en Puente aranda, Bogotá",
-      "id_domus": "194089806",
-      "fechaPublicacion": "2026-08-07",
-      "lat": 4.6107008,
-      "lon": -74.1071117,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE ARANDA",
-      "zonaSlug": "puente-aranda",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 225000000,
-      "area": 27.0,
-      "precioM2": 8333333,
-      "administracion": 140000.0,
-      "barrio": "PUENTE ARANDA",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-primavera-occidental-puente-aranda-bogota/194719404",
-      "titulo": "Apartamento en Venta en Primavera Occidental - Puente Aranda, Bogotá",
-      "id_domus": "194719404",
-      "fechaPublicacion": "2026-12-07",
-      "lat": 4.6143898638398,
-      "lon": -74.108469486237,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE ARANDA",
-      "zonaSlug": "puente-aranda",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 286000000,
-      "area": 22.0,
-      "precioM2": 13000000,
-      "administracion": null,
-      "barrio": "PALOQUEMAO",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/proyectos-vivienda/urbana-30-apartamentos-en-venta-en-paloquemao-bogota/5893098",
-      "titulo": "URBANA 30, Apartamentos en Venta en Paloquemao, Bogotá",
-      "id_domus": "5893098",
-      "fechaPublicacion": "2020-11-19",
-      "lat": "4.61554479598999000000",
-      "lon": "-74.09104919433590000000",
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE ARANDA",
-      "zonaSlug": "puente-aranda",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 415000000,
-      "area": 100.0,
-      "precioM2": 4150000,
-      "administracion": 600000.0,
-      "barrio": "PUENTE ARANDA",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-unidad-carabelas-bogota/194680011",
-      "titulo": "Apartamento en Venta en Unidad carabelas, Bogotá",
-      "id_domus": "194680011",
-      "fechaPublicacion": "2026-11-29",
-      "lat": 4.606586,
-      "lon": -74.118424,
-      "location_type": "exacta",
-      "zonaConsulta": "PUENTE ARANDA",
-      "zonaSlug": "puente-aranda",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -520,15 +392,47 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 740000000,
+      "precio": 272000000,
+      "area": 38.0,
+      "precioM2": 7157895,
+      "administracion": 180000.0,
+      "barrio": "TIBANA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibana-bogota/194696618",
+      "titulo": "Apartamento en Venta en Tibana, Bogotá",
+      "id_domus": "194696618",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.609012,
+      "lon": -74.104539,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE ARANDA",
+      "zonaSlug": "puente-aranda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 836243724,
       "area": 93.0,
-      "precioM2": 7956989,
+      "precioM2": 8991868,
       "administracion": null,
       "barrio": "PUENTE ARANDA",
       "upl": "Puente Aranda",
@@ -552,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +578,102 @@
       "fechaPublicacion": "2023-12-21",
       "lat": 4.6123041,
       "lon": -74.0935,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE ARANDA",
+      "zonaSlug": "puente-aranda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 308000000,
+      "area": 40.0,
+      "precioM2": 7700000,
+      "administracion": 194130.0,
+      "barrio": "PUENTE ARANDA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-andresito-bogota/194020739",
+      "titulo": "Apartamento en Venta en San Andresito, Bogotá",
+      "id_domus": "194020739",
+      "fechaPublicacion": "2026-07-22",
+      "lat": 4.6214563,
+      "lon": -74.0971016,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE ARANDA",
+      "zonaSlug": "puente-aranda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 893000000,
+      "area": 89.0,
+      "precioM2": 10033708,
+      "administracion": 800000.0,
+      "barrio": "PUENTE ARANDA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-alejandria-bogota/193994526",
+      "titulo": "Apartamento en Venta en Alejandria, Bogotá",
+      "id_domus": "193994526",
+      "fechaPublicacion": "2026-07-15",
+      "lat": 4.622794,
+      "lon": -74.0909602,
+      "location_type": "exacta",
+      "zonaConsulta": "PUENTE ARANDA",
+      "zonaSlug": "puente-aranda",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 785000000,
+      "area": 79.0,
+      "precioM2": 9936709,
+      "administracion": 497000.0,
+      "barrio": "GRAN AMERICA",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-gran-america-bogota/194444821",
+      "titulo": "Apartamento en Venta en Gran america, Bogotá",
+      "id_domus": "194444821",
+      "fechaPublicacion": "2026-10-22",
+      "lat": 4.6261816,
+      "lon": -74.0860539,
       "location_type": "exacta",
       "zonaConsulta": "PUENTE ARANDA",
       "zonaSlug": "puente-aranda",

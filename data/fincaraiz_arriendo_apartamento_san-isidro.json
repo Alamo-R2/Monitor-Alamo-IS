@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "SAN ISIDRO",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.20 20:50",
+  "generado": "2026.DIC.25 11:51",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1680000,
-      "area": 45.0,
-      "precioM2": 37333,
-      "administracion": null,
-      "barrio": "PARAMO",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-paramo-bogota/194560507",
-      "titulo": "Apartamento en Arriendo en Paramo, Bogotá",
-      "id_domus": "194560507",
-      "fechaPublicacion": "2026-11-14",
-      "lat": 4.669335078848,
-      "lon": -74.013112810783,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN ISIDRO",
-      "zonaSlug": "san-isidro",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +40,71 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-2",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1680000,
+      "area": 45.0,
+      "precioM2": 37333,
+      "administracion": null,
+      "barrio": "PARAMO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-paramo-bogota/194560507",
+      "titulo": "Apartamento en Arriendo en Paramo, Bogotá",
+      "id_domus": "194560507",
+      "fechaPublicacion": "2026-11-14",
+      "lat": 4.669335078848,
+      "lon": -74.013112810783,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN ISIDRO",
+      "zonaSlug": "san-isidro",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 600000,
+      "area": 16.0,
+      "precioM2": 37500,
+      "administracion": null,
+      "barrio": "SAN ISIDRO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-isidro-bogota/193244751",
+      "titulo": "Apartamento en Arriendo en San isidro, Bogotá",
+      "id_domus": "193244751",
+      "fechaPublicacion": "2026-01-04",
+      "lat": 4.6640243,
+      "lon": -74.0219679,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN ISIDRO",
+      "zonaSlug": "san-isidro",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],

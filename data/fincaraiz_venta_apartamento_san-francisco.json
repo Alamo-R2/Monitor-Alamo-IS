@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "zona": "SAN FRANCISCO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.21 06:35",
+  "generado": "2026.DIC.25 11:51",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -110,70 +110,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 450000000,
-      "area": 76.0,
-      "precioM2": 5921053,
-      "administracion": null,
-      "barrio": "SAN FRANCISCO",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-francisco-bogota/194447128",
-      "titulo": "Apartamento en Venta en San francisco, Bogotá",
-      "id_domus": "194447128",
-      "fechaPublicacion": "2026-10-23",
-      "lat": 4.620313,
-      "lon": -74.109577,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN FRANCISCO",
-      "zonaSlug": "san-francisco",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3300000000,
-      "area": 290.0,
-      "precioM2": 11379310,
-      "administracion": 2400000.0,
-      "barrio": "ANTIGUO COUNTRY",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 3.0,
-      "estrato": 6.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-antiguo-country-bogota/194732957",
-      "titulo": "Apartamento en Venta en Antiguo country, Bogotá",
-      "id_domus": "194732957",
-      "fechaPublicacion": "2026-12-11",
-      "lat": 4.6264,
-      "lon": -74.10815,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN FRANCISCO",
-      "zonaSlug": "san-francisco",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 2800000000,
       "area": 229.0,
       "precioM2": 12227074,
@@ -200,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +328,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-11",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3300000000,
+      "area": 290.0,
+      "precioM2": 11379310,
+      "administracion": 2400000.0,
+      "barrio": "ANTIGUO COUNTRY",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 3.0,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-antiguo-country-bogota/194732957",
+      "titulo": "Apartamento en Venta en Antiguo country, Bogotá",
+      "id_domus": "194732957",
+      "fechaPublicacion": "2026-12-11",
+      "lat": 4.6264,
+      "lon": -74.10815,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN FRANCISCO",
+      "zonaSlug": "san-francisco",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
