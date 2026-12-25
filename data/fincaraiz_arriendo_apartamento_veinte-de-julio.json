@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "zona": "VEINTE DE JULIO",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.18 18:29",
+  "generado": "2026.DIC.25 19:29",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 2400000,
+      "area": 35.0,
+      "precioM2": 68571,
+      "administracion": null,
+      "barrio": "SAMPER",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-samper-bogota/194779856",
+      "titulo": "Apartamento en Arriendo en Samper, Bogotá",
+      "id_domus": "194779856",
+      "fechaPublicacion": "2026-12-23",
+      "lat": 4.5732592,
+      "lon": -74.0922587,
+      "location_type": "exacta",
+      "zonaConsulta": "VEINTE DE JULIO",
+      "zonaSlug": "veinte-de-julio",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1196000,
       "area": 40.0,
       "precioM2": 29900,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
