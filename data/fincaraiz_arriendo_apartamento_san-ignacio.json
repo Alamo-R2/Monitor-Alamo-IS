@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "zona": "SAN IGNACIO",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.22 20:04",
+  "generado": "2026.DIC.26 11:20",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,26 +46,26 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 5900000,
-      "area": 93.0,
-      "precioM2": 63441,
+      "precio": 2350000,
+      "area": 67.0,
+      "precioM2": 35075,
       "administracion": null,
-      "barrio": "NORMANDIA OCCIDENTAL",
+      "barrio": "SANTA CECILIA",
       "upl": "Tabora",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 5,
+      "parqueaderos": null,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-normandia-occidental-bogota/194657245",
-      "titulo": "Apartamento en Arriendo en Normandia occidental, Bogotá",
-      "id_domus": "194657245",
-      "fechaPublicacion": "2026-11-24",
-      "lat": 4.673172,
-      "lon": -74.1147224,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-cecilia-bogota/194778733",
+      "titulo": "Apartamento en Arriendo en Santa cecilia, Bogotá",
+      "id_domus": "194778733",
+      "fechaPublicacion": "2026-12-23",
+      "lat": 4.676203436728,
+      "lon": -74.110588969609,
       "location_type": "exacta",
       "zonaConsulta": "SAN IGNACIO",
       "zonaSlug": "san-ignacio",
@@ -110,6 +110,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 2600000,
+      "area": 65.0,
+      "precioM2": 40000,
+      "administracion": null,
+      "barrio": "NORMANDIA",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-normandia-bogota/194779387",
+      "titulo": "Apartamento en Arriendo en Normandia, Bogotá",
+      "id_domus": "194779387",
+      "fechaPublicacion": "2026-12-23",
+      "lat": 4.6736154,
+      "lon": -74.1124112,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN IGNACIO",
+      "zonaSlug": "san-ignacio",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1370506,
       "area": 28.0,
       "precioM2": 48947,
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],

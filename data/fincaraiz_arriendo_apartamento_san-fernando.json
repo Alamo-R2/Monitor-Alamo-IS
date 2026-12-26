@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.19 05:49",
+  "generado": "2026.DIC.26 11:20",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3000000,
+      "area": 82.0,
+      "precioM2": 36585,
+      "administracion": null,
+      "barrio": "SAN FERNANDO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-fernando-bogota/194750908",
+      "titulo": "Apartamento en Arriendo en San fernando, Bogotá",
+      "id_domus": "194750908",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.677414,
+      "lon": -74.0843438,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN FERNANDO",
+      "zonaSlug": "san-fernando",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-12-18",
       "lat": 4.6733288,
       "lon": -74.078205,
-      "location_type": "exacta",
-      "zonaConsulta": "SAN FERNANDO",
-      "zonaSlug": "san-fernando",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3000000,
-      "area": 82.0,
-      "precioM2": 36585,
-      "administracion": null,
-      "barrio": "SAN FERNANDO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-fernando-bogota/194750908",
-      "titulo": "Apartamento en Arriendo en San fernando, Bogotá",
-      "id_domus": "194750908",
-      "fechaPublicacion": "2026-12-16",
-      "lat": 4.677414,
-      "lon": -74.0843438,
       "location_type": "exacta",
       "zonaConsulta": "SAN FERNANDO",
       "zonaSlug": "san-fernando",

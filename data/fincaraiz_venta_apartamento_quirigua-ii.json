@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.19 05:49",
+  "generado": "2026.DIC.26 11:20",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,70 +46,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 510000000,
-      "area": 73.0,
-      "precioM2": 6986301,
-      "administracion": null,
-      "barrio": "QUIRIGUA II",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 2.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194452355",
-      "titulo": "Apartamento en Venta en Engativá, Bogotá",
-      "id_domus": "194452355",
-      "fechaPublicacion": "2026-10-24",
-      "lat": 4.7072598,
-      "lon": -74.1094635,
-      "location_type": "exacta",
-      "zonaConsulta": "QUIRIGUA II",
-      "zonaSlug": "quirigua-ii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 205000000,
-      "area": 41.0,
-      "precioM2": 5000000,
-      "administracion": 90000.0,
-      "barrio": "QUIRIGUA II",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194697401",
-      "titulo": "Apartamento en Venta en Engativá, Bogotá",
-      "id_domus": "194697401",
-      "fechaPublicacion": "2026-12-02",
-      "lat": 4.7114603,
-      "lon": -74.1047335,
-      "location_type": "exacta",
-      "zonaConsulta": "QUIRIGUA II",
-      "zonaSlug": "quirigua-ii",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 473157000,
       "area": 83.01,
       "precioM2": 5700000,
@@ -136,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -290,6 +226,70 @@
       "fechaPublicacion": "2026-02-05",
       "lat": 4.7072598,
       "lon": -74.1094635,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIRIGUA II",
+      "zonaSlug": "quirigua-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 510000000,
+      "area": 73.0,
+      "precioM2": 6986301,
+      "administracion": null,
+      "barrio": "QUIRIGUA II",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194452355",
+      "titulo": "Apartamento en Venta en Engativá, Bogotá",
+      "id_domus": "194452355",
+      "fechaPublicacion": "2026-10-24",
+      "lat": 4.7072598,
+      "lon": -74.1094635,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIRIGUA II",
+      "zonaSlug": "quirigua-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 205000000,
+      "area": 41.0,
+      "precioM2": 5000000,
+      "administracion": 90000.0,
+      "barrio": "QUIRIGUA II",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194697401",
+      "titulo": "Apartamento en Venta en Engativá, Bogotá",
+      "id_domus": "194697401",
+      "fechaPublicacion": "2026-12-02",
+      "lat": 4.7114603,
+      "lon": -74.1047335,
       "location_type": "exacta",
       "zonaConsulta": "QUIRIGUA II",
       "zonaSlug": "quirigua-ii",
