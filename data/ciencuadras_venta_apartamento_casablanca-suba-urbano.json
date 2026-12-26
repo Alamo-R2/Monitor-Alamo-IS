@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.25 13:06",
+  "generado": "2026.DIC.26 19:17",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 325000000,
+      "area": 53.0,
+      "precioM2": 6132075,
+      "administracion": null,
+      "barrio": "TIMIZA A",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-timiza-a-bogota-3355534",
+      "titulo": "Apartamento en Timiza A",
+      "id_domus": "3355534",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA URBANO",
+      "zonaSlug": "casablanca-suba-urbano",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -223,38 +255,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-carlos-lleras-restrepo-manzana-b-bogota-3965024",
       "titulo": "Apartamento en Carlos Lleras Restrepo Manzana B",
       "id_domus": "3965024",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA URBANO",
-      "zonaSlug": "casablanca-suba-urbano",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 290000000,
-      "area": 58.0,
-      "precioM2": 5000000,
-      "administracion": null,
-      "barrio": "RINCÓN DE SANTA INES",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-rincon-de-santa-ines-bogota-3980010",
-      "titulo": "Apartamento en Rincón De Santa Ines",
-      "id_domus": "3980010",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -846,23 +846,23 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 370000000,
-      "area": 53.0,
-      "precioM2": 6981132,
+      "precio": 290000000,
+      "area": 58.0,
+      "precioM2": 5000000,
       "administracion": null,
-      "barrio": "CASABLANCA SUBA URBANO",
+      "barrio": "RINCÓN DE SANTA INES",
       "upl": "Britalia",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
+      "habitaciones": 4,
+      "banos": 1,
       "parqueaderos": 0,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-la-felicidad-bogota-3974432",
-      "titulo": "Apartamento en La Felicidad",
-      "id_domus": "3974432",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-rincon-de-santa-ines-bogota-3980010",
+      "titulo": "Apartamento en Rincón De Santa Ines",
+      "id_domus": "3980010",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
