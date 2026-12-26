@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.25 01:57",
+  "generado": "2026.DIC.26 01:54",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 911800,
+      "area": 31.0,
+      "precioM2": 29413,
+      "administracion": 88200.0,
+      "barrio": "VITELMA",
+      "upl": "Centro Histórico",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tierra-buena-bogota/194742381",
+      "titulo": "Apartamento en Arriendo en Tierra Buena, Bogotá",
+      "id_domus": "194742381",
+      "fechaPublicacion": "2026-12-14",
+      "lat": 4.5791244,
+      "lon": -74.0752177,
+      "location_type": "exacta",
+      "zonaConsulta": "VITELMA",
+      "zonaSlug": "vitelma",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-10-19",
       "lat": 4.5778896845425,
       "lon": -74.076967659565,
-      "location_type": "exacta",
-      "zonaConsulta": "VITELMA",
-      "zonaSlug": "vitelma",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 911800,
-      "area": 31.0,
-      "precioM2": 29413,
-      "administracion": 88200.0,
-      "barrio": "VITELMA",
-      "upl": "Centro Histórico",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tierra-buena-bogota/194742381",
-      "titulo": "Apartamento en Arriendo en Tierra Buena, Bogotá",
-      "id_domus": "194742381",
-      "fechaPublicacion": "2026-12-14",
-      "lat": 4.5791244,
-      "lon": -74.0752177,
       "location_type": "exacta",
       "zonaConsulta": "VITELMA",
       "zonaSlug": "vitelma",
