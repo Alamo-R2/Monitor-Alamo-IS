@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-26T12:29:11",
-  "generado_humano": "2026.DIC.26 12:29",
-  "grupo_actual": "barrios_res",
+  "generado": "2026-12-26T14:01:41",
+  "generado_humano": "2026.DIC.26 14:01",
+  "grupo_actual": "barrios",
   "ciudad": "bogota",
   "datasets": [
     {
@@ -38738,25 +38738,25 @@
       "clave": "venta_oficina_tejar",
       "etiqueta": "Venta - Oficina - TEJAR",
       "archivo": "venta_oficina_tejar.json",
-      "total": 54,
+      "total": 0,
       "operacion": "venta",
       "tipo": "oficina",
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 9.0
+      "segundos": 4.7
     },
     {
       "clave": "arriendo_oficina_tejar",
       "etiqueta": "Arriendo - Oficina - TEJAR",
       "archivo": "arriendo_oficina_tejar.json",
-      "total": 59,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "oficina",
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 9.0
+      "segundos": 4.5
     },
     {
       "clave": "venta_bodega_tejar",
@@ -38768,19 +38768,19 @@
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 6.5
+      "segundos": 4.5
     },
     {
       "clave": "arriendo_bodega_tejar",
       "etiqueta": "Arriendo - Bodega - TEJAR",
       "archivo": "arriendo_bodega_tejar.json",
-      "total": 55,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "bodega",
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 8.9
+      "segundos": 4.6
     },
     {
       "clave": "venta_edificio_tejar",
@@ -38792,7 +38792,7 @@
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 9.0
+      "segundos": 6.9
     },
     {
       "clave": "arriendo_edificio_tejar",
@@ -38804,7 +38804,7 @@
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 8.9
+      "segundos": 6.8
     },
     {
       "clave": "venta_local_tejar",
@@ -38816,7 +38816,7 @@
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 6.3
+      "segundos": 4.4
     },
     {
       "clave": "arriendo_local_tejar",
@@ -38828,31 +38828,31 @@
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 6.4
+      "segundos": 4.3
     },
     {
       "clave": "venta_lote_tejar",
       "etiqueta": "Venta - Lote - TEJAR",
       "archivo": "venta_lote_tejar.json",
-      "total": 50,
+      "total": 0,
       "operacion": "venta",
       "tipo": "lote",
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 9.2
+      "segundos": 4.6
     },
     {
       "clave": "arriendo_lote_tejar",
       "etiqueta": "Arriendo - Lote - TEJAR",
       "archivo": "arriendo_lote_tejar.json",
-      "total": 50,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "lote",
       "zona": "TEJAR",
       "slug": "tejar",
       "origen": "barrio",
-      "segundos": 8.9
+      "segundos": 4.5
     },
     {
       "clave": "venta_oficina_venecia",
@@ -38864,7 +38864,7 @@
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 4.8
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_oficina_venecia",
@@ -38876,79 +38876,79 @@
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 4.5
+      "segundos": 4.0
     },
     {
       "clave": "venta_bodega_venecia",
       "etiqueta": "Venta - Bodega - VENECIA",
       "archivo": "venta_bodega_venecia.json",
-      "total": 21,
+      "total": 0,
       "operacion": "venta",
       "tipo": "bodega",
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 7.0
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_bodega_venecia",
       "etiqueta": "Arriendo - Bodega - VENECIA",
       "archivo": "arriendo_bodega_venecia.json",
-      "total": 10,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "bodega",
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 7.0
+      "segundos": 4.0
     },
     {
       "clave": "venta_edificio_venecia",
       "etiqueta": "Venta - Edificio - VENECIA",
       "archivo": "venta_edificio_venecia.json",
-      "total": 39,
+      "total": 0,
       "operacion": "venta",
       "tipo": "edificio",
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 7.2
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_edificio_venecia",
       "etiqueta": "Arriendo - Edificio - VENECIA",
       "archivo": "arriendo_edificio_venecia.json",
-      "total": 50,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "edificio",
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 7.0
+      "segundos": 4.0
     },
     {
       "clave": "venta_local_venecia",
       "etiqueta": "Venta - Local - VENECIA",
       "archivo": "venta_local_venecia.json",
-      "total": 6,
+      "total": 0,
       "operacion": "venta",
       "tipo": "local",
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 6.9
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_local_venecia",
       "etiqueta": "Arriendo - Local - VENECIA",
       "archivo": "arriendo_local_venecia.json",
-      "total": 15,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "local",
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 7.0
+      "segundos": 4.0
     },
     {
       "clave": "venta_lote_venecia",
@@ -38960,7 +38960,7 @@
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 4.8
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_lote_venecia",
@@ -38972,7 +38972,7 @@
       "zona": "VENECIA",
       "slug": "venecia",
       "origen": "barrio",
-      "segundos": 5.1
+      "segundos": 4.4
     },
     {
       "clave": "venta_oficina_comuneros",
@@ -149552,7 +149552,7 @@
       "zona": "TIMIZA C",
       "slug": "timiza-c",
       "origen": "barrio",
-      "segundos": 4.4
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_local_timiza-c",
@@ -149564,7 +149564,7 @@
       "zona": "TIMIZA C",
       "slug": "timiza-c",
       "origen": "barrio",
-      "segundos": 4.3
+      "segundos": 4.0
     },
     {
       "clave": "venta_lote_timiza-c",
@@ -149576,7 +149576,7 @@
       "zona": "TIMIZA C",
       "slug": "timiza-c",
       "origen": "barrio",
-      "segundos": 4.7
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_lote_timiza-c",
@@ -149588,7 +149588,7 @@
       "zona": "TIMIZA C",
       "slug": "timiza-c",
       "origen": "barrio",
-      "segundos": 5.3
+      "segundos": 4.0
     },
     {
       "clave": "venta_oficina_tocarema",
@@ -149600,7 +149600,7 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 6.9
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_oficina_tocarema",
@@ -149612,7 +149612,7 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 4.8
+      "segundos": 4.0
     },
     {
       "clave": "venta_bodega_tocarema",
@@ -149624,7 +149624,7 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 4.7
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_bodega_tocarema",
@@ -149636,31 +149636,31 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 4.7
+      "segundos": 4.0
     },
     {
       "clave": "venta_edificio_tocarema",
       "etiqueta": "Venta - Edificio - TOCAREMA",
       "archivo": "venta_edificio_tocarema.json",
-      "total": 50,
+      "total": 0,
       "operacion": "venta",
       "tipo": "edificio",
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 7.1
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_edificio_tocarema",
       "etiqueta": "Arriendo - Edificio - TOCAREMA",
       "archivo": "arriendo_edificio_tocarema.json",
-      "total": 50,
+      "total": 0,
       "operacion": "arriendo",
       "tipo": "edificio",
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 6.9
+      "segundos": 4.1
     },
     {
       "clave": "venta_local_tocarema",
@@ -149672,7 +149672,7 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 4.3
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_local_tocarema",
@@ -149684,7 +149684,7 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 4.4
+      "segundos": 4.0
     },
     {
       "clave": "venta_lote_tocarema",
@@ -149696,7 +149696,7 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 4.6
+      "segundos": 4.0
     },
     {
       "clave": "arriendo_lote_tocarema",
@@ -149708,7 +149708,7 @@
       "zona": "TOCAREMA",
       "slug": "tocarema",
       "origen": "barrio",
-      "segundos": 4.5
+      "segundos": 4.0
     },
     {
       "clave": "venta_oficina_betania",
@@ -155949,6 +155949,366 @@
       "slug": "techo",
       "origen": "barrio",
       "segundos": 3.9
+    },
+    {
+      "clave": "venta_oficina_timiza",
+      "etiqueta": "Venta - Oficina - TIMIZA",
+      "archivo": "venta_oficina_timiza.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 4.6
+    },
+    {
+      "clave": "arriendo_oficina_timiza",
+      "etiqueta": "Arriendo - Oficina - TIMIZA",
+      "archivo": "arriendo_oficina_timiza.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_bodega_timiza",
+      "etiqueta": "Venta - Bodega - TIMIZA",
+      "archivo": "venta_bodega_timiza.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "arriendo_bodega_timiza",
+      "etiqueta": "Arriendo - Bodega - TIMIZA",
+      "archivo": "arriendo_bodega_timiza.json",
+      "total": 40,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "venta_edificio_timiza",
+      "etiqueta": "Venta - Edificio - TIMIZA",
+      "archivo": "venta_edificio_timiza.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "arriendo_edificio_timiza",
+      "etiqueta": "Arriendo - Edificio - TIMIZA",
+      "archivo": "arriendo_edificio_timiza.json",
+      "total": 50,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 6.9
+    },
+    {
+      "clave": "venta_local_timiza",
+      "etiqueta": "Venta - Local - TIMIZA",
+      "archivo": "venta_local_timiza.json",
+      "total": 13,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 6.8
+    },
+    {
+      "clave": "arriendo_local_timiza",
+      "etiqueta": "Arriendo - Local - TIMIZA",
+      "archivo": "arriendo_local_timiza.json",
+      "total": 16,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 6.7
+    },
+    {
+      "clave": "venta_lote_timiza",
+      "etiqueta": "Venta - Lote - TIMIZA",
+      "archivo": "venta_lote_timiza.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 4.2
+    },
+    {
+      "clave": "arriendo_lote_timiza",
+      "etiqueta": "Arriendo - Lote - TIMIZA",
+      "archivo": "arriendo_lote_timiza.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "TIMIZA",
+      "slug": "timiza",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_oficina_timiza-a",
+      "etiqueta": "Venta - Oficina - TIMIZA A",
+      "archivo": "venta_oficina_timiza-a.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_oficina_timiza-a",
+      "etiqueta": "Arriendo - Oficina - TIMIZA A",
+      "archivo": "arriendo_oficina_timiza-a.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "venta_bodega_timiza-a",
+      "etiqueta": "Venta - Bodega - TIMIZA A",
+      "archivo": "venta_bodega_timiza-a.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.5
+    },
+    {
+      "clave": "arriendo_bodega_timiza-a",
+      "etiqueta": "Arriendo - Bodega - TIMIZA A",
+      "archivo": "arriendo_bodega_timiza-a.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.4
+    },
+    {
+      "clave": "venta_edificio_timiza-a",
+      "etiqueta": "Venta - Edificio - TIMIZA A",
+      "archivo": "venta_edificio_timiza-a.json",
+      "total": 50,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 6.9
+    },
+    {
+      "clave": "arriendo_edificio_timiza-a",
+      "etiqueta": "Arriendo - Edificio - TIMIZA A",
+      "archivo": "arriendo_edificio_timiza-a.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "venta_local_timiza-a",
+      "etiqueta": "Venta - Local - TIMIZA A",
+      "archivo": "venta_local_timiza-a.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "arriendo_local_timiza-a",
+      "etiqueta": "Arriendo - Local - TIMIZA A",
+      "archivo": "arriendo_local_timiza-a.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "venta_lote_timiza-a",
+      "etiqueta": "Venta - Lote - TIMIZA A",
+      "archivo": "venta_lote_timiza-a.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "arriendo_lote_timiza-a",
+      "etiqueta": "Arriendo - Lote - TIMIZA A",
+      "archivo": "arriendo_lote_timiza-a.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "TIMIZA A",
+      "slug": "timiza-a",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "venta_oficina_tundama",
+      "etiqueta": "Venta - Oficina - TUNDAMA",
+      "archivo": "venta_oficina_tundama.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "oficina",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "arriendo_oficina_tundama",
+      "etiqueta": "Arriendo - Oficina - TUNDAMA",
+      "archivo": "arriendo_oficina_tundama.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "oficina",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "venta_bodega_tundama",
+      "etiqueta": "Venta - Bodega - TUNDAMA",
+      "archivo": "venta_bodega_tundama.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "bodega",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "arriendo_bodega_tundama",
+      "etiqueta": "Arriendo - Bodega - TUNDAMA",
+      "archivo": "arriendo_bodega_tundama.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "bodega",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "venta_edificio_tundama",
+      "etiqueta": "Venta - Edificio - TUNDAMA",
+      "archivo": "venta_edificio_tundama.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "edificio",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "arriendo_edificio_tundama",
+      "etiqueta": "Arriendo - Edificio - TUNDAMA",
+      "archivo": "arriendo_edificio_tundama.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "edificio",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "venta_local_tundama",
+      "etiqueta": "Venta - Local - TUNDAMA",
+      "archivo": "venta_local_tundama.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "local",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 3.9
+    },
+    {
+      "clave": "arriendo_local_tundama",
+      "etiqueta": "Arriendo - Local - TUNDAMA",
+      "archivo": "arriendo_local_tundama.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "local",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "venta_lote_tundama",
+      "etiqueta": "Venta - Lote - TUNDAMA",
+      "archivo": "venta_lote_tundama.json",
+      "total": 0,
+      "operacion": "venta",
+      "tipo": "lote",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
+    },
+    {
+      "clave": "arriendo_lote_tundama",
+      "etiqueta": "Arriendo - Lote - TUNDAMA",
+      "archivo": "arriendo_lote_tundama.json",
+      "total": 0,
+      "operacion": "arriendo",
+      "tipo": "lote",
+      "zona": "TUNDAMA",
+      "slug": "tundama",
+      "origen": "barrio",
+      "segundos": 4.0
     }
   ],
   "consolidados": {
