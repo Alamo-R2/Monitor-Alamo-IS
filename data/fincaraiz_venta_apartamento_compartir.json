@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.21 06:35",
+  "generado": "2026.DIC.26 18:30",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 213000000,
+      "area": 48.0,
+      "precioM2": 4437500,
+      "administracion": 112524.0,
+      "barrio": "COMPARTIR",
+      "upl": "Arborizadora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-compartir-bogota/194676668",
+      "titulo": "Apartamento en Venta en Compartir, Bogotá",
+      "id_domus": "194676668",
+      "fechaPublicacion": "2026-11-27",
+      "lat": 4.7553996304708,
+      "lon": -74.106216430664,
+      "location_type": "exacta",
+      "zonaConsulta": "COMPARTIR",
+      "zonaSlug": "compartir",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 700000000,
       "area": 55.0,
       "precioM2": 12727273,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2026-10-13",
       "lat": 4.7579079711684,
       "lon": -74.116043117464,
-      "location_type": "exacta",
-      "zonaConsulta": "COMPARTIR",
-      "zonaSlug": "compartir",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 213000000,
-      "area": 48.0,
-      "precioM2": 4437500,
-      "administracion": 112524.0,
-      "barrio": "COMPARTIR",
-      "upl": "Arborizadora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-compartir-bogota/194676668",
-      "titulo": "Apartamento en Venta en Compartir, Bogotá",
-      "id_domus": "194676668",
-      "fechaPublicacion": "2026-11-27",
-      "lat": 4.7553996304708,
-      "lon": -74.106216430664,
       "location_type": "exacta",
       "zonaConsulta": "COMPARTIR",
       "zonaSlug": "compartir",
