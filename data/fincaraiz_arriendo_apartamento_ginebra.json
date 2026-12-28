@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 02:00",
+  "generado": "2026.DIC.28 13:45",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -25,7 +25,7 @@
       "habitaciones": 2,
       "banos": 4,
       "parqueaderos": 2,
-      "estrato": 5,
+      "estrato": 5.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-altos-de-bella-suiza-bogota/194463063",
@@ -57,7 +57,7 @@
       "habitaciones": 5,
       "banos": 5,
       "parqueaderos": 3,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194335600",
@@ -89,7 +89,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194678602",
@@ -121,7 +121,7 @@
       "habitaciones": 4,
       "banos": 6,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosques-del-marques-bogota/194139425",
@@ -153,7 +153,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/193774214",
@@ -185,7 +185,7 @@
       "habitaciones": 3,
       "banos": 5,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194259634",
@@ -217,7 +217,7 @@
       "habitaciones": 3,
       "banos": 3,
       "parqueaderos": 2,
-      "estrato": 5,
+      "estrato": 5.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-iraka-bogota/194048862",
@@ -238,102 +238,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 11301000,
-      "area": 232.0,
-      "precioM2": 48711,
-      "administracion": 1750000.0,
-      "barrio": "GINEBRA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 3,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-altos-de-bella-suiza-bogota/194541353",
-      "titulo": "Apartamento en Arriendo en Altos de Bella Suiza, Bogotá",
-      "id_domus": "194541353",
-      "fechaPublicacion": "2026-11-11",
-      "lat": 4.710729,
-      "lon": -74.028239,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 19088100,
-      "area": 409.0,
-      "precioM2": 46670,
-      "administracion": 2911900.0,
-      "barrio": "GINEBRA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 4,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosques-del-marques-bogota/194531412",
-      "titulo": "Apartamento en Arriendo en Bosques del Marques, Bogotá",
-      "id_domus": "194531412",
-      "fechaPublicacion": "2026-11-10",
-      "lat": 4.70994949223,
-      "lon": -74.025085085181,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 19100000,
-      "area": 360.0,
-      "precioM2": 53056,
-      "administracion": 2900000.0,
-      "barrio": "BOSQUE MEDINA",
-      "upl": "Usaquén",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 4,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194756333",
-      "titulo": "Apartamento en Arriendo en Bosque Medina, Bogotá",
-      "id_domus": "194756333",
-      "fechaPublicacion": "2026-12-17",
-      "lat": 4.7097364,
-      "lon": -74.0249337,
-      "location_type": "exacta",
-      "zonaConsulta": "GINEBRA",
-      "zonaSlug": "ginebra",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 20000000,
       "area": 326.0,
       "precioM2": 61350,
@@ -345,7 +249,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosques-del-marques-bogota/194637192",
@@ -360,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -377,7 +281,7 @@
       "habitaciones": 4,
       "banos": 5,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-usaquen-bogota/194193899",
@@ -392,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -409,7 +313,7 @@
       "habitaciones": 4,
       "banos": 4,
       "parqueaderos": 2,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bogota/193661590",
@@ -424,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -441,7 +345,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 3,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/193503015",
@@ -456,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -473,7 +377,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194118828",
@@ -488,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -505,7 +409,7 @@
       "habitaciones": 3,
       "banos": 3,
       "parqueaderos": 3,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194056489",
@@ -520,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -537,7 +441,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194758505",
@@ -552,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -569,7 +473,7 @@
       "habitaciones": 4,
       "banos": 4,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194171726",
@@ -584,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -601,7 +505,7 @@
       "habitaciones": 4,
       "banos": 3,
       "parqueaderos": 2,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/192970434",
@@ -616,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -633,7 +537,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 4,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194432974",
@@ -648,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -665,7 +569,7 @@
       "habitaciones": 3,
       "banos": 4,
       "parqueaderos": 2,
-      "estrato": 6,
+      "estrato": 6.0,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
       "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/193080207",
@@ -674,6 +578,102 @@
       "fechaPublicacion": "2025-11-10",
       "lat": 4.7097364,
       "lon": -74.0249337,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 30000000,
+      "area": 429.0,
+      "precioM2": 69930,
+      "administracion": 4000000.0,
+      "barrio": "BOSQUE MEDINA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 6,
+      "parqueaderos": 4,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosque-medina-bogota/194510441",
+      "titulo": "Apartamento en Arriendo en Bosque Medina, Bogotá",
+      "id_domus": "194510441",
+      "fechaPublicacion": "2026-11-05",
+      "lat": 4.7110953,
+      "lon": -74.0263401,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 8450000,
+      "area": 211.0,
+      "precioM2": 40047,
+      "administracion": 2161000.0,
+      "barrio": "GINEBRA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosques-del-marques-bogota/194542350",
+      "titulo": "Apartamento en Arriendo en Bosques del Marques, Bogotá",
+      "id_domus": "194542350",
+      "fechaPublicacion": "2026-11-11",
+      "lat": 4.7115756,
+      "lon": -74.0270608,
+      "location_type": "exacta",
+      "zonaConsulta": "GINEBRA",
+      "zonaSlug": "ginebra",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 12500000,
+      "area": 265.0,
+      "precioM2": 47170,
+      "administracion": 2300000.0,
+      "barrio": "GINEBRA",
+      "upl": "Usaquén",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 4,
+      "estrato": 6.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bosques-del-marques-bogota/192707130",
+      "titulo": "Apartamento en Arriendo en Bosques del Marques, Bogotá",
+      "id_domus": "192707130",
+      "fechaPublicacion": "2025-07-31",
+      "lat": 4.70994949223,
+      "lon": -74.025085085181,
       "location_type": "exacta",
       "zonaConsulta": "GINEBRA",
       "zonaSlug": "ginebra",
