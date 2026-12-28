@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "zona": "SAN ISIDRO RURAL II",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.20 20:50",
+  "generado": "2026.DIC.28 01:46",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 600000,
+      "area": 16.0,
+      "precioM2": 37500,
+      "administracion": null,
+      "barrio": "SAN ISIDRO",
+      "upl": "Cerros Orientales",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-isidro-bogota/193244751",
+      "titulo": "Apartamento en Arriendo en San isidro, Bogotá",
+      "id_domus": "193244751",
+      "fechaPublicacion": "2026-01-04",
+      "lat": 4.6640243,
+      "lon": -74.0219679,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN ISIDRO RURAL II",
+      "zonaSlug": "san-isidro-rural-ii",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 860000,
       "area": 40.0,
       "precioM2": 21500,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],

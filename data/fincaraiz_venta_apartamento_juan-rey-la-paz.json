@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "zona": "JUAN REY (LA PAZ)",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.22 02:55",
+  "generado": "2026.DIC.28 01:46",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 184500000,
+      "area": 41.0,
+      "precioM2": 4500000,
+      "administracion": null,
+      "barrio": "SAN RAFAEL",
+      "upl": "Cerros Orientales",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-rafael-bogota/194786479",
+      "titulo": "Apartamento en Venta en San rafael, Bogotá",
+      "id_domus": "194786479",
+      "fechaPublicacion": "2026-12-26",
+      "lat": 4.5270479,
+      "lon": -74.0884142,
+      "location_type": "exacta",
+      "zonaConsulta": "JUAN REY (LA PAZ)",
+      "zonaSlug": "juan-rey-la-paz",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 135000000,
       "area": 41.0,
       "precioM2": 3292683,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
