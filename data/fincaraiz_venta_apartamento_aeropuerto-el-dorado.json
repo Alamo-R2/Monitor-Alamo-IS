@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.22 12:14",
+  "generado": "2026.DIC.29 22:54",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 290000000,
+      "area": 29.0,
+      "precioM2": 10000000,
+      "administracion": null,
+      "barrio": "AEROPUERTO EL DORADO",
+      "upl": "Engativá",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194786885",
+      "titulo": "Apartamento en Venta en Engativá, Bogotá",
+      "id_domus": "194786885",
+      "fechaPublicacion": "2026-12-27",
+      "lat": 4.6864321,
+      "lon": -74.1253494,
+      "location_type": "exacta",
+      "zonaConsulta": "AEROPUERTO EL DORADO",
+      "zonaSlug": "aeropuerto-el-dorado",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,15 +136,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 300000000,
+      "precio": 240000000,
       "area": 28.0,
-      "precioM2": 10714286,
+      "precioM2": 8571429,
       "administracion": 166900.0,
       "barrio": "AEROPUERTO EL DORADO",
       "upl": "Engativá",
@@ -120,48 +152,16 @@
       "direccion": "",
       "habitaciones": 1,
       "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194135640",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194135640",
-      "fechaPublicacion": "2026-08-19",
-      "lat": 4.686533,
-      "lon": -74.124656,
-      "location_type": "exacta",
-      "zonaConsulta": "AEROPUERTO EL DORADO",
-      "zonaSlug": "aeropuerto-el-dorado",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 215000000,
-      "area": 45.0,
-      "precioM2": 4777778,
-      "administracion": 201365.0,
-      "barrio": "AEROPUERTO EL DORADO",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
       "parqueaderos": 1.0,
-      "estrato": 3,
+      "estrato": 4,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bogota/194496124",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bogota/194318936",
       "titulo": "Apartamento en Venta en Bogotá",
-      "id_domus": "194496124",
-      "fechaPublicacion": "2026-11-03",
-      "lat": 4.6966482,
-      "lon": -74.1344685,
+      "id_domus": "194318936",
+      "fechaPublicacion": "2026-09-25",
+      "lat": 4.686392,
+      "lon": -74.125115,
       "location_type": "exacta",
       "zonaConsulta": "AEROPUERTO EL DORADO",
       "zonaSlug": "aeropuerto-el-dorado",
@@ -169,38 +169,6 @@
     },
     {
       "id": "MI-6",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 205000000,
-      "area": 56.0,
-      "precioM2": 3660714,
-      "administracion": 350000.0,
-      "barrio": "AEROPUERTO EL DORADO",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-valle-del-lili-bogota/194749100",
-      "titulo": "Apartamento en Venta en Valle del Lili, Bogotá",
-      "id_domus": "194749100",
-      "fechaPublicacion": "2026-12-15",
-      "lat": 4.6824348,
-      "lon": -74.1358551,
-      "location_type": "exacta",
-      "zonaConsulta": "AEROPUERTO EL DORADO",
-      "zonaSlug": "aeropuerto-el-dorado",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -232,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -264,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-8",
       "operacion": [
         "Venta"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Venta"
       ],
@@ -354,6 +322,38 @@
       "fechaPublicacion": "2026-12-16",
       "lat": 4.698655984123,
       "lon": -74.14991112011,
+      "location_type": "exacta",
+      "zonaConsulta": "AEROPUERTO EL DORADO",
+      "zonaSlug": "aeropuerto-el-dorado",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 300000000,
+      "area": 28.0,
+      "precioM2": 10714286,
+      "administracion": 166900.0,
+      "barrio": "AEROPUERTO EL DORADO",
+      "upl": "Engativá",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194135640",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194135640",
+      "fechaPublicacion": "2026-08-19",
+      "lat": 4.686533,
+      "lon": -74.124656,
       "location_type": "exacta",
       "zonaConsulta": "AEROPUERTO EL DORADO",
       "zonaSlug": "aeropuerto-el-dorado",
