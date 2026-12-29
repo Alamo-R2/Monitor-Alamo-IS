@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 8,
   "zona": "QUIROGA CENTRAL",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.25 11:51",
+  "generado": "2026.DIC.29 07:46",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1000000,
+      "area": 60.0,
+      "precioM2": 16667,
+      "administracion": null,
+      "barrio": "QUIROGA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-quiroga-bogota/194775597",
+      "titulo": "Apartamento en Arriendo en Quiroga, Bogotá",
+      "id_domus": "194775597",
+      "fechaPublicacion": "2026-12-22",
+      "lat": 4.582027522577,
+      "lon": -74.117361489016,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIROGA CENTRAL",
+      "zonaSlug": "quiroga-central",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1497000,
       "area": 60.0,
       "precioM2": 24950,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 850000,
+      "area": 21.0,
+      "precioM2": 40476,
+      "administracion": 107000.0,
+      "barrio": "QUIROGA CENTRAL",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-quiroga-central-bogota/193003943",
+      "titulo": "Apartamento en Arriendo en Quiroga central, Bogotá",
+      "id_domus": "193003943",
+      "fechaPublicacion": "2025-10-20",
+      "lat": 4.5830193,
+      "lon": -74.1150228,
+      "location_type": "exacta",
+      "zonaConsulta": "QUIROGA CENTRAL",
+      "zonaSlug": "quiroga-central",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -168,15 +232,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 1600000,
+      "precio": 1599000,
       "area": 40.0,
-      "precioM2": 40000,
+      "precioM2": 39975,
       "administracion": null,
       "barrio": "QUIROGA I",
       "upl": "Restrepo",

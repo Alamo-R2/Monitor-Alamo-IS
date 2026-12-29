@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 14,
+  "total": 15,
   "zona": "PORVENIR",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.21 19:35",
+  "generado": "2026.DIC.29 07:46",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1000000,
-      "area": 60.0,
-      "precioM2": 16667,
-      "administracion": 138000.0,
-      "barrio": "PORVENIR",
-      "upl": "Rafael Uribe",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-danubio-azul-bogota/194703292",
-      "titulo": "Apartamento en Arriendo en Danubio azul, Bogotá",
-      "id_domus": "194703292",
-      "fechaPublicacion": "2026-12-03",
-      "lat": 4.5315669,
-      "lon": -74.1194398,
-      "location_type": "exacta",
-      "zonaConsulta": "PORVENIR",
-      "zonaSlug": "porvenir",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -136,39 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 918200,
-      "area": 47.0,
-      "precioM2": 19536,
-      "administracion": 131800.0,
-      "barrio": "YOMASA",
-      "upl": "Rafael Uribe",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-yomasa-bogota/194718080",
-      "titulo": "Apartamento en Arriendo en Yomasa, Bogotá",
-      "id_domus": "194718080",
-      "fechaPublicacion": "2026-12-07",
-      "lat": 4.5290569209558,
-      "lon": -74.11556935676,
-      "location_type": "exacta",
-      "zonaConsulta": "PORVENIR",
-      "zonaSlug": "porvenir",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-6",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -232,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +296,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-10",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 950000,
+      "area": 54.0,
+      "precioM2": 17593,
+      "administracion": 150000.0,
+      "barrio": "SALAZAR USME",
+      "upl": "Rafael Uribe",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-salazar-usme-bogota/194779282",
+      "titulo": "Apartamento en Arriendo en Salazar usme, Bogotá",
+      "id_domus": "194779282",
+      "fechaPublicacion": "2026-12-23",
+      "lat": 4.5309081,
+      "lon": -74.1201666,
+      "location_type": "exacta",
+      "zonaConsulta": "PORVENIR",
+      "zonaSlug": "porvenir",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -386,6 +354,38 @@
       "fechaPublicacion": "2026-12-15",
       "lat": 4.5338224,
       "lon": -74.1114232,
+      "location_type": "exacta",
+      "zonaConsulta": "PORVENIR",
+      "zonaSlug": "porvenir",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-12",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1400000,
+      "area": 51.0,
+      "precioM2": 27451,
+      "administracion": null,
+      "barrio": "SALAZAR USME",
+      "upl": "Rafael Uribe",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-salazar-usme-bogota/194771958",
+      "titulo": "Apartamento en Arriendo en Salazar usme, Bogotá",
+      "id_domus": "194771958",
+      "fechaPublicacion": "2026-12-21",
+      "lat": 4.5416976,
+      "lon": -74.1195946,
       "location_type": "exacta",
       "zonaConsulta": "PORVENIR",
       "zonaSlug": "porvenir",
@@ -450,6 +450,38 @@
       "fechaPublicacion": "2026-11-25",
       "lat": 4.5387217,
       "lon": -74.1177902,
+      "location_type": "exacta",
+      "zonaConsulta": "PORVENIR",
+      "zonaSlug": "porvenir",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1200000,
+      "area": 56.0,
+      "precioM2": 21429,
+      "administracion": null,
+      "barrio": "PORVENIR",
+      "upl": "Rafael Uribe",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-porvenir-bogota/194776307",
+      "titulo": "Apartamento en Arriendo en Porvenir, Bogotá",
+      "id_domus": "194776307",
+      "fechaPublicacion": "2026-12-22",
+      "lat": 4.5294848,
+      "lon": -74.1159497,
       "location_type": "exacta",
       "zonaConsulta": "PORVENIR",
       "zonaSlug": "porvenir",

@@ -5,42 +5,10 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.25 11:51",
+  "generado": "2026.DIC.29 07:46",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 205000000,
-      "area": 51.0,
-      "precioM2": 4019608,
-      "administracion": 160000.0,
-      "barrio": "GRANJAS SAN PABLO",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-granjas-san-pablo-bogota/193356086",
-      "titulo": "Apartamento en Venta en Granjas san pablo, Bogotá",
-      "id_domus": "193356086",
-      "fechaPublicacion": "2026-02-04",
-      "lat": 4.5699867,
-      "lon": -74.1126966,
-      "location_type": "exacta",
-      "zonaConsulta": "GRANJAS SAN PABLO",
-      "zonaSlug": "granjas-san-pablo",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -98,6 +66,38 @@
       "fechaPublicacion": "2026-12-12",
       "lat": 4.5755734,
       "lon": -74.1185363,
+      "location_type": "exacta",
+      "zonaConsulta": "GRANJAS SAN PABLO",
+      "zonaSlug": "granjas-san-pablo",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 205000000,
+      "area": 51.0,
+      "precioM2": 4019608,
+      "administracion": 160000.0,
+      "barrio": "GRANJAS SAN PABLO",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-granjas-san-pablo-bogota/193356086",
+      "titulo": "Apartamento en Venta en Granjas san pablo, Bogotá",
+      "id_domus": "193356086",
+      "fechaPublicacion": "2026-02-04",
+      "lat": 4.5699867,
+      "lon": -74.1126966,
       "location_type": "exacta",
       "zonaConsulta": "GRANJAS SAN PABLO",
       "zonaSlug": "granjas-san-pablo",

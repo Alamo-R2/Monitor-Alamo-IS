@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "EL NEVADO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.21 19:35",
+  "generado": "2026.DIC.29 07:46",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -78,6 +78,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 228000000,
+      "area": 59.0,
+      "precioM2": 3864407,
+      "administracion": 90004.0,
+      "barrio": "EL NEVADO",
+      "upl": "Rafael Uribe",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-porvenir-bogota/194777524",
+      "titulo": "Apartamento en Venta en El porvenir, Bogotá",
+      "id_domus": "194777524",
+      "fechaPublicacion": "2026-12-22",
+      "lat": 4.5289219,
+      "lon": -74.1155048,
+      "location_type": "exacta",
+      "zonaConsulta": "EL NEVADO",
+      "zonaSlug": "el-nevado",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-4",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 1100000000,
       "area": 97.0,
       "precioM2": 11340206,
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
