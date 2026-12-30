@@ -1,88 +1,5 @@
 [
   {
-    "grupo": "cada5",
-    "generado": "2026.OCT.25 14:05",
-    "iso": "2026-10-25T14:05:59",
-    "total": 452,
-    "segundos_total": 106.9,
-    "datasets": [
-      {
-        "clave": "venta_apartamento_restrepo",
-        "total": 52,
-        "segundos": 9.1
-      },
-      {
-        "clave": "arriendo_apartamento_restrepo",
-        "total": 22,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_salitre",
-        "total": 57,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_salitre",
-        "total": 54,
-        "segundos": 8.9
-      },
-      {
-        "clave": "venta_apartamento_torca",
-        "total": 51,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_torca",
-        "total": 50,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_suba",
-        "total": 54,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_suba",
-        "total": 48,
-        "segundos": 9.4
-      },
-      {
-        "clave": "venta_apartamento_rincon-de-suba",
-        "total": 5,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_rincon-de-suba",
-        "total": 5,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_tibabuyes",
-        "total": 51,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_tibabuyes",
-        "total": 3,
-        "segundos": 8.8
-      }
-    ],
-    "variaciones": {
-      "venta_apartamento_restrepo": 2,
-      "arriendo_apartamento_restrepo": 2,
-      "venta_apartamento_salitre": 4,
-      "arriendo_apartamento_salitre": -1,
-      "venta_apartamento_torca": -2,
-      "arriendo_apartamento_torca": 0,
-      "venta_apartamento_suba": 3,
-      "arriendo_apartamento_suba": -3,
-      "venta_apartamento_rincon-de-suba": 0,
-      "arriendo_apartamento_rincon-de-suba": 0,
-      "venta_apartamento_tibabuyes": 1,
-      "arriendo_apartamento_tibabuyes": -1
-    }
-  },
-  {
     "grupo": "barrios_res",
     "generado": "2026.OCT.25 14:50",
     "iso": "2026-10-25T14:50:08",
@@ -313958,5 +313875,148 @@
       }
     ],
     "variaciones": {}
+  },
+  {
+    "grupo": "diario",
+    "generado": "2026.DIC.30 16:41",
+    "iso": "2026-12-30T16:41:12",
+    "total": 973,
+    "segundos_total": 150.7,
+    "datasets": [
+      {
+        "clave": "venta_apartamento_centro-historico",
+        "total": 3,
+        "segundos": 6.9
+      },
+      {
+        "clave": "arriendo_apartamento_centro-historico",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "venta_apartamento_teusaquillo",
+        "total": 52,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_apartamento_teusaquillo",
+        "total": 51,
+        "segundos": 6.9
+      },
+      {
+        "clave": "venta_apartamento_puente-aranda",
+        "total": 51,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_apartamento_puente-aranda",
+        "total": 52,
+        "segundos": 7.0
+      },
+      {
+        "clave": "venta_apartamento_barrios-unidos",
+        "total": 51,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_apartamento_barrios-unidos",
+        "total": 50,
+        "segundos": 7.0
+      },
+      {
+        "clave": "venta_apartamento_chapinero",
+        "total": 53,
+        "segundos": 6.9
+      },
+      {
+        "clave": "arriendo_apartamento_chapinero",
+        "total": 59,
+        "segundos": 7.0
+      },
+      {
+        "clave": "venta_apartamento_britalia",
+        "total": 50,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_apartamento_britalia",
+        "total": 10,
+        "segundos": 6.9
+      },
+      {
+        "clave": "venta_apartamento_toberin",
+        "total": 49,
+        "segundos": 6.9
+      },
+      {
+        "clave": "arriendo_apartamento_toberin",
+        "total": 25,
+        "segundos": 7.0
+      },
+      {
+        "clave": "venta_apartamento_usaquen",
+        "total": 55,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_apartamento_usaquen",
+        "total": 56,
+        "segundos": 7.0
+      },
+      {
+        "clave": "venta_apartamento_niza",
+        "total": 51,
+        "segundos": 6.9
+      },
+      {
+        "clave": "arriendo_apartamento_niza",
+        "total": 49,
+        "segundos": 7.0
+      },
+      {
+        "clave": "venta_apartamento_fontibon",
+        "total": 52,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_apartamento_fontibon",
+        "total": 53,
+        "segundos": 6.9
+      },
+      {
+        "clave": "venta_apartamento_engativa",
+        "total": 51,
+        "segundos": 7.0
+      },
+      {
+        "clave": "arriendo_apartamento_engativa",
+        "total": 50,
+        "segundos": 6.9
+      }
+    ],
+    "variaciones": {
+      "venta_apartamento_centro-historico": 0,
+      "arriendo_apartamento_centro-historico": 0,
+      "venta_apartamento_teusaquillo": 3,
+      "arriendo_apartamento_teusaquillo": 0,
+      "venta_apartamento_puente-aranda": 0,
+      "arriendo_apartamento_puente-aranda": 0,
+      "venta_apartamento_barrios-unidos": 1,
+      "arriendo_apartamento_barrios-unidos": -1,
+      "venta_apartamento_chapinero": 1,
+      "arriendo_apartamento_chapinero": -1,
+      "venta_apartamento_britalia": 0,
+      "arriendo_apartamento_britalia": 2,
+      "venta_apartamento_toberin": 1,
+      "arriendo_apartamento_toberin": -1,
+      "venta_apartamento_usaquen": 2,
+      "arriendo_apartamento_usaquen": 2,
+      "venta_apartamento_niza": 1,
+      "arriendo_apartamento_niza": 0,
+      "venta_apartamento_fontibon": 0,
+      "arriendo_apartamento_fontibon": 1,
+      "venta_apartamento_engativa": 0,
+      "arriendo_apartamento_engativa": 0
+    }
   }
 ]
