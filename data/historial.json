@@ -1,148 +1,5 @@
 [
   {
-    "grupo": "diario",
-    "generado": "2026.OCT.25 13:26",
-    "iso": "2026-10-25T13:26:52",
-    "total": 955,
-    "segundos_total": 194.9,
-    "datasets": [
-      {
-        "clave": "venta_apartamento_centro-historico",
-        "total": 3,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_centro-historico",
-        "total": 7,
-        "segundos": 8.7
-      },
-      {
-        "clave": "venta_apartamento_teusaquillo",
-        "total": 54,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_teusaquillo",
-        "total": 51,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_puente-aranda",
-        "total": 49,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_puente-aranda",
-        "total": 44,
-        "segundos": 9.0
-      },
-      {
-        "clave": "venta_apartamento_barrios-unidos",
-        "total": 42,
-        "segundos": 8.8
-      },
-      {
-        "clave": "arriendo_apartamento_barrios-unidos",
-        "total": 53,
-        "segundos": 9.0
-      },
-      {
-        "clave": "venta_apartamento_chapinero",
-        "total": 57,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_chapinero",
-        "total": 55,
-        "segundos": 8.9
-      },
-      {
-        "clave": "venta_apartamento_britalia",
-        "total": 51,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_britalia",
-        "total": 8,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_toberin",
-        "total": 50,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_toberin",
-        "total": 30,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_usaquen",
-        "total": 53,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_usaquen",
-        "total": 55,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_niza",
-        "total": 52,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_niza",
-        "total": 51,
-        "segundos": 8.9
-      },
-      {
-        "clave": "venta_apartamento_fontibon",
-        "total": 52,
-        "segundos": 8.9
-      },
-      {
-        "clave": "arriendo_apartamento_fontibon",
-        "total": 50,
-        "segundos": 8.8
-      },
-      {
-        "clave": "venta_apartamento_engativa",
-        "total": 52,
-        "segundos": 9.0
-      },
-      {
-        "clave": "arriendo_apartamento_engativa",
-        "total": 36,
-        "segundos": 8.7
-      }
-    ],
-    "variaciones": {
-      "venta_apartamento_centro-historico": 0,
-      "arriendo_apartamento_centro-historico": 0,
-      "venta_apartamento_teusaquillo": 0,
-      "arriendo_apartamento_teusaquillo": 0,
-      "venta_apartamento_puente-aranda": 0,
-      "arriendo_apartamento_puente-aranda": 1,
-      "venta_apartamento_barrios-unidos": 0,
-      "arriendo_apartamento_barrios-unidos": 0,
-      "venta_apartamento_chapinero": -3,
-      "arriendo_apartamento_chapinero": 1,
-      "venta_apartamento_britalia": 0,
-      "arriendo_apartamento_britalia": 0,
-      "venta_apartamento_toberin": 0,
-      "arriendo_apartamento_toberin": 0,
-      "venta_apartamento_usaquen": 0,
-      "arriendo_apartamento_usaquen": 2,
-      "venta_apartamento_niza": 1,
-      "arriendo_apartamento_niza": 0,
-      "venta_apartamento_fontibon": 1,
-      "arriendo_apartamento_fontibon": 0,
-      "venta_apartamento_engativa": 0,
-      "arriendo_apartamento_engativa": 0
-    }
-  },
-  {
     "grupo": "cada5",
     "generado": "2026.OCT.25 14:05",
     "iso": "2026-10-25T14:05:59",
@@ -313688,6 +313545,416 @@
         "clave": "ciencuadras_arriendo_apartamento_san-rafael-usme",
         "total": 0,
         "segundos": 3.9
+      }
+    ],
+    "variaciones": {}
+  },
+  {
+    "grupo": "barrios",
+    "generado": "2026.DIC.30 14:57",
+    "iso": "2026-12-30T14:57:30",
+    "total": 215,
+    "segundos_total": 349.9,
+    "datasets": [
+      {
+        "clave": "venta_oficina_galan",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "arriendo_oficina_galan",
+        "total": 5,
+        "segundos": 6.9
+      },
+      {
+        "clave": "venta_bodega_galan",
+        "total": 7,
+        "segundos": 6.9
+      },
+      {
+        "clave": "arriendo_bodega_galan",
+        "total": 6,
+        "segundos": 6.8
+      },
+      {
+        "clave": "venta_edificio_galan",
+        "total": 47,
+        "segundos": 6.9
+      },
+      {
+        "clave": "arriendo_edificio_galan",
+        "total": 50,
+        "segundos": 6.9
+      },
+      {
+        "clave": "venta_local_galan",
+        "total": 0,
+        "segundos": 4.4
+      },
+      {
+        "clave": "arriendo_local_galan",
+        "total": 0,
+        "segundos": 4.3
+      },
+      {
+        "clave": "venta_lote_galan",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "arriendo_lote_galan",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "venta_oficina_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "arriendo_oficina_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.7
+      },
+      {
+        "clave": "venta_bodega_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "arriendo_bodega_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "venta_edificio_gran-britalia-i",
+        "total": 50,
+        "segundos": 6.9
+      },
+      {
+        "clave": "arriendo_edificio_gran-britalia-i",
+        "total": 50,
+        "segundos": 6.9
+      },
+      {
+        "clave": "venta_local_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.4
+      },
+      {
+        "clave": "arriendo_local_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.2
+      },
+      {
+        "clave": "venta_lote_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.6
+      },
+      {
+        "clave": "arriendo_lote_gran-britalia-i",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "venta_oficina_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "arriendo_oficina_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "venta_bodega_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "arriendo_bodega_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.5
+      },
+      {
+        "clave": "venta_edificio_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_la-magdalena-i",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_oficina_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_la-magdalena-rural",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_oficina_las-acacias",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_oficina_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_las-acacias",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_oficina_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_las-margaritas",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_las-margaritas",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "venta_oficina_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_bodega_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_llano-grande",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_oficina_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_oficina_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_bodega_los-almendros",
+        "total": 0,
+        "segundos": 4.1
+      },
+      {
+        "clave": "arriendo_bodega_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_edificio_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_edificio_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_local_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_local_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "venta_lote_los-almendros",
+        "total": 0,
+        "segundos": 4.0
+      },
+      {
+        "clave": "arriendo_lote_los-almendros",
+        "total": 0,
+        "segundos": 4.7
       }
     ],
     "variaciones": {}

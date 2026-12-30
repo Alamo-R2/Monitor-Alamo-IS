@@ -1,19 +1,19 @@
 {
-  "generado": "2026.DIC.29 15:41",
+  "generado": "2026.DIC.30 14:57",
   "busquedas": 80,
-  "con_cero": 75,
+  "con_cero": 73,
   "por_tipo": {
     "oficina": {
       "n": 16,
-      "cero": 16
+      "cero": 15
     },
     "bodega": {
       "n": 16,
-      "cero": 16
+      "cero": 14
     },
     "edificio": {
       "n": 16,
-      "cero": 11
+      "cero": 12
     },
     "local": {
       "n": 16,
@@ -25,8 +25,6 @@
     }
   },
   "alertas": [
-    "tipo 'oficina' dio 0 en las 16 busquedas del bloque (revisar slug/tipo)",
-    "tipo 'bodega' dio 0 en las 16 busquedas del bloque (revisar slug/tipo)",
     "tipo 'local' dio 0 en las 16 busquedas del bloque (revisar slug/tipo)",
     "tipo 'lote' dio 0 en las 16 busquedas del bloque (revisar slug/tipo)"
   ]
