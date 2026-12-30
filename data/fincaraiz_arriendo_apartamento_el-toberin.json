@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 19:42",
+  "generado": "2026.DIC.30 23:01",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -142,9 +142,9 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2000000,
-      "area": 60.0,
-      "precioM2": 33333,
+      "precio": 2150000,
+      "area": 64.0,
+      "precioM2": 33594,
       "administracion": null,
       "barrio": "EL TOBERIN",
       "upl": "Britalia",
@@ -152,16 +152,16 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": null,
-      "estrato": 4,
+      "parqueaderos": 1.0,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-toberin-bogota/194720169",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-toberin-bogota/194792155",
       "titulo": "Apartamento en Arriendo en Toberin, Bogotá",
-      "id_domus": "194720169",
-      "fechaPublicacion": "2026-12-07",
-      "lat": 4.7478862,
-      "lon": -74.0384593,
+      "id_domus": "194792155",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.7436841,
+      "lon": -74.0379771,
       "location_type": "exacta",
       "zonaConsulta": "EL TOBERIN",
       "zonaSlug": "el-toberin",
@@ -169,6 +169,38 @@
     },
     {
       "id": "MI-6",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2300000,
+      "area": 67.0,
+      "precioM2": 34328,
+      "administracion": null,
+      "barrio": "EL TOBERIN",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-toberin-bogota/194789926",
+      "titulo": "Apartamento en Arriendo en Toberin, Bogotá",
+      "id_domus": "194789926",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.7411713,
+      "lon": -74.0405734,
+      "location_type": "exacta",
+      "zonaConsulta": "EL TOBERIN",
+      "zonaSlug": "el-toberin",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -200,71 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 5500000,
-      "area": 110.0,
-      "precioM2": 50000,
-      "administracion": 860000.0,
-      "barrio": "EL TOBERIN",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 3,
-      "parqueaderos": 1.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chico-navarra-bogota/194687976",
-      "titulo": "Apartamento en Arriendo en Chicó Navarra, Bogotá",
-      "id_domus": "194687976",
-      "fechaPublicacion": "2026-12-01",
-      "lat": 4.741975,
-      "lon": -74.0442835,
-      "location_type": "exacta",
-      "zonaConsulta": "EL TOBERIN",
-      "zonaSlug": "el-toberin",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-8",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1650000,
-      "area": 36.0,
-      "precioM2": 45833,
-      "administracion": null,
-      "barrio": "EL TOBERIN",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-toberin-bogota/194748500",
-      "titulo": "Apartamento en Arriendo en Toberin, Bogotá",
-      "id_domus": "194748500",
-      "fechaPublicacion": "2026-12-15",
-      "lat": 4.748427,
-      "lon": -74.042269,
-      "location_type": "exacta",
-      "zonaConsulta": "EL TOBERIN",
-      "zonaSlug": "el-toberin",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -296,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -584,39 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1300000,
-      "area": 45.0,
-      "precioM2": 28889,
-      "administracion": 283500.0,
-      "barrio": "EL TOBERIN",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-toberin-bogota/194525404",
-      "titulo": "Apartamento en Arriendo en Toberin, Bogotá",
-      "id_domus": "194525404",
-      "fechaPublicacion": "2026-11-09",
-      "lat": 4.743360329766,
-      "lon": -74.041109277886,
-      "location_type": "exacta",
-      "zonaConsulta": "EL TOBERIN",
-      "zonaSlug": "el-toberin",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-20",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -648,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -674,6 +610,70 @@
       "fechaPublicacion": "2026-12-14",
       "lat": 4.740079611993,
       "lon": -74.041961684656,
+      "location_type": "exacta",
+      "zonaConsulta": "EL TOBERIN",
+      "zonaSlug": "el-toberin",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-20",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1600600,
+      "area": 32.0,
+      "precioM2": 50019,
+      "administracion": 199400.0,
+      "barrio": "EL TOBERIN",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-toberin-bogota/194049916",
+      "titulo": "Apartamento en Arriendo en Toberin, Bogotá",
+      "id_domus": "194049916",
+      "fechaPublicacion": "2026-07-29",
+      "lat": 4.7484419,
+      "lon": -74.0424535,
+      "location_type": "exacta",
+      "zonaConsulta": "EL TOBERIN",
+      "zonaSlug": "el-toberin",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1457000,
+      "area": 50.0,
+      "precioM2": 29140,
+      "administracion": 293000.0,
+      "barrio": "EL TOBERIN",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-toberin-bogota/194477183",
+      "titulo": "Apartamento en Arriendo en Toberin, Bogotá",
+      "id_domus": "194477183",
+      "fechaPublicacion": "2026-10-29",
+      "lat": 4.7438773,
+      "lon": -74.0385775,
       "location_type": "exacta",
       "zonaConsulta": "EL TOBERIN",
       "zonaSlug": "el-toberin",
