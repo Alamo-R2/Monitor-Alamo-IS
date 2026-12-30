@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "zona": "CAMPO EUCARISTICO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.26 18:30",
+  "generado": "2026.DIC.30 07:26",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -169,6 +169,38 @@
     },
     {
       "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 390000000,
+      "area": 46.0,
+      "precioM2": 8478261,
+      "administracion": null,
+      "barrio": "CAMPO EUCARISTICO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-salitre-greco-bogota/194788217",
+      "titulo": "Apartamento en Venta en Salitre Greco, Bogotá",
+      "id_domus": "194788217",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.6562396,
+      "lon": -74.1001832,
+      "location_type": "exacta",
+      "zonaConsulta": "CAMPO EUCARISTICO",
+      "zonaSlug": "campo-eucaristico",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],

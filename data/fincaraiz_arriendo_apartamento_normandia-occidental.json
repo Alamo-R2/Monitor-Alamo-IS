@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.26 11:20",
+  "generado": "2026.DIC.30 07:26",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 8000000,
+      "area": 300.0,
+      "precioM2": 26667,
+      "administracion": null,
+      "barrio": "NORMANDIA OCCIDENTAL",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 7,
+      "banos": 7,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194796839",
+      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
+      "id_domus": "194796839",
+      "fechaPublicacion": "2026-12-29",
+      "lat": 4.672115,
+      "lon": -74.1112629,
+      "location_type": "exacta",
+      "zonaConsulta": "NORMANDIA OCCIDENTAL",
+      "zonaSlug": "normandia-occidental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,15 +104,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 4500000,
+      "precio": 4100000,
       "area": 120.0,
-      "precioM2": 37500,
+      "precioM2": 34167,
       "administracion": null,
       "barrio": "NORMANDIA OCCIDENTAL",
       "upl": "Tabora",
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2026-09-25",
       "lat": 4.670408896483,
       "lon": -74.108741681142,
-      "location_type": "exacta",
-      "zonaConsulta": "NORMANDIA OCCIDENTAL",
-      "zonaSlug": "normandia-occidental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2460000,
-      "area": 80.0,
-      "precioM2": 30750,
-      "administracion": 340000.0,
-      "barrio": "NORMANDIA OCCIDENTAL",
-      "upl": "Tabora",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-engativa-bogota/194768771",
-      "titulo": "Apartamento en Arriendo en Engativá, Bogotá",
-      "id_domus": "194768771",
-      "fechaPublicacion": "2026-12-21",
-      "lat": 4.6758573,
-      "lon": -74.1056632,
       "location_type": "exacta",
       "zonaConsulta": "NORMANDIA OCCIDENTAL",
       "zonaSlug": "normandia-occidental",

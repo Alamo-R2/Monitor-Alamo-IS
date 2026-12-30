@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.22 20:04",
+  "generado": "2026.DIC.30 07:26",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 250000000,
+      "area": 39.0,
+      "precioM2": 6410256,
+      "administracion": 145200.0,
+      "barrio": "SABANA GRANDE",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194483417",
+      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
+      "id_domus": "194483417",
+      "fechaPublicacion": "2026-10-30",
+      "lat": 4.6655108,
+      "lon": -74.1550742,
+      "location_type": "exacta",
+      "zonaConsulta": "SABANA GRANDE",
+      "zonaSlug": "sabana-grande",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -98,38 +130,6 @@
       "fechaPublicacion": "2026-10-06",
       "lat": 4.6665696081873,
       "lon": -74.154341965914,
-      "location_type": "exacta",
-      "zonaConsulta": "SABANA GRANDE",
-      "zonaSlug": "sabana-grande",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 350000000,
-      "area": 73.0,
-      "precioM2": 4794521,
-      "administracion": 442000.0,
-      "barrio": "SABANA GRANDE",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194317777",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194317777",
-      "fechaPublicacion": "2026-09-25",
-      "lat": 4.6694058088599,
-      "lon": -74.147549202109,
       "location_type": "exacta",
       "zonaConsulta": "SABANA GRANDE",
       "zonaSlug": "sabana-grande",
@@ -302,38 +302,6 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 250000000,
-      "area": 39.0,
-      "precioM2": 6410256,
-      "administracion": 145200.0,
-      "barrio": "SABANA GRANDE",
-      "upl": "Fontibón",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 3.0,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194483417",
-      "titulo": "Apartamento en Venta en Fontibon, Bogotá",
-      "id_domus": "194483417",
-      "fechaPublicacion": "2026-10-30",
-      "lat": 4.6655108,
-      "lon": -74.1550742,
-      "location_type": "exacta",
-      "zonaConsulta": "SABANA GRANDE",
-      "zonaSlug": "sabana-grande",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
       "precio": 257000000,
       "area": 48.0,
       "precioM2": 5354167,
@@ -360,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -674,6 +642,38 @@
       "fechaPublicacion": "2026-11-10",
       "lat": 4.6656995,
       "lon": -74.1432068,
+      "location_type": "exacta",
+      "zonaConsulta": "SABANA GRANDE",
+      "zonaSlug": "sabana-grande",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 450000000,
+      "area": 59.0,
+      "precioM2": 7627119,
+      "administracion": null,
+      "barrio": "SABANA GRANDE",
+      "upl": "Fontibón",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-hayuelos-bogota/192265192",
+      "titulo": "Apartamento en Venta en Hayuelos, Bogotá",
+      "id_domus": "192265192",
+      "fechaPublicacion": "2025-04-12",
+      "lat": 4.6654939,
+      "lon": -74.1446472,
       "location_type": "exacta",
       "zonaConsulta": "SABANA GRANDE",
       "zonaSlug": "sabana-grande",

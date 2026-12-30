@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "zona": "JARDIN BOTANICO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.26 18:30",
+  "generado": "2026.DIC.30 07:26",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -233,6 +233,38 @@
     },
     {
       "id": "MI-8",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 390000000,
+      "area": 46.0,
+      "precioM2": 8478261,
+      "administracion": null,
+      "barrio": "JARDIN BOTANICO",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-salitre-greco-bogota/194788217",
+      "titulo": "Apartamento en Venta en Salitre Greco, Bogotá",
+      "id_domus": "194788217",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.6562396,
+      "lon": -74.1001832,
+      "location_type": "exacta",
+      "zonaConsulta": "JARDIN BOTANICO",
+      "zonaSlug": "jardin-botanico",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],

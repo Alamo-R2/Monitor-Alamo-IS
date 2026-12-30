@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 16,
+  "total": 17,
   "zona": "EL ENCANTO",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.26 11:20",
+  "generado": "2026.DIC.30 07:26",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -398,6 +398,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 630000000,
+      "area": 94.0,
+      "precioM2": 6702128,
+      "administracion": 488000.0,
+      "barrio": "EL ENCANTO",
+      "upl": "Tabora",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4.0,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-engativa-bogota/194790466",
+      "titulo": "Apartamento en Venta en Engativá, Bogotá",
+      "id_domus": "194790466",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.6779780436364,
+      "lon": -74.108180803953,
+      "location_type": "exacta",
+      "zonaConsulta": "EL ENCANTO",
+      "zonaSlug": "el-encanto",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 460000000,
       "area": 66.0,
       "precioM2": 6969697,
@@ -424,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
       "operacion": [
         "Venta"
       ],
@@ -456,15 +488,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 650000000,
+      "precio": 630000000,
       "area": 93.0,
-      "precioM2": 6989247,
+      "precioM2": 6774194,
       "administracion": 488100.0,
       "barrio": "NORMANDIA",
       "upl": "Tabora",
@@ -488,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
