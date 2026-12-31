@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.23 13:09",
+  "generado": "2026.DIC.31 03:33",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 410000000,
+      "area": 77.0,
+      "precioM2": 5324675,
+      "administracion": null,
+      "barrio": "EL DORADO",
+      "upl": "Lucero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-el-dorado-bogota-3990479",
+      "titulo": "Apartamento en El Dorado",
+      "id_domus": "3990479",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "NUEVA ESPERANZA",
+      "zonaSlug": "nueva-esperanza",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -63,38 +95,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-bosques-de-mariana-bogota-3947449",
       "titulo": "Casa en Bosques De Maríana",
       "id_domus": "3947449",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "NUEVA ESPERANZA",
-      "zonaSlug": "nueva-esperanza",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Lote",
-      "precio": 1150000000,
-      "area": 2710.0,
-      "precioM2": 424354,
-      "administracion": null,
-      "barrio": "AUTOPISTA MEDELLIN",
-      "upl": "Lucero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 0,
-      "banos": 0,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/lote-en-venta-en-autopista-medellin-bogota-3827167",
-      "titulo": "Lote en Autopista Medellin",
-      "id_domus": "3827167",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -493,38 +493,6 @@
         "Venta"
       ],
       "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 350000000,
-      "area": 63.0,
-      "precioM2": 5555556,
-      "administracion": null,
-      "barrio": "NUEVA ESPERANZA",
-      "upl": "Lucero",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-ub-azafranes-bogota-3979099",
-      "titulo": "Casa en Ub. Azafranes",
-      "id_domus": "3979099",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "NUEVA ESPERANZA",
-      "zonaSlug": "nueva-esperanza",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-17",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
       "tipoPortal": "Bodega",
       "precio": 1200000000,
       "area": 360.0,
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -616,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -648,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],
@@ -680,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-22",
+      "id": "MI-21",
       "operacion": [
         "Venta"
       ],
@@ -712,7 +680,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-23",
+      "id": "MI-22",
       "operacion": [
         "Venta"
       ],
@@ -744,7 +712,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-24",
+      "id": "MI-23",
       "operacion": [
         "Venta"
       ],
@@ -776,7 +744,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-25",
+      "id": "MI-24",
       "operacion": [
         "Venta"
       ],
@@ -808,7 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-26",
+      "id": "MI-25",
       "operacion": [
         "Venta"
       ],
@@ -840,7 +808,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-27",
+      "id": "MI-26",
       "operacion": [
         "Venta"
       ],
@@ -872,7 +840,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-28",
+      "id": "MI-27",
       "operacion": [
         "Venta"
       ],
@@ -895,6 +863,38 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-venta-en-ub-azafranes-bogota-3942564",
       "titulo": "Apartamento en Ub. Azafranes",
       "id_domus": "3942564",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "NUEVA ESPERANZA",
+      "zonaSlug": "nueva-esperanza",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-28",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Casa",
+      "precio": 1380000000,
+      "area": 277.0,
+      "precioM2": 4981949,
+      "administracion": null,
+      "barrio": "NORMANDIA OCCIDENTAL",
+      "upl": "Lucero",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 4,
+      "banos": 4,
+      "parqueaderos": 4,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-normandia-occidental-bogota-3937513",
+      "titulo": "Casa en Normandia Occidental",
+      "id_domus": "3937513",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
