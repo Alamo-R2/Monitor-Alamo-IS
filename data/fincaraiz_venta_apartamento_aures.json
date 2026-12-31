@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 02:00",
+  "generado": "2026.DIC.31 22:54",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 280000000,
+      "area": 91.0,
+      "precioM2": 3076923,
+      "administracion": null,
+      "barrio": "AURES",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-aures-no1-bogota/192739189",
+      "titulo": "Apartamento en Venta en Aures no.1, Bogotá",
+      "id_domus": "192739189",
+      "fechaPublicacion": "2025-08-11",
+      "lat": 4.7334142,
+      "lon": -74.0965989,
+      "location_type": "exacta",
+      "zonaConsulta": "AURES",
+      "zonaSlug": "aures",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2026-03-01",
       "lat": 4.731732945349,
       "lon": -74.092409843579,
-      "location_type": "exacta",
-      "zonaConsulta": "AURES",
-      "zonaSlug": "aures",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 280000000,
-      "area": 91.0,
-      "precioM2": 3076923,
-      "administracion": null,
-      "barrio": "AURES",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-aures-no1-bogota/192739189",
-      "titulo": "Apartamento en Venta en Aures no.1, Bogotá",
-      "id_domus": "192739189",
-      "fechaPublicacion": "2025-08-11",
-      "lat": 4.7334142,
-      "lon": -74.0965989,
       "location_type": "exacta",
       "zonaConsulta": "AURES",
       "zonaSlug": "aures",

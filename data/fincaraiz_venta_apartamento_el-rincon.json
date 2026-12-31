@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 20,
+  "total": 21,
   "zona": "EL RINCON",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 02:00",
+  "generado": "2026.DIC.31 22:54",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 190000000,
+      "area": 38.0,
+      "precioM2": 5000000,
+      "administracion": 160000.0,
+      "barrio": "RINCON DE SUBA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-rincon-de-suba-bogota/194792148",
+      "titulo": "Apartamento en Venta en Rincon de suba, Bogotá",
+      "id_domus": "194792148",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.725019,
+      "lon": -74.0885769,
+      "location_type": "exacta",
+      "zonaConsulta": "EL RINCON",
+      "zonaSlug": "el-rincon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,71 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 270000000,
-      "area": 67.0,
-      "precioM2": 4029851,
-      "administracion": null,
-      "barrio": "EL RINCON",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cerros-de-suba-bogota/191118660",
-      "titulo": "Apartamento en  Venta en Cerros de Suba, Bogotá",
-      "id_domus": "191118660",
-      "fechaPublicacion": "2024-07-16",
-      "lat": 4.7192859,
-      "lon": -74.0897632,
-      "location_type": "exacta",
-      "zonaConsulta": "EL RINCON",
-      "zonaSlug": "el-rincon",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-4",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 300000000,
-      "area": 54.0,
-      "precioM2": 5555556,
-      "administracion": null,
-      "barrio": "EL RINCON",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cerros-de-suba-bogota/192843690",
-      "titulo": "Apartamento en Venta en Cerros de Suba, Bogotá",
-      "id_domus": "192843690",
-      "fechaPublicacion": "2025-09-07",
-      "lat": 4.7192859,
-      "lon": -74.0897632,
-      "location_type": "exacta",
-      "zonaConsulta": "EL RINCON",
-      "zonaSlug": "el-rincon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -168,7 +136,71 @@
       "origenZona": "barrio"
     },
     {
+      "id": "MI-5",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 270000000,
+      "area": 67.0,
+      "precioM2": 4029851,
+      "administracion": null,
+      "barrio": "EL RINCON",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cerros-de-suba-bogota/191118660",
+      "titulo": "Apartamento en  Venta en Cerros de Suba, Bogotá",
+      "id_domus": "191118660",
+      "fechaPublicacion": "2024-07-16",
+      "lat": 4.7192859,
+      "lon": -74.0897632,
+      "location_type": "exacta",
+      "zonaConsulta": "EL RINCON",
+      "zonaSlug": "el-rincon",
+      "origenZona": "barrio"
+    },
+    {
       "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 300000000,
+      "area": 54.0,
+      "precioM2": 5555556,
+      "administracion": null,
+      "barrio": "EL RINCON",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cerros-de-suba-bogota/192843690",
+      "titulo": "Apartamento en Venta en Cerros de Suba, Bogotá",
+      "id_domus": "192843690",
+      "fechaPublicacion": "2025-09-07",
+      "lat": 4.7192859,
+      "lon": -74.0897632,
+      "location_type": "exacta",
+      "zonaConsulta": "EL RINCON",
+      "zonaSlug": "el-rincon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],
@@ -200,135 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 212000000,
-      "area": 43.0,
-      "precioM2": 4930233,
-      "administracion": 201463.0,
-      "barrio": "EL RINCON",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-rincon-bogota/194755287",
-      "titulo": "Apartamento en Venta en El rincon, Bogotá",
-      "id_domus": "194755287",
-      "fechaPublicacion": "2026-12-17",
-      "lat": 4.7247887,
-      "lon": -74.0877068,
-      "location_type": "exacta",
-      "zonaConsulta": "EL RINCON",
-      "zonaSlug": "el-rincon",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-8",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 210000000,
-      "area": 44.0,
-      "precioM2": 4772727,
-      "administracion": null,
-      "barrio": "EL RINCON",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cerros-de-suba-bogota/194188563",
-      "titulo": "Apartamento en Venta en Cerros de Suba, Bogotá",
-      "id_domus": "194188563",
-      "fechaPublicacion": "2026-08-31",
-      "lat": 4.72060560003,
-      "lon": -74.089388872538,
-      "location_type": "exacta",
-      "zonaConsulta": "EL RINCON",
-      "zonaSlug": "el-rincon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-9",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 195000000,
-      "area": 42.0,
-      "precioM2": 4642857,
-      "administracion": 189000.0,
-      "barrio": "EL RINCON",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cerros-de-suba-bogota/193341548",
-      "titulo": "Apartamento en Venta en Cerros de Suba, Bogotá",
-      "id_domus": "193341548",
-      "fechaPublicacion": "2026-01-30",
-      "lat": 4.7248794,
-      "lon": -74.0884791,
-      "location_type": "exacta",
-      "zonaConsulta": "EL RINCON",
-      "zonaSlug": "el-rincon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-10",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1400000000,
-      "area": 171.0,
-      "precioM2": 8187135,
-      "administracion": 700000.0,
-      "barrio": "NIZA SUBA",
-      "upl": "Rincón de Suba",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 3.0,
-      "estrato": 5,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-niza-suba-bogota/194719501",
-      "titulo": "Apartamento en Venta en Niza suba, Bogotá",
-      "id_domus": "194719501",
-      "fechaPublicacion": "2026-12-07",
-      "lat": 4.7240022,
-      "lon": -74.0961272,
-      "location_type": "exacta",
-      "zonaConsulta": "EL RINCON",
-      "zonaSlug": "el-rincon",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -360,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-9",
       "operacion": [
         "Venta"
       ],
@@ -392,7 +296,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-10",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 221000000,
+      "area": 43.0,
+      "precioM2": 5139535,
+      "administracion": 175000.0,
+      "barrio": "RINCON DE SUBA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-rincon-de-suba-bogota/194792404",
+      "titulo": "Apartamento en Venta en Rincon de suba, Bogotá",
+      "id_domus": "194792404",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.725019,
+      "lon": -74.0885769,
+      "location_type": "exacta",
+      "zonaConsulta": "EL RINCON",
+      "zonaSlug": "el-rincon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
       "operacion": [
         "Venta"
       ],
@@ -424,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-12",
       "operacion": [
         "Venta"
       ],
@@ -456,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-13",
       "operacion": [
         "Venta"
       ],
@@ -488,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-14",
       "operacion": [
         "Venta"
       ],
@@ -520,7 +456,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-15",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 221000000,
+      "area": 43.0,
+      "precioM2": 5139535,
+      "administracion": 175000.0,
+      "barrio": "RINCON DE SUBA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-rincon-de-suba-bogota/194792426",
+      "titulo": "Apartamento en Venta en Rincon de suba, Bogotá",
+      "id_domus": "194792426",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.725019,
+      "lon": -74.0885769,
+      "location_type": "exacta",
+      "zonaConsulta": "EL RINCON",
+      "zonaSlug": "el-rincon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-17",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -610,6 +578,38 @@
       "fechaPublicacion": "2026-12-21",
       "lat": 4.72049,
       "lon": -74.0894811,
+      "location_type": "exacta",
+      "zonaConsulta": "EL RINCON",
+      "zonaSlug": "el-rincon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-19",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 212000000,
+      "area": 43.0,
+      "precioM2": 4930233,
+      "administracion": 175000.0,
+      "barrio": "RINCON DE SUBA",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-rincon-de-suba-bogota/194792255",
+      "titulo": "Apartamento en Venta en Rincon de suba, Bogotá",
+      "id_domus": "194792255",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.725019,
+      "lon": -74.0885769,
       "location_type": "exacta",
       "zonaConsulta": "EL RINCON",
       "zonaSlug": "el-rincon",
@@ -642,6 +642,38 @@
       "fechaPublicacion": "2026-11-09",
       "lat": 4.7216431274143,
       "lon": -74.093685150146,
+      "location_type": "exacta",
+      "zonaConsulta": "EL RINCON",
+      "zonaSlug": "el-rincon",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-21",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 212000000,
+      "area": 43.0,
+      "precioM2": 4930233,
+      "administracion": 201463.0,
+      "barrio": "EL RINCON",
+      "upl": "Rincón de Suba",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-el-rincon-bogota/194755287",
+      "titulo": "Apartamento en Venta en El rincon, Bogotá",
+      "id_domus": "194755287",
+      "fechaPublicacion": "2026-12-17",
+      "lat": 4.7247887,
+      "lon": -74.0877068,
       "location_type": "exacta",
       "zonaConsulta": "EL RINCON",
       "zonaSlug": "el-rincon",
