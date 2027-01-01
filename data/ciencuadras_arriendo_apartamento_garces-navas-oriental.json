@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 13:17",
+  "generado": "2027.ENE.01 03:32",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Bodega",
+      "precio": 4000000,
+      "area": 82.0,
+      "precioM2": 48780,
+      "administracion": null,
+      "barrio": "EL ENCANTO",
+      "upl": "Engativá",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 0,
+      "banos": 1,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/bodega-en-arriendo-en-el-encanto-bogota-3854834",
+      "titulo": "Bodega en El Encanto",
+      "id_domus": "3854834",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "GARCES NAVAS ORIENTAL",
+      "zonaSlug": "garces-navas-oriental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -232,61 +264,29 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1200000,
-      "area": 45.0,
-      "precioM2": 26667,
-      "administracion": null,
-      "barrio": "LA ESTRADA",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-la-estrada-bogota-3870570",
-      "titulo": "Apartamento en La Estrada",
-      "id_domus": "3870570",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "GARCES NAVAS ORIENTAL",
-      "zonaSlug": "garces-navas-oriental",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
-      "tipoPortal": "Bodega",
-      "precio": 4000000,
-      "area": 82.0,
-      "precioM2": 48780,
+      "tipoPortal": "Apartaestudio",
+      "precio": 1500000,
+      "area": 27.0,
+      "precioM2": 55556,
       "administracion": null,
-      "barrio": "EL ENCANTO",
+      "barrio": "GARCES NAVAS ORIENTAL",
       "upl": "Engativá",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 0,
+      "habitaciones": 1,
       "banos": 1,
       "parqueaderos": 1,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/bodega-en-arriendo-en-el-encanto-bogota-3854834",
-      "titulo": "Bodega en El Encanto",
-      "id_domus": "3854834",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartaestudio-en-arriendo-en-paloblanco-bogota-3989663",
+      "titulo": "Apartaestudio en Paloblanco",
+      "id_domus": "3989663",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -366,23 +366,23 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2000000,
-      "area": 75.0,
-      "precioM2": 26667,
+      "precio": 1850000,
+      "area": 60.0,
+      "precioM2": 30833,
       "administracion": null,
-      "barrio": "GARCES NAVAS ORIENTAL",
+      "barrio": "FLORIDA BLANCA",
       "upl": "Engativá",
       "ciudad": "Bogotá",
       "direccion": "",
       "habitaciones": 3,
-      "banos": 1,
+      "banos": 2,
       "parqueaderos": 1,
       "estrato": null,
       "antiguedad": null,
       "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-bogota-3980749",
-      "titulo": "Apartamento en Otros",
-      "id_domus": "3980749",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-florida-blanca-bogota-3992679",
+      "titulo": "Apartamento en Florida Blanca",
+      "id_domus": "3992679",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -393,6 +393,70 @@
     },
     {
       "id": "MI-13",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1300000,
+      "area": 62.0,
+      "precioM2": 20968,
+      "administracion": null,
+      "barrio": "GARCES NAVAS ORIENTAL",
+      "upl": "Engativá",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-ub-el-cortijo-bogota-3992667",
+      "titulo": "Apartamento en Ub. El Cortijo",
+      "id_domus": "3992667",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "GARCES NAVAS ORIENTAL",
+      "zonaSlug": "garces-navas-oriental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-14",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1050000,
+      "area": 52.0,
+      "precioM2": 20192,
+      "administracion": null,
+      "barrio": "VILLA AMALIA",
+      "upl": "Engativá",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-villa-amalia-bogota-3990320",
+      "titulo": "Apartamento en Villa Amalia",
+      "id_domus": "3990320",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "GARCES NAVAS ORIENTAL",
+      "zonaSlug": "garces-navas-oriental",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +648,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
@@ -616,7 +680,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-22",
       "operacion": [
         "Arriendo"
       ],
@@ -648,7 +712,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-21",
+      "id": "MI-23",
       "operacion": [
         "Arriendo"
       ],
@@ -680,7 +744,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-22",
+      "id": "MI-24",
       "operacion": [
         "Arriendo"
       ],
@@ -712,7 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-23",
+      "id": "MI-25",
       "operacion": [
         "Arriendo"
       ],
@@ -744,7 +808,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-24",
+      "id": "MI-26",
       "operacion": [
         "Arriendo"
       ],
@@ -776,7 +840,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-25",
+      "id": "MI-27",
       "operacion": [
         "Arriendo"
       ],
@@ -808,7 +872,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-26",
+      "id": "MI-28",
       "operacion": [
         "Arriendo"
       ],
@@ -831,70 +895,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-la-faena-bogota-3930318",
       "titulo": "Apartamento en La Faena",
       "id_domus": "3930318",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "GARCES NAVAS ORIENTAL",
-      "zonaSlug": "garces-navas-oriental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-27",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Bodega",
-      "precio": 2500000,
-      "area": 72.0,
-      "precioM2": 34722,
-      "administracion": null,
-      "barrio": "LA RIVIERA",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 0,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/bodega-en-arriendo-en-la-riviera-bogota-3699239",
-      "titulo": "Bodega en La Riviera",
-      "id_domus": "3699239",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "GARCES NAVAS ORIENTAL",
-      "zonaSlug": "garces-navas-oriental",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-28",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 2800000,
-      "area": 90.0,
-      "precioM2": 31111,
-      "administracion": null,
-      "barrio": "GARCES NAVAS ORIENTAL",
-      "upl": "Engativá",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-arriendo-en-ub-el-cortijo-bogota-3920054",
-      "titulo": "Casa en Ub. El Cortijo",
-      "id_domus": "3920054",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
