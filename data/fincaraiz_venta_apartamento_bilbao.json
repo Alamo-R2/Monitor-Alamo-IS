@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 12:00",
+  "generado": "2027.ENE.01 07:45",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 215600000,
+      "area": 56.0,
+      "precioM2": 3850000,
+      "administracion": 115683,
+      "barrio": "BILBAO",
+      "upl": "Tibabuyes",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-suba-bogota/194679265",
+      "titulo": "Apartamento en Venta en Suba, Bogotá",
+      "id_domus": "194679265",
+      "fechaPublicacion": "2026-11-29",
+      "lat": 4.750725458,
+      "lon": -74.117922706,
+      "location_type": "exacta",
+      "zonaConsulta": "BILBAO",
+      "zonaSlug": "bilbao",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Venta"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Venta"
       ],
@@ -130,38 +162,6 @@
       "fechaPublicacion": "2026-11-26",
       "lat": 4.7505622,
       "lon": -74.1180677,
-      "location_type": "exacta",
-      "zonaConsulta": "BILBAO",
-      "zonaSlug": "bilbao",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-5",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 215600000,
-      "area": 56.0,
-      "precioM2": 3850000,
-      "administracion": 115683,
-      "barrio": "BILBAO",
-      "upl": "Tibabuyes",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": null,
-      "estrato": 2,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-suba-bogota/194679265",
-      "titulo": "Apartamento en Venta en Suba, Bogotá",
-      "id_domus": "194679265",
-      "fechaPublicacion": "2026-11-29",
-      "lat": 4.750725458,
-      "lon": -74.117922706,
       "location_type": "exacta",
       "zonaConsulta": "BILBAO",
       "zonaSlug": "bilbao",

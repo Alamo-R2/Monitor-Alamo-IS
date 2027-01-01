@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "zona": "LA GAITANA",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 12:00",
+  "generado": "2027.ENE.01 07:45",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -142,6 +142,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 204000000,
+      "area": 43.0,
+      "precioM2": 4744186,
+      "administracion": null,
+      "barrio": "TIBABUYES",
+      "upl": "Tibabuyes",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 2,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tibabuyes-bogota/194793245",
+      "titulo": "Apartamento en Venta en Tibabuyes, Bogotá",
+      "id_domus": "194793245",
+      "fechaPublicacion": "2026-12-28",
+      "lat": 4.7397301,
+      "lon": -74.1137478,
+      "location_type": "exacta",
+      "zonaConsulta": "LA GAITANA",
+      "zonaSlug": "la-gaitana",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 240000000,
       "area": 60.0,
       "precioM2": 4000000,
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Venta"
       ],

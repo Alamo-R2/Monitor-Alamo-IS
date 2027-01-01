@@ -5,42 +5,10 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.26 11:20",
+  "generado": "2027.ENE.01 07:45",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1900000,
-      "area": 42.0,
-      "precioM2": 45238,
-      "administracion": 300000.0,
-      "barrio": "RIONEGRO",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1.0,
-      "banos": 1.0,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-barrios-unidos-bogota/194752376",
-      "titulo": "Apartamento en Arriendo en Barrios unidos, Bogotá",
-      "id_domus": "194752376",
-      "fechaPublicacion": "2026-12-16",
-      "lat": 4.6865876,
-      "lon": -74.0654719,
-      "location_type": "exacta",
-      "zonaConsulta": "RIONEGRO",
-      "zonaSlug": "rionegro",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -54,8 +22,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1.0,
-      "banos": 1.0,
+      "habitaciones": 1,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 4,
       "antiguedad": null,
@@ -72,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -86,8 +54,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1.0,
-      "banos": 1.0,
+      "habitaciones": 1,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,
@@ -98,6 +66,38 @@
       "fechaPublicacion": "2026-06-02",
       "lat": 4.6860551,
       "lon": -74.0649845,
+      "location_type": "exacta",
+      "zonaConsulta": "RIONEGRO",
+      "zonaSlug": "rionegro",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2000000,
+      "area": 32.0,
+      "precioM2": 62500,
+      "administracion": null,
+      "barrio": "RIONEGRO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1.0,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-barrios-unidos-bogota/194768055",
+      "titulo": "Apartamento en Arriendo en Barrios Unidos, Bogotá",
+      "id_domus": "194768055",
+      "fechaPublicacion": "2026-12-21",
+      "lat": 4.6871422,
+      "lon": -74.0653984,
       "location_type": "exacta",
       "zonaConsulta": "RIONEGRO",
       "zonaSlug": "rionegro",
@@ -118,8 +118,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 2.0,
+      "habitaciones": 3,
+      "banos": 2,
       "parqueaderos": 1.0,
       "estrato": 4,
       "antiguedad": null,
@@ -150,8 +150,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2.0,
-      "banos": 1.0,
+      "habitaciones": 2,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,
@@ -174,6 +174,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1900000,
+      "area": 42.0,
+      "precioM2": 45238,
+      "administracion": 300000.0,
+      "barrio": "RIONEGRO",
+      "upl": "Barrios Unidos",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-barrios-unidos-bogota/194752376",
+      "titulo": "Apartamento en Arriendo en Barrios unidos, Bogotá",
+      "id_domus": "194752376",
+      "fechaPublicacion": "2026-12-16",
+      "lat": 4.6865876,
+      "lon": -74.0654719,
+      "location_type": "exacta",
+      "zonaConsulta": "RIONEGRO",
+      "zonaSlug": "rionegro",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 2400000,
       "area": 84.0,
       "precioM2": 28571,
@@ -182,8 +214,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 1.0,
+      "habitaciones": 3,
+      "banos": 1,
       "parqueaderos": 1.0,
       "estrato": 3,
       "antiguedad": null,
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -214,8 +246,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2.0,
-      "banos": 1.0,
+      "habitaciones": 2,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 4,
       "antiguedad": null,
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -246,8 +278,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1.0,
-      "banos": 1.0,
+      "habitaciones": 1,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 4,
       "antiguedad": null,
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -278,8 +310,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1.0,
-      "banos": 1.0,
+      "habitaciones": 1,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 4,
       "antiguedad": null,
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -310,8 +342,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 1.0,
-      "banos": 1.0,
+      "habitaciones": 1,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 4,
       "antiguedad": null,
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -342,8 +374,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 1.0,
+      "habitaciones": 3,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,
@@ -360,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -374,8 +406,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2.0,
-      "banos": 2.0,
+      "habitaciones": 2,
+      "banos": 2,
       "parqueaderos": 1.0,
       "estrato": 4,
       "antiguedad": null,
@@ -386,38 +418,6 @@
       "fechaPublicacion": "2026-11-25",
       "lat": 4.6823727,
       "lon": -74.0694897,
-      "location_type": "exacta",
-      "zonaConsulta": "RIONEGRO",
-      "zonaSlug": "rionegro",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-13",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 4000000,
-      "area": 50.0,
-      "precioM2": 80000,
-      "administracion": 1350000.0,
-      "barrio": "LA CASTELLANA",
-      "upl": "Barrios Unidos",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": null,
-      "banos": null,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-castellana-bogota/194774479",
-      "titulo": "Apartamento en Arriendo en La castellana, Bogotá",
-      "id_domus": "194774479",
-      "fechaPublicacion": "2026-12-22",
-      "lat": 4.6879661,
-      "lon": -74.0645465,
       "location_type": "exacta",
       "zonaConsulta": "RIONEGRO",
       "zonaSlug": "rionegro",
@@ -438,8 +438,8 @@
       "upl": "Barrios Unidos",
       "ciudad": "Bogotá",
       "direccion": "",
-      "habitaciones": 2.0,
-      "banos": 1.0,
+      "habitaciones": 2,
+      "banos": 1,
       "parqueaderos": null,
       "estrato": 3,
       "antiguedad": null,

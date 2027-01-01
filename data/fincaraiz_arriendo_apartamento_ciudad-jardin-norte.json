@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 17,
+  "total": 16,
   "zona": "CIUDAD JARDIN NORTE",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 12:00",
+  "generado": "2027.ENE.01 07:45",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -206,6 +206,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 1518300,
+      "area": 25.0,
+      "precioM2": 60732,
+      "administracion": 281700.0,
+      "barrio": "CIUDAD JARDIN NORTE",
+      "upl": "Niza",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-colina-campestre-bogota/194804339",
+      "titulo": "Apartamento en Arriendo en Colina Campestre, Bogotá",
+      "id_domus": "194804339",
+      "fechaPublicacion": "2026-12-31",
+      "lat": 4.7242496,
+      "lon": -74.0732928,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD JARDIN NORTE",
+      "zonaSlug": "ciudad-jardin-norte",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-8",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 7350000,
       "area": 164.0,
       "precioM2": 44817,
@@ -232,7 +264,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-8",
+      "id": "MI-9",
       "operacion": [
         "Arriendo"
       ],
@@ -264,7 +296,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-9",
+      "id": "MI-10",
       "operacion": [
         "Arriendo"
       ],
@@ -296,71 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 6367000,
-      "area": 247.0,
-      "precioM2": 25777,
-      "administracion": 1933000.0,
-      "barrio": "CIUDAD JARDIN NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 4,
-      "parqueaderos": 3.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-provenza-bogota/194743166",
-      "titulo": "Apartamento en Arriendo en Provenza, Bogotá",
-      "id_domus": "194743166",
-      "fechaPublicacion": "2026-12-14",
-      "lat": 4.72693,
-      "lon": -74.07552,
-      "location_type": "exacta",
-      "zonaConsulta": "CIUDAD JARDIN NORTE",
-      "zonaSlug": "ciudad-jardin-norte",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-11",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1318300,
-      "area": 25.0,
-      "precioM2": 52732,
-      "administracion": 281700.0,
-      "barrio": "CIUDAD JARDIN NORTE",
-      "upl": "Niza",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 1,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-colina-campestre-bogota/194188914",
-      "titulo": "Apartamento en Arriendo en Colina Campestre, Bogotá",
-      "id_domus": "194188914",
-      "fechaPublicacion": "2026-08-31",
-      "lat": 4.7242496,
-      "lon": -74.0732928,
-      "location_type": "exacta",
-      "zonaConsulta": "CIUDAD JARDIN NORTE",
-      "zonaSlug": "ciudad-jardin-norte",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -520,7 +488,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
