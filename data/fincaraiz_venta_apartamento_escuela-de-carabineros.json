@@ -1,46 +1,14 @@
 {
   "ok": true,
-  "total": 19,
+  "total": 20,
   "zona": "ESCUELA DE CARABINEROS",
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 19:42",
+  "generado": "2027.ENE.01 17:48",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 750000000,
-      "area": 112.0,
-      "precioM2": 6696429,
-      "administracion": 507000.0,
-      "barrio": "ESCUELA DE CARABINEROS",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3.0,
-      "banos": 2.0,
-      "parqueaderos": 1.0,
-      "estrato": 4,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/194291117",
-      "titulo": "Apartamento en Venta en Colina Campestre, Bogotá",
-      "id_domus": "194291117",
-      "fechaPublicacion": "2026-09-22",
-      "lat": 4.7391784846285,
-      "lon": -74.073514938355,
-      "location_type": "exacta",
-      "zonaConsulta": "ESCUELA DE CARABINEROS",
-      "zonaSlug": "escuela-de-carabineros",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -98,6 +66,38 @@
       "fechaPublicacion": "2026-09-12",
       "lat": 4.7382573691368,
       "lon": -74.069439767787,
+      "location_type": "exacta",
+      "zonaConsulta": "ESCUELA DE CARABINEROS",
+      "zonaSlug": "escuela-de-carabineros",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 440000000,
+      "area": 51.0,
+      "precioM2": 8627451,
+      "administracion": 260000.0,
+      "barrio": "ESCUELA DE CARABINEROS",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3.0,
+      "banos": 2.0,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/194798193",
+      "titulo": "Apartamento en Venta en Colina Campestre, Bogotá",
+      "id_domus": "194798193",
+      "fechaPublicacion": "2026-12-29",
+      "lat": 4.7383131041243,
+      "lon": -74.069670673016,
       "location_type": "exacta",
       "zonaConsulta": "ESCUELA DE CARABINEROS",
       "zonaSlug": "escuela-de-carabineros",
@@ -494,6 +494,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 750000000,
+      "area": 112.0,
+      "precioM2": 6696429,
+      "administracion": 507000.0,
+      "barrio": "ESCUELA DE CARABINEROS",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3.0,
+      "banos": 2.0,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-colina-campestre-bogota/194291117",
+      "titulo": "Apartamento en Venta en Colina Campestre, Bogotá",
+      "id_domus": "194291117",
+      "fechaPublicacion": "2026-09-22",
+      "lat": 4.7391784846285,
+      "lon": -74.073514938355,
+      "location_type": "exacta",
+      "zonaConsulta": "ESCUELA DE CARABINEROS",
+      "zonaSlug": "escuela-de-carabineros",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-17",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 850000000,
       "area": 116.0,
       "precioM2": 7327586,
@@ -520,7 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Venta"
       ],
@@ -552,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Venta"
       ],
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Venta"
       ],

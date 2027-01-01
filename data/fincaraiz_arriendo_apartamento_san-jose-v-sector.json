@@ -1,14 +1,46 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 7,
   "zona": "SAN JOSE V SECTOR",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 19:42",
+  "generado": "2027.ENE.01 17:48",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2800000,
+      "area": 75.0,
+      "precioM2": 37333,
+      "administracion": null,
+      "barrio": "SAN JOSE DE BAVARIA",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": 5,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-jose-de-bavaria-bogota/7832216",
+      "titulo": "Apartamento en arriendo en San jose de bavaria, Bogotá",
+      "id_domus": "7832216",
+      "fechaPublicacion": "2022-12-28",
+      "lat": 4.7592940330505,
+      "lon": -74.064613342285,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE V SECTOR",
+      "zonaSlug": "san-jose-v-sector",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Arriendo"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Arriendo"
       ],
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,71 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2550000,
+      "area": 65.0,
+      "precioM2": 39231,
+      "administracion": 382000.0,
+      "barrio": "SAN JOSE DE BAVARIA",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-jose-de-bavaria-bogota/194800824",
+      "titulo": "Apartamento en Arriendo en San jose de bavaria, Bogotá",
+      "id_domus": "194800824",
+      "fechaPublicacion": "2026-12-30",
+      "lat": 4.7596572,
+      "lon": -74.0645156,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE V SECTOR",
+      "zonaSlug": "san-jose-v-sector",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-6",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 6690000,
+      "area": 147.0,
+      "precioM2": 45510,
+      "administracion": 810000.0,
+      "barrio": "SAN JOSE DE BAVARIA",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 4,
+      "parqueaderos": 2,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-san-jose-de-bavaria-bogota/194795441",
+      "titulo": "Apartamento en Arriendo en San jose de bavaria, Bogotá",
+      "id_domus": "194795441",
+      "fechaPublicacion": "2026-12-29",
+      "lat": 4.7587615,
+      "lon": -74.0648155,
+      "location_type": "exacta",
+      "zonaConsulta": "SAN JOSE V SECTOR",
+      "zonaSlug": "san-jose-v-sector",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],

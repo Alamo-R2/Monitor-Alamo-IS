@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 20,
+  "total": 21,
   "zona": "BRITALIA",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.24 19:42",
+  "generado": "2027.ENE.01 17:48",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -270,6 +270,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 3370000,
+      "area": 89.0,
+      "precioM2": 37865,
+      "administracion": 630000.0,
+      "barrio": "BRITALIA",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 2.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-colina-campestre-bogota/194795699",
+      "titulo": "Apartamento en Arriendo en Colina Campestre, Bogotá",
+      "id_domus": "194795699",
+      "fechaPublicacion": "2026-12-29",
+      "lat": 4.742851338695,
+      "lon": -74.056571207036,
+      "location_type": "exacta",
+      "zonaConsulta": "BRITALIA",
+      "zonaSlug": "britalia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-10",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 2038000,
       "area": 52.0,
       "precioM2": 39192,
@@ -296,7 +328,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-10",
+      "id": "MI-11",
       "operacion": [
         "Arriendo"
       ],
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -392,7 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
+      "id": "MI-14",
       "operacion": [
         "Arriendo"
       ],
@@ -424,7 +456,39 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-14",
+      "id": "MI-15",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3100000,
+      "area": 62.0,
+      "precioM2": 50000,
+      "administracion": 425000.0,
+      "barrio": "BRITALIA",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1.0,
+      "estrato": 4,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cantalejo-bogota/194786034",
+      "titulo": "Apartamento en Arriendo en Cantalejo, Bogotá",
+      "id_domus": "194786034",
+      "fechaPublicacion": "2026-12-26",
+      "lat": 4.7461489,
+      "lon": -74.058075,
+      "location_type": "exacta",
+      "zonaConsulta": "BRITALIA",
+      "zonaSlug": "britalia",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
       "operacion": [
         "Arriendo"
       ],
@@ -456,7 +520,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-15",
+      "id": "MI-17",
       "operacion": [
         "Arriendo"
       ],
@@ -488,39 +552,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2000000,
-      "area": 45.0,
-      "precioM2": 44444,
-      "administracion": null,
-      "barrio": "BRITALIA",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 1.0,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-autopista-norte-bogota/194743107",
-      "titulo": "Apartamento en Arriendo en Autopista Norte, Bogotá",
-      "id_domus": "194743107",
-      "fechaPublicacion": "2026-12-14",
-      "lat": 4.7469368,
-      "lon": -74.0502752,
-      "location_type": "exacta",
-      "zonaConsulta": "BRITALIA",
-      "zonaSlug": "britalia",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-17",
+      "id": "MI-18",
       "operacion": [
         "Arriendo"
       ],
@@ -552,7 +584,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-18",
+      "id": "MI-19",
       "operacion": [
         "Arriendo"
       ],
@@ -584,7 +616,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-19",
+      "id": "MI-20",
       "operacion": [
         "Arriendo"
       ],
@@ -616,15 +648,15 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-20",
+      "id": "MI-21",
       "operacion": [
         "Arriendo"
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
-      "precio": 2900000,
-      "area": 84.0,
-      "precioM2": 34524,
+      "precio": 3600000,
+      "area": 90.0,
+      "precioM2": 40000,
       "administracion": null,
       "barrio": "BRITALIA",
       "upl": "Britalia",
@@ -632,16 +664,16 @@
       "direccion": "",
       "habitaciones": 3,
       "banos": 2,
-      "parqueaderos": 1.0,
-      "estrato": 4,
+      "parqueaderos": 2.0,
+      "estrato": 3,
       "antiguedad": null,
       "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-colina-campestre-bogota/194732114",
-      "titulo": "Apartamento en Arriendo en Colina Campestre, Bogotá",
-      "id_domus": "194732114",
-      "fechaPublicacion": "2026-12-10",
-      "lat": 4.745027,
-      "lon": -74.0572409,
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-britalia-bogota/194797694",
+      "titulo": "Apartamento en Arriendo en Britalia, Bogotá",
+      "id_domus": "194797694",
+      "fechaPublicacion": "2026-12-29",
+      "lat": 4.752682,
+      "lon": -74.057118,
       "location_type": "exacta",
       "zonaConsulta": "BRITALIA",
       "zonaSlug": "britalia",
