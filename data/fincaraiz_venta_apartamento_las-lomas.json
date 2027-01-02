@@ -5,42 +5,10 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.29 07:46",
+  "generado": "2027.ENE.02 07:18",
   "inmuebles": [
     {
       "id": "MI-1",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 2590000000,
-      "area": 200.0,
-      "precioM2": 12950000,
-      "administracion": null,
-      "barrio": "LA CABRERA",
-      "upl": "Restrepo",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2.0,
-      "estrato": 6,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-cabrera-bogota/194714104",
-      "titulo": "Apartamento en Venta en La cabrera, Bogotá",
-      "id_domus": "194714104",
-      "fechaPublicacion": "2026-12-05",
-      "lat": 4.563692026,
-      "lon": -74.10238835,
-      "location_type": "exacta",
-      "zonaConsulta": "LAS LOMAS",
-      "zonaSlug": "las-lomas",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -72,7 +40,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -98,6 +66,38 @@
       "fechaPublicacion": "2026-08-24",
       "lat": 4.5651129,
       "lon": -74.1103707,
+      "location_type": "exacta",
+      "zonaConsulta": "LAS LOMAS",
+      "zonaSlug": "las-lomas",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2590000000,
+      "area": 200.0,
+      "precioM2": 12950000,
+      "administracion": null,
+      "barrio": "LA CABRERA",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2.0,
+      "estrato": 6,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-cabrera-bogota/194714104",
+      "titulo": "Apartamento en Venta en La cabrera, Bogotá",
+      "id_domus": "194714104",
+      "fechaPublicacion": "2026-12-05",
+      "lat": 4.563692026,
+      "lon": -74.10238835,
       "location_type": "exacta",
       "zonaConsulta": "LAS LOMAS",
       "zonaSlug": "las-lomas",

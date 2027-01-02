@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "zona": "CIUDAD JARDIN SUR",
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.25 19:29",
+  "generado": "2027.ENE.02 07:18",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -46,6 +46,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 900000,
+      "area": 600.0,
+      "precioM2": 1500,
+      "administracion": null,
+      "barrio": "CIUDAD JARDIN SUR",
+      "upl": "Restrepo",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-sur-bogota/194787182",
+      "titulo": "Apartamento en Arriendo en Ciudad jardin sur, Bogotá",
+      "id_domus": "194787182",
+      "fechaPublicacion": "2026-12-27",
+      "lat": 4.5797469,
+      "lon": -74.0952114,
+      "location_type": "exacta",
+      "zonaConsulta": "CIUDAD JARDIN SUR",
+      "zonaSlug": "ciudad-jardin-sur",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 3000000,
       "area": 44.0,
       "precioM2": 68182,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],

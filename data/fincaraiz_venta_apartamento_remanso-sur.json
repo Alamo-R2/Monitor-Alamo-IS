@@ -5,10 +5,42 @@
   "origen": "barrio",
   "operacion": "venta",
   "tipo": "apartamento",
-  "generado": "2026.DIC.25 11:51",
+  "generado": "2027.ENE.02 07:18",
   "inmuebles": [
     {
       "id": "MI-1",
+      "operacion": [
+        "Venta"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 295000000,
+      "area": 63.0,
+      "precioM2": 4682540,
+      "administracion": null,
+      "barrio": "SAN EUSEBIO",
+      "upl": "Puente Aranda",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 1,
+      "parqueaderos": null,
+      "estrato": 3,
+      "antiguedad": null,
+      "portalNombre": "fincaraiz",
+      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-eusebio-bogota/192624230",
+      "titulo": "Apartamento en Venta en San eusebio, Bogotá",
+      "id_domus": "192624230",
+      "fechaPublicacion": "2025-07-10",
+      "lat": 4.6053242932731,
+      "lon": -74.120509053042,
+      "location_type": "exacta",
+      "zonaConsulta": "REMANSO SUR",
+      "zonaSlug": "remanso-sur",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-2",
       "operacion": [
         "Venta"
       ],
@@ -40,7 +72,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-2",
+      "id": "MI-3",
       "operacion": [
         "Venta"
       ],
@@ -66,38 +98,6 @@
       "fechaPublicacion": "2025-03-15",
       "lat": 4.597832,
       "lon": -74.111641,
-      "location_type": "exacta",
-      "zonaConsulta": "REMANSO SUR",
-      "zonaSlug": "remanso-sur",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-3",
-      "operacion": [
-        "Venta"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 295000000,
-      "area": 63.0,
-      "precioM2": 4682540,
-      "administracion": null,
-      "barrio": "SAN EUSEBIO",
-      "upl": "Puente Aranda",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 1,
-      "parqueaderos": null,
-      "estrato": 3,
-      "antiguedad": null,
-      "portalNombre": "fincaraiz",
-      "sourceLink": "https://www.fincaraiz.com.co/apartamento-en-venta-en-san-eusebio-bogota/192624230",
-      "titulo": "Apartamento en Venta en San eusebio, Bogotá",
-      "id_domus": "192624230",
-      "fechaPublicacion": "2025-07-10",
-      "lat": 4.6053242932731,
-      "lon": -74.120509053042,
       "location_type": "exacta",
       "zonaConsulta": "REMANSO SUR",
       "zonaSlug": "remanso-sur",
