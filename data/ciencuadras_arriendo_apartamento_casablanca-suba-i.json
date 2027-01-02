@@ -5,7 +5,7 @@
   "origen": "barrio",
   "operacion": "arriendo",
   "tipo": "apartamento",
-  "generado": "2026.DIC.26 19:17",
+  "generado": "2027.ENE.02 03:05",
   "inmuebles": [
     {
       "id": "MI-1",
@@ -45,6 +45,38 @@
         "Arriendo"
       ],
       "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1550000,
+      "area": 30.0,
+      "precioM2": 51667,
+      "administracion": null,
+      "barrio": "INDUSTRIAL CENTENARIO",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-industrial-centenario-bogota-3864293",
+      "titulo": "Apartamento en Industrial Centenario",
+      "id_domus": "3864293",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA I",
+      "zonaSlug": "casablanca-suba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-3",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
       "tipoPortal": "Casa",
       "precio": 14700000,
       "area": 110.0,
@@ -72,7 +104,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-3",
+      "id": "MI-4",
       "operacion": [
         "Arriendo"
       ],
@@ -104,7 +136,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-4",
+      "id": "MI-5",
       "operacion": [
         "Arriendo"
       ],
@@ -136,7 +168,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-5",
+      "id": "MI-6",
       "operacion": [
         "Arriendo"
       ],
@@ -168,7 +200,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-6",
+      "id": "MI-7",
       "operacion": [
         "Arriendo"
       ],
@@ -200,7 +232,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-7",
+      "id": "MI-8",
       "operacion": [
         "Arriendo"
       ],
@@ -223,38 +255,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-claret-quiroga-bogota-3974156",
       "titulo": "Apartamento en Claret Quiroga",
       "id_domus": "3974156",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA I",
-      "zonaSlug": "casablanca-suba-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-8",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1350000,
-      "area": 39.0,
-      "precioM2": 34615,
-      "administracion": null,
-      "barrio": "RINCÓN DE LA VALVANERA",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-rincon-de-la-valvanera-bogota-3964913",
-      "titulo": "Apartamento en Rincón De La Valvanera",
-      "id_domus": "3964913",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -302,6 +302,38 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 2550000,
+      "area": 50.0,
+      "precioM2": 51000,
+      "administracion": null,
+      "barrio": "SAMPER",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-samper-bogota-3424083",
+      "titulo": "Apartamento en Samper",
+      "id_domus": "3424083",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA I",
+      "zonaSlug": "casablanca-suba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-11",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 15717200,
       "area": 248.22,
       "precioM2": 63320,
@@ -328,7 +360,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-11",
+      "id": "MI-12",
       "operacion": [
         "Arriendo"
       ],
@@ -360,7 +392,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-12",
+      "id": "MI-13",
       "operacion": [
         "Arriendo"
       ],
@@ -392,71 +424,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-13",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1400000,
-      "area": 35.0,
-      "precioM2": 40000,
-      "administracion": null,
-      "barrio": "CENTRO FONTIBON",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 1,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-centro-fontibon-bogota-3988512",
-      "titulo": "Apartamento en Centro Fontibon",
-      "id_domus": "3988512",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA I",
-      "zonaSlug": "casablanca-suba-i",
-      "origenZona": "barrio"
-    },
-    {
       "id": "MI-14",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 1250000,
-      "area": 420.0,
-      "precioM2": 2976,
-      "administracion": null,
-      "barrio": "SAN ISIDRO",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 4,
-      "banos": 2,
-      "parqueaderos": 4,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-arriendo-o-venta-en-san-isidro-bogota-3983914",
-      "titulo": "Casa en San Isidro",
-      "id_domus": "3983914",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA I",
-      "zonaSlug": "casablanca-suba-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -488,7 +456,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-16",
+      "id": "MI-15",
       "operacion": [
         "Arriendo"
       ],
@@ -511,6 +479,38 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-las-nieves-bogota-3973605",
       "titulo": "Apartamento en Las Nieves",
       "id_domus": "3973605",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA I",
+      "zonaSlug": "casablanca-suba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-16",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 2100000,
+      "area": 38.0,
+      "precioM2": 55263,
+      "administracion": null,
+      "barrio": "TIBABUYES",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-tibabuyes-bogota-3989790",
+      "titulo": "Apartamento en Tibabuyes",
+      "id_domus": "3989790",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
@@ -654,6 +654,70 @@
       ],
       "tipo": "apartamento",
       "tipoPortal": "Apartamento",
+      "precio": 4750000,
+      "area": 71.0,
+      "precioM2": 66901,
+      "administracion": null,
+      "barrio": "CASABLANCA SUBA I",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 2,
+      "banos": 2,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-bogota-3990632",
+      "titulo": "Apartamento en Otros",
+      "id_domus": "3990632",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA I",
+      "zonaSlug": "casablanca-suba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-22",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 3650000,
+      "area": 40.0,
+      "precioM2": 91250,
+      "administracion": null,
+      "barrio": "EL NOGAL",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 1,
+      "banos": 1,
+      "parqueaderos": 0,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-nogal-bogota-3992070",
+      "titulo": "Apartamento en El Nogal",
+      "id_domus": "3992070",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA I",
+      "zonaSlug": "casablanca-suba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-23",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
       "precio": 5000000,
       "area": 68.75,
       "precioM2": 72727,
@@ -680,7 +744,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-22",
+      "id": "MI-24",
       "operacion": [
         "Arriendo"
       ],
@@ -712,7 +776,7 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-23",
+      "id": "MI-25",
       "operacion": [
         "Arriendo"
       ],
@@ -744,7 +808,71 @@
       "origenZona": "barrio"
     },
     {
-      "id": "MI-24",
+      "id": "MI-26",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 1850000,
+      "area": 60.0,
+      "precioM2": 30833,
+      "administracion": null,
+      "barrio": "FLORIDA BLANCA",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 2,
+      "parqueaderos": 1,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-florida-blanca-bogota-3992679",
+      "titulo": "Apartamento en Florida Blanca",
+      "id_domus": "3992679",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA I",
+      "zonaSlug": "casablanca-suba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-27",
+      "operacion": [
+        "Arriendo"
+      ],
+      "tipo": "apartamento",
+      "tipoPortal": "Apartamento",
+      "precio": 5502400,
+      "area": 100.0,
+      "precioM2": 55024,
+      "administracion": null,
+      "barrio": "CASABLANCA SUBA I",
+      "upl": "Britalia",
+      "ciudad": "Bogotá",
+      "direccion": "",
+      "habitaciones": 3,
+      "banos": 3,
+      "parqueaderos": 2,
+      "estrato": null,
+      "antiguedad": null,
+      "portalNombre": "ciencuadras",
+      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-la-felicidad-bogota-3623902",
+      "titulo": "Apartamento en La Felicidad",
+      "id_domus": "3623902",
+      "fechaPublicacion": null,
+      "lat": null,
+      "lon": null,
+      "location_type": "aproximada",
+      "zonaConsulta": "CASABLANCA SUBA I",
+      "zonaSlug": "casablanca-suba-i",
+      "origenZona": "barrio"
+    },
+    {
+      "id": "MI-28",
       "operacion": [
         "Arriendo"
       ],
@@ -767,134 +895,6 @@
       "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-bogota-3969652",
       "titulo": "Apartamento en Otros",
       "id_domus": "3969652",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA I",
-      "zonaSlug": "casablanca-suba-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-25",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 1800000,
-      "area": 96.0,
-      "precioM2": 18750,
-      "administracion": null,
-      "barrio": "CASABLANCA SUBA I",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 2,
-      "parqueaderos": 0,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-bogota-3980761",
-      "titulo": "Apartamento en Otros",
-      "id_domus": "3980761",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA I",
-      "zonaSlug": "casablanca-suba-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-26",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Casa",
-      "precio": 7500000,
-      "area": 260.0,
-      "precioM2": 28846,
-      "administracion": null,
-      "barrio": "MODELIA",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 6,
-      "banos": 4,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/casa-en-arriendo-en-modelia-bogota-3981656",
-      "titulo": "Casa en Modelia",
-      "id_domus": "3981656",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA I",
-      "zonaSlug": "casablanca-suba-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-27",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 5500000,
-      "area": 105.25,
-      "precioM2": 52257,
-      "administracion": null,
-      "barrio": "CASABLANCA SUBA I",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 3,
-      "banos": 3,
-      "parqueaderos": 2,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-bogota-3981680",
-      "titulo": "Apartamento en Otros",
-      "id_domus": "3981680",
-      "fechaPublicacion": null,
-      "lat": null,
-      "lon": null,
-      "location_type": "aproximada",
-      "zonaConsulta": "CASABLANCA SUBA I",
-      "zonaSlug": "casablanca-suba-i",
-      "origenZona": "barrio"
-    },
-    {
-      "id": "MI-28",
-      "operacion": [
-        "Arriendo"
-      ],
-      "tipo": "apartamento",
-      "tipoPortal": "Apartamento",
-      "precio": 3200000,
-      "area": 67.0,
-      "precioM2": 47761,
-      "administracion": null,
-      "barrio": "MÓNACO",
-      "upl": "Britalia",
-      "ciudad": "Bogotá",
-      "direccion": "",
-      "habitaciones": 2,
-      "banos": 2,
-      "parqueaderos": 1,
-      "estrato": null,
-      "antiguedad": null,
-      "portalNombre": "ciencuadras",
-      "sourceLink": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-monaco-bogota-3985007",
-      "titulo": "Apartamento en Mónaco",
-      "id_domus": "3985007",
       "fechaPublicacion": null,
       "lat": null,
       "lon": null,
